@@ -1,0 +1,41 @@
+company_id,candidate_name,current_legal_name,parent_company,official_domain,it_subsector,latest_revenue,revenue_currency,financial_year,size_category,identity_evidence_url,domain_evidence_url,verification_status
+C001,Tata Consultancy Services,Tata Consultancy Services Limited,,tcs.com,IT services and consulting,267021,INR crore,FY2025-26,Large,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf,https://www.tcs.com/,Verified
+C002,Infosys,Infosys Limited,,infosys.com,IT services and consulting,178650,INR crore,FY2025-26,Large,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf,https://www.infosys.com/,Verified
+C003,Wipro,Wipro Limited,,wipro.com,IT services and consulting,92624,INR crore,FY2025-26,Large,https://www.wipro.com/investors/annual-reports/2025-26/,https://www.wipro.com/,Verified
+C004,HCLTech,HCL Technologies Limited,,hcltech.com,"IT services, engineering and software",130144,INR crore,FY2025-26,Large,https://nsearchives.nseindia.in/annual_reports/AR_29915_HCLTECH_2025_2026_A_16831072_20072026200555.pdf,https://www.hcltech.com/,Verified
+C005,Tech Mahindra,Tech Mahindra Limited,,techmahindra.com,IT services and digital solutions,56815.4,INR crore,FY2025-26,Large,https://insights.techmahindra.com/investors/outcome-of-board-meeting-22042026.pdf,https://www.techmahindra.com/,Verified
+C006,LTIMindtree,,,,,,,,,,,Pending
+C007,Mphasis,,,,,,,,,,,Pending
+C008,Persistent Systems,,,,,,,,,,,Pending
+C009,Coforge,,,,,,,,,,,Pending
+C010,Hexaware Technologies,,,,,,,,,,,Pending
+C011,Cyient,,,,,,,,,,,Pending
+C012,Zensar Technologies,,,,,,,,,,,Pending
+C013,Birlasoft,,,,,,,,,,,Pending
+C014,Sonata Software,,,,,,,,,,,Pending
+C015,KPIT Technologies,,,,,,,,,,,Pending
+C016,Tata Elxsi,,,,,,,,,,,Pending
+C017,Happiest Minds Technologies,,,,,,,,,,,Pending
+C018,Mastek,,,,,,,,,,,Pending
+C019,L&T Technology Services,,,,,,,,,,,Pending
+C020,Oracle Financial Services Software,,,,,,,,,,,Pending
+C021,Genpact,,,,,,,,,,,Pending
+C022,WNS,,,,,,,,,,,Pending
+C023,EXL,,,,,,,,,,,Pending
+C024,Firstsource Solutions,,,,,,,,,,,Pending
+C025,Hinduja Global Solutions,,,,,,,,,,,Pending
+C026,Datamatics,,,,,,,,,,,Pending
+C027,Tanla Platforms,,,,,,,,,,,Pending
+C028,Intellect Design Arena,,,,,,,,,,,Pending
+C029,Newgen Software,,,,,,,,,,,Pending
+C030,RateGain Technologies,,,,,,,,,,,Pending
+A031,R Systems International,,,,,,,,,,,Pending
+A032,eClerx Services,,,,,,,,,,,Pending
+A033,Aurionpro Solutions,,,,,,,,,,,Pending
+A034,3i Infotech,,,,,,,,,,,Pending
+A035,Saksoft,,,,,,,,,,,Pending
+A036,Sasken Technologies,,,,,,,,,,,Pending
+A037,Sify Technologies,,,,,,,,,,,Pending
+A038,Tata Technologies,,,,,,,,,,,Pending
+A039,Quick Heal Technologies,,,,,,,,,,,Pending
+A040,Nucleus Software,,,,,,,,,,,Pending
