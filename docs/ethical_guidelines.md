@@ -45,3 +45,14 @@ Any activity beyond passive or non-intrusive public-source research requires app
 - Do not replace missing data with assumed values.
 - Report collection failures and source limitations.
 - Maintain reproducible collection and analysis methods.
+
+## 8. Passive Collection and Evidence Quality
+
+- Use only publicly accessible sources and permitted lookup methods.
+- Do not send probes or requests intended to test the security of company systems.
+- Treat indexed service information as historical or potentially stale unless independently supported.
+- Record the source, observation timestamp and evidence for every finding.
+- Distinguish verified observations, inferred associations and potential risks.
+- Do not classify a company as vulnerable solely because a product name matches a CVE.
+- Do not interpret missing information as evidence that an asset or vulnerability does not exist.
+- Clearly document unavailable sources, collection failures and data limitations.

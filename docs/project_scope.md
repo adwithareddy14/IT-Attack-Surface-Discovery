@@ -29,6 +29,20 @@ The project will examine:
 - Technology metadata, where available.
 - Potential CVE and product-version correlations.
 
+## 3.1 Risk Assessment and Framework Mapping
+
+The analysis will prioritise potential external security risks based on available evidence, severity, confidence and potential impact.
+
+Relevant risks may be mapped to:
+- NIST Cybersecurity Framework.
+- ISO/IEC 27001.
+- SOC 2 Trust Services Criteria.
+- CIS Controls.
+- OWASP Top 10.
+- OWASP API Security Top 10.
+
+Framework mapping is for security-control alignment and research purposes only. Public observations cannot establish an organisation's certification or compliance status.
+
 ## 4. Research Methodology
 
 The research will use publicly accessible information from sources such as:
@@ -60,6 +74,9 @@ Additional companies entered through future dynamic lookup functionality will be
 - Research report.
 - GitHub repository.
 - Final presentation.
+- Prioritised external security risk register.
+- Risk-to-security-framework mapping.
+- Remediation recommendations and prioritised roadmap.
 
 ## 7. Research Limitations
 
