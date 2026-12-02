@@ -86,3 +86,18 @@ Additional companies entered through future dynamic lookup functionality will be
 - IP associations do not automatically establish infrastructure ownership.
 - CVE correlations do not establish confirmed vulnerabilities.
 - Findings represent observations available during the collection period.
+
+## Revenue and Currency Normalisation
+
+- Company size classification uses consolidated revenue in INR crore.
+- Large companies: revenue of at least INR 5,000 crore.
+- Mid-sized companies: revenue of at least INR 500 crore and below INR 5,000 crore.
+- Companies below INR 500 crore are excluded unless a documented justification applies.
+- The final selected cohort contains 20 Large and 10 Mid-sized companies.
+- For companies reporting in INR, use the reported consolidated revenue from operations, converted to INR crore where necessary.
+- For calendar-year 2025 companies reporting in USD, use the RBI calendar-year annual average exchange rate of INR 87.1661 per USD (Handbook of Statistics on the Indian Economy 2025-26, Table 132).
+- Conversion formula: INR crore = USD million * 87.1661 / 10.
+- Retain the original reported revenue and currency separately from the normalised INR value.
+- Converted INR figures are estimates for comparison and company-size classification, not the originally reported INR revenue.
+- Record the financial reporting period and source evidence for every company.
+- Do not mix calendar-year and financial-year revenue without clearly identifying the reporting period.
