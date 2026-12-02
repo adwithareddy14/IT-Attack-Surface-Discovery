@@ -1,41 +1,42 @@
-company_id,candidate_name,current_legal_name,parent_company,official_domain,it_subsector,latest_revenue,revenue_currency,financial_year,size_category,identity_evidence_url,domain_evidence_url,verification_status
-C001,Tata Consultancy Services,Tata Consultancy Services Limited,,tcs.com,IT services and consulting,267021,INR crore,FY2025-26,Large,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf,https://www.tcs.com/,Verified
-C002,Infosys,Infosys Limited,,infosys.com,IT services and consulting,178650,INR crore,FY2025-26,Large,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf,https://www.infosys.com/,Verified
-C003,Wipro,Wipro Limited,,wipro.com,IT services and consulting,92624,INR crore,FY2025-26,Large,https://www.wipro.com/investors/annual-reports/2025-26/,https://www.wipro.com/,Verified
-C004,HCLTech,HCL Technologies Limited,,hcltech.com,"IT services, engineering and software",130144,INR crore,FY2025-26,Large,https://nsearchives.nseindia.in/annual_reports/AR_29915_HCLTECH_2025_2026_A_16831072_20072026200555.pdf,https://www.hcltech.com/,Verified
-C005,Tech Mahindra,Tech Mahindra Limited,,techmahindra.com,IT services and digital solutions,56815.4,INR crore,FY2025-26,Large,https://insights.techmahindra.com/investors/outcome-of-board-meeting-22042026.pdf,https://www.techmahindra.com/,Verified
-C006,LTIMindtree,,,,,,,,,,,Pending
-C007,Mphasis,,,,,,,,,,,Pending
-C008,Persistent Systems,,,,,,,,,,,Pending
-C009,Coforge,,,,,,,,,,,Pending
-C010,Hexaware Technologies,,,,,,,,,,,Pending
-C011,Cyient,,,,,,,,,,,Pending
-C012,Zensar Technologies,,,,,,,,,,,Pending
-C013,Birlasoft,,,,,,,,,,,Pending
-C014,Sonata Software,,,,,,,,,,,Pending
-C015,KPIT Technologies,,,,,,,,,,,Pending
-C016,Tata Elxsi,,,,,,,,,,,Pending
-C017,Happiest Minds Technologies,,,,,,,,,,,Pending
-C018,Mastek,,,,,,,,,,,Pending
-C019,L&T Technology Services,,,,,,,,,,,Pending
-C020,Oracle Financial Services Software,,,,,,,,,,,Pending
-C021,Genpact,,,,,,,,,,,Pending
-C022,WNS,,,,,,,,,,,Pending
-C023,EXL,,,,,,,,,,,Pending
-C024,Firstsource Solutions,,,,,,,,,,,Pending
-C025,Hinduja Global Solutions,,,,,,,,,,,Pending
-C026,Datamatics,,,,,,,,,,,Pending
-C027,Tanla Platforms,,,,,,,,,,,Pending
-C028,Intellect Design Arena,,,,,,,,,,,Pending
-C029,Newgen Software,,,,,,,,,,,Pending
-C030,RateGain Technologies,,,,,,,,,,,Pending
-A031,R Systems International,,,,,,,,,,,Pending
-A032,eClerx Services,,,,,,,,,,,Pending
-A033,Aurionpro Solutions,,,,,,,,,,,Pending
-A034,3i Infotech,,,,,,,,,,,Pending
-A035,Saksoft,,,,,,,,,,,Pending
-A036,Sasken Technologies,,,,,,,,,,,Pending
-A037,Sify Technologies,,,,,,,,,,,Pending
-A038,Tata Technologies,,,,,,,,,,,Pending
-A039,Quick Heal Technologies,,,,,,,,,,,Pending
-A040,Nucleus Software,,,,,,,,,,,Pending
+company_id,candidate_name,current_legal_name,parent_company,official_domain,it_subsector,latest_revenue,revenue_currency,financial_year,size_category,identity_evidence_url,domain_evidence_url,verification_status,cohort_status,domain_relationship,reported_revenue,reported_currency
+C001,Tata Consultancy Services,Tata Consultancy Services Limited,,tcs.com,IT services and consulting,267021,INR crore,FY2025-26,Large,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf,https://www.tcs.com/,Verified,Selected,,,
+C002,Infosys,Infosys Limited,,infosys.com,IT services and consulting,178650,INR crore,FY2025-26,Large,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf,https://www.infosys.com/,Verified,Selected,,,
+C003,Wipro,Wipro Limited,,wipro.com,IT services and consulting,92624,INR crore,FY2025-26,Large,https://www.wipro.com/investors/annual-reports/2025-26/,https://www.wipro.com/,Verified,Selected,,,
+C004,HCLTech,HCL Technologies Limited,,hcltech.com,"IT services, engineering and software",130144,INR crore,FY2025-26,Large,https://nsearchives.nseindia.in/annual_reports/AR_29915_HCLTECH_2025_2026_A_16831072_20072026200555.pdf,https://www.hcltech.com/,Verified,Selected,,,
+C005,Tech Mahindra,Tech Mahindra Limited,,techmahindra.com,IT services and digital solutions,56815.4,INR crore,FY2025-26,Large,https://insights.techmahindra.com/investors/outcome-of-board-meeting-22042026.pdf,https://www.techmahindra.com/,Verified,Selected,,,
+C006,LTIMindtree,LTM Limited,,ltm.com,IT services and consulting,42307.6,INR crore,FY2025-26,Large,https://www.ltm.com/uploads/investors/2026/05/integrated-annual-report-fy26.pdf,https://www.ltm.com/,Verified,Selected,,,
+C007,Mphasis,Mphasis Limited,,mphasis.com,IT services and consulting,15879.647,INR crore,FY2025-26,Large,https://www.mphasis.com/content/dam/mphasis-com/global/en/investors/governance/outcome-of-board-meeting-29-april-2026.pdf,https://www.mphasis.com/,Verified,Selected,,,
+C008,Persistent Systems,Persistent Systems Limited,,persistent.com,IT services and software engineering,14748.449,INR crore,FY2025-26,Large,https://www.persistent.com/wp-content/uploads/2026/04/Consolidated-Financial-Statements-FY2025-26.pdf,https://www.persistent.com/,Verified,Selected,,,
+C009,Coforge,Coforge Limited,,coforge.com,IT services and consulting,16402.70,INR crore,FY2025-26,Large,https://investors.coforge.com/hubfs/Outcome-of-Board-Meeting-Q4-FY26.pdf,https://www.coforge.com/,Verified,Selected,,,
+C010,Hexaware Technologies,Hexaware Technologies Limited,,hexaware.com,IT services and consulting,13430.4,INR crore,CY2025,Large,https://nsearchives.nseindia.com/annual_reports/AR_29245_HEXT_2025_2025_A_9481938_10042026211322.pdf,https://hexaware.com/,Verified,Selected,,,
+C011,Cyient,Cyient Limited,,cyient.com,"Engineering, technology and IT services",7268.2,INR crore,FY2025-26,Large,https://www.cyient.com/hubfs/2026/Investors/Statutory%20Filings/Q4/SEBI%20results%20Q4-signed.pdf,https://www.cyient.com/,Verified,Selected,,,
+C012,Zensar Technologies,Zensar Technologies Limited,,zensar.com,IT services and digital solutions,5687.4,INR crore,FY2025-26,Large,https://nsearchives.nseindia.in/annual_reports/AR_29989_ZENSARTECH_2025_2026_U_11681593_24072026185834.pdf,https://www.zensar.com/,Verified,Selected,,,
+C013,Birlasoft,Birlasoft Limited,,birlasoft.com,IT services and digital solutions,5309.958,INR crore,FY2025-26,Large,https://nsearchives.nseindia.com/annual_reports/AR_29551_BSOFT_2025_2026_A_6119813_03072026133402.pdf,https://www.birlasoft.com/,Verified,Selected,,,
+C014,Sonata Software,Sonata Software Limited,,sonata-software.com,IT services and software solutions,10701.24,INR crore,FY2025-26,Large,https://www.sonata-software.com/sites/default/files/financial-reports/2026-05/outcomeofboardmeeting_0.pdf,https://www.sonata-software.com/,Verified,Selected,,,
+C015,KPIT Technologies,KPIT Technologies Limited,,kpit.com,Automotive software and engineering technology,6454.931,INR crore,FY2025-26,Large,https://nsearchives.nseindia.com/corporate/MeghanaPhadnis_06052026124310_Results_NSE.pdf,https://www.kpit.com/,Verified,Selected,,,
+C016,Tata Elxsi,Tata Elxsi Limited,,tataelxsi.com,"Engineering, design and technology services",3757.42,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/annual_reports/AR_29320_TATAELXSI_2025_2026_A_8677225_01062026164247.pdf,https://www.tataelxsi.com/,Verified,Selected,,,
+C017,Happiest Minds Technologies,Happiest Minds Technologies Limited,ITC Infotech India Limited (proposed merger; CCI approved 2026-12-02; merger pending),happiestminds.com,Digital engineering and IT services,2315.11,INR crore,FY2025-26,Mid-sized,https://www.happiestminds.com/digital-integrated-annual-report-2025-2026/pdf/Boards-Report.pdf,https://www.happiestminds.com/,Verified,Selected,,,
+C018,Mastek,Mastek Limited,,mastek.com,IT services and digital engineering,3698.75,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/annual_reports/AR_30360_MASTEK_2025_2026_A_12741704_14082026193758.pdf,https://www.mastek.com/,Verified,Selected,,,
+C019,L&T Technology Services,L&T Technology Services Limited,,ltts.com,"Engineering, R&D and technology services",10995.9,INR crore,FY2025-26,Large,https://www.ltts.com/system/files/2026-05/LTTS-AR-2025-26.pdf,https://www.ltts.com/,Verified,Selected,,,
+C020,Oracle Financial Services Software,Oracle Financial Services Software Limited,Oracle Corporation,oracle.com,Financial services software and IT solutions,7672.1,INR crore,FY2025-26,Large,https://nsearchives.nseindia.in/annual_reports/AR_29452_OFSS_2025_2026_A_4381822_25062026191736.pdf,https://www.oracle.com/,Verified,Selected,Parent-company domain; OFSS-specific asset ownership requires separate evidence,,
+C021,Genpact,Genpact Limited,,genpact.com,Business process services and technology solutions,44279.32,INR crore,CY2025,Large,https://www.sec.gov/Archives/edgar/data/1398659/000139865926000004/g-20251231.htm,https://www.genpact.com/,Verified,Selected,,5079.879,USD million
+C022,WNS,WNS (Holdings) Limited,Capgemini SE,wns.com,Digital business process services,,,,,https://www.sec.gov/Archives/edgar/data/1356570/000207709625000155/ea0261473-8k_wns.htm,https://www.wns.com/,Excluded - acquired,Excluded,,,
+C023,EXL,"ExlService Holdings, Inc.",,exlservice.com,"Data analytics, digital operations and business process services",18197.48,INR crore,CY2025,Large,https://ir.exlservice.com/static-files/d7e1d647-a244-4a08-a444-962ef8668700,https://www.exlservice.com/,Verified,Selected,,2087.679,USD million
+C024,Firstsource Solutions,Firstsource Solutions Limited,RP-Sanjiv Goenka Group,firstsource.com,Business process services and technology-enabled operations,9616.12,INR crore,FY2025-26,Large,https://nsearchives.nseindia.com/corporate/FSL_06052026132409_OutcomeofBoardMeetingsigned.pdf,https://www.firstsource.com/,Verified,Selected,,,
+C025,Hinduja Global Solutions,Hinduja Global Solutions Limited,Hinduja Group,hgs.com,"Business process management, technology and digital media services",4307.36,INR crore,FY2025-26,Mid-sized,https://hgs.com/reports/2026/09/Hinduja-Global-Solutions-Limited-AR-2025-26.pdf,https://hgs.com/,Verified,Selected,,,
+C026,Datamatics,Datamatics Global Services Limited,,datamatics.com,"Digital operations, digital technologies and digital experiences",1987.15,INR crore,FY2025-26,Mid-sized,https://www.datamatics.com/hubfs/Investors/Announcements/Annual-Report-for-the-FY-2025-26.pdf,https://www.datamatics.com/,Verified,Selected,,,
+C027,Tanla Platforms,Tanla Platforms Limited,,tanla.com,"Cloud communications, CPaaS and digital communications",4417.71,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/TANLA_24042026211350_TPLBMOutcome24042026AFRfinalsigned.pdf,https://tanla.com/,Verified,Selected,,,
+C028,Intellect Design Arena,Intellect Design Arena Limited,,intellectdesign.com,Financial technology and enterprise banking software,3038.18,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/INTELLECT_08052026142758_BMQ4FY26.pdf,https://www.intellectdesign.com/,Verified,Selected,,,
+C029,Newgen Software,Newgen Software Technologies Limited,,newgensoft.com,"Enterprise software, low-code platforms and digital process automation",1574.40,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/NEWGEN2_30042026121634_Outcome.pdf,https://newgensoft.com/,Verified,Selected,,,
+C030,RateGain Technologies,RateGain Travel Technologies Limited,,rategain.com,Travel technology and SaaS solutions,1823.55,INR crore,FY2025-26,Mid-sized,https://investors.rategain.com/media/bfmiac3u/rg_obm_051126.pdf,https://www.rategain.com/,Verified,Selected,,,
+A031,R Systems International,R Systems International Limited,,rsystems.com,Product engineering and digital technology services,1958.21,INR crore,CY2025,Mid-sized,https://media.rsystems.com/wp-content/uploads/2026/05/RSI-Annual-Report-2025.pdf,https://www.rsystems.com/,Verified,Selected,,,
+A032,eClerx Services,eClerx Services Limited,,eclerx.com,"Data analytics, business process management and technology services",4117.03,INR crore,FY2025-26,Mid-sized,https://eclerx.com/wp-content/uploads/2026/05/Consolidated-Financial-Results.pdf,https://eclerx.com/,Verified,Alternate - verified,,,
+A033,Aurionpro Solutions,Aurionpro Solutions Limited,,aurionpro.com,"Banking technology, digital innovation, data centre and cybersecurity solutions",1411.09,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/AURIONPRO_11052026200540_Outcome_BM_110526_Fsigned.pdf,https://www.aurionpro.com/,Verified,Alternate - verified,,,
+A034,3i Infotech,3i Infotech Limited,,3i-infotech.com,"IT services, cloud, digital transformation and application services",693.30,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/3IINFOTECHLTD_08052026223821_SE_press_release_and_Investor_presentation_signed.pdf,https://www.3i-infotech.com/,Verified,Alternate - verified,,,
+A035,Saksoft,Saksoft Limited,,saksoft.com,"Digital transformation, data analytics and IT consulting",1007.19,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/SAKSOFT_04112026135307_Reg30OutcomeofBMNov_042026finalsigned.pdf,https://www.saksoft.com/,Verified,Alternate - verified,,,
+A036,Sasken Technologies,Sasken Technologies Limited,,sasken.com,"Product engineering, R&D and digital transformation services",1113.17,INR crore,FY2025-26,Mid-sized,https://www.sasken.com/hubfs/Sasken_global/investors/2026-Q4/5.%20Audited%20Financial%20Results%20for%20the%20quarter%20and%20year%20ended%2031st%20March%202026%20sent%20to%20Stock%20Exchanges.pdf,https://www.sasken.com/,Verified,Alternate - verified,,,
+A037,Sify Technologies,Sify Technologies Limited,,sifytechnologies.com,"Enterprise digital services, cloud, data centres and network services",4487.71,INR crore,FY2025-26,Mid-sized,https://www.sec.gov/Archives/edgar/data/1094324/000155485526001473/ex991_1.pdf,https://www.sifytechnologies.com/,Verified,Alternate - verified,,,
+A038,Tata Technologies,Tata Technologies Limited,,tatatechnologies.com,"Product engineering, ER&D and digital manufacturing solutions",5505.57,INR crore,FY2025-26,Large,https://ttlwebassets.tatatechnologies.com/app/uploads/2026/05/Financial-Result.pdf,https://www.tatatechnologies.com/,Verified,Alternate - verified (Large),,,
+A039,Quick Heal Technologies,Quick Heal Technologies Limited,,quickheal.com,Cybersecurity software and endpoint protection,261.02,INR crore,FY2025-26,Below threshold,https://www.quickheal.co.in/,https://www.quickheal.co.in/,Verified,Excluded - below revenue threshold,,,
+A040,Nucleus Software,Nucleus Software Exports Limited,,nucleussoftware.com,Banking and financial technology software,876.03,INR crore,FY2025-26,Mid-sized,https://investor.nucleussoftware.com/media/v4gh0nl1/integrated-annual-report-fy-25-26.pdf,https://www.nucleussoftware.com/,Verified,Alternate - verified,,,
+A041,Onward Technologies,Onward Technologies Limited,,onwardgroup.com,Digital engineering and engineering R&D (ER&D) services,543.85,INR crore,FY2025-26,Mid-sized,https://nsearchives.nseindia.com/corporate/MD11015_05052026142807_OTL_Outcome_of_BM_Q4_FY_25-26.pdf,https://www.onwardgroup.com/,Verified,Alternate - verified,,,
