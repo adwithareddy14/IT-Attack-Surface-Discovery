@@ -1,7 +1,4 @@
 company_id,root_domain,error,observed_at_utc
-C011,cyient.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=cyient.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:27.535814+00:00
-C012,zensar.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=zensar.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:29.791396+00:00
-C013,birlasoft.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=birlasoft.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:32.041630+00:00
 C014,sonata-software.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=sonata-software.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:34.299388+00:00
 C015,kpit.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=kpit.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:36.545494+00:00
 C016,tataelxsi.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=tataelxsi.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:38.789791+00:00
@@ -19,3 +16,4 @@ C028,intellectdesign.com,429 Client Error: Too Many Requests for url: https://ap
 C029,newgensoft.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=newgensoft.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:06.301101+00:00
 C030,rategain.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=rategain.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:08.601779+00:00
 A031,rsystems.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=rsystems.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:10.855868+00:00
+C013,birlasoft.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=birlasoft.com&include_subdomains=true&expand=dns_names | Retry-After: 29,2026-12-03T14:48:25.607620+00:00

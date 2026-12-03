@@ -1,0 +1,4 @@
+company_id,root_domain,status,observed_at_utc,details
+C020,oracle.com,skipped,2026-12-03T14:44:41.255351+00:00,Parent-company domain; not attributed to the selected company
+C011,cyient.com,success,2026-12-03T14:44:43.523240+00:00,Certificate records: 36; unique DNS names: 21
+C012,zensar.com,success,2026-12-03T14:47:57.140255+00:00,Certificate records: 45; unique DNS names: 30
