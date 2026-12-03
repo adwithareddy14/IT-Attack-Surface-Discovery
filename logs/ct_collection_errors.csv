@@ -1,0 +1,21 @@
+company_id,root_domain,error,observed_at_utc
+C011,cyient.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=cyient.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:27.535814+00:00
+C012,zensar.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=zensar.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:29.791396+00:00
+C013,birlasoft.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=birlasoft.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:32.041630+00:00
+C014,sonata-software.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=sonata-software.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:34.299388+00:00
+C015,kpit.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=kpit.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:36.545494+00:00
+C016,tataelxsi.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=tataelxsi.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:38.789791+00:00
+C017,happiestminds.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=happiestminds.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:41.033760+00:00
+C018,mastek.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=mastek.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:43.311536+00:00
+C019,ltts.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=ltts.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:45.666026+00:00
+C020,oracle.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=oracle.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:48.017995+00:00
+C021,genpact.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=genpact.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:50.375025+00:00
+C023,exlservice.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=exlservice.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:52.618802+00:00
+C024,firstsource.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=firstsource.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:54.881555+00:00
+C025,hgs.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=hgs.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:57.132539+00:00
+C026,datamatics.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=datamatics.com&include_subdomains=true&expand=dns_names,2026-12-03T14:31:59.488571+00:00
+C027,tanla.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=tanla.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:01.793407+00:00
+C028,intellectdesign.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=intellectdesign.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:04.043564+00:00
+C029,newgensoft.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=newgensoft.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:06.301101+00:00
+C030,rategain.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=rategain.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:08.601779+00:00
+A031,rsystems.com,429 Client Error: Too Many Requests for url: https://api.certspotter.com/v1/issuances?domain=rsystems.com&include_subdomains=true&expand=dns_names,2026-12-03T14:32:10.855868+00:00
