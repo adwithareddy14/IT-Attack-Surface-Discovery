@@ -1,4 +1,3 @@
-
 import pandas as pd
 import requests
 import time
@@ -10,11 +9,41 @@ ROOT = Path(__file__).resolve().parents[2]
 INPUT_FILE = ROOT / "data" / "processed" / "domain_inventory.csv"
 OUTPUT_FILE = ROOT / "data" / "raw" / "ct_subdomains.csv"
 ERROR_FILE = ROOT / "logs" / "ct_collection_errors.csv"
+STATUS_FILE = ROOT / "data" / "raw" / "ct_collection_status.csv"
 
 API_URL = "https://api.certspotter.com/v1/issuances"
 SOURCE_NAME = "Cert Spotter"
-REQUEST_DELAY = 2
+REQUEST_DELAY = 10
 TIMEOUT = 30
+
+OUTPUT_COLUMNS = [
+    "company_id",
+    "company_name",
+    "root_domain",
+    "subdomain",
+    "source",
+    "observed_at_utc",
+    "evidence_type",
+]
+
+ERROR_COLUMNS = [
+    "company_id",
+    "root_domain",
+    "error",
+    "observed_at_utc",
+]
+
+STATUS_COLUMNS = [
+    "company_id",
+    "root_domain",
+    "status",
+    "observed_at_utc",
+    "details",
+]
+
+
+def timestamp():
+    return datetime.now(timezone.utc).isoformat()
 
 
 def normalize_dns_name(name, root_domain):
@@ -32,6 +61,24 @@ def normalize_dns_name(name, root_domain):
     return None
 
 
+def save_data(rows, errors, statuses):
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    ERROR_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATUS_FILE.parent.mkdir(parents=True, exist_ok=True)
+
+    pd.DataFrame(rows, columns=OUTPUT_COLUMNS).drop_duplicates(
+        subset=["company_id", "root_domain", "subdomain"]
+    ).to_csv(OUTPUT_FILE, index=False)
+
+    pd.DataFrame(errors, columns=ERROR_COLUMNS).to_csv(
+        ERROR_FILE, index=False
+    )
+
+    pd.DataFrame(statuses, columns=STATUS_COLUMNS).to_csv(
+        STATUS_FILE, index=False
+    )
+
+
 def collect_domain(session, company):
     domain = company["official_domain"]
 
@@ -45,7 +92,9 @@ def collect_domain(session, company):
     response.raise_for_status()
 
     records = response.json()
-    observed_at = datetime.now(timezone.utc).isoformat()
+
+    if not isinstance(records, list):
+        raise ValueError("Unexpected API response format")
 
     discovered = set()
 
@@ -55,6 +104,8 @@ def collect_domain(session, company):
 
             if name:
                 discovered.add(name)
+
+    observed_at = timestamp()
 
     rows = []
 
@@ -89,85 +140,162 @@ def main():
     if missing:
         raise ValueError(f"Missing columns: {missing}")
 
+    if OUTPUT_FILE.exists():
+        existing = pd.read_csv(OUTPUT_FILE, dtype=str).fillna("")
+    else:
+        existing = pd.DataFrame(columns=OUTPUT_COLUMNS)
+
+    if ERROR_FILE.exists():
+        old_errors = pd.read_csv(ERROR_FILE, dtype=str).fillna("")
+    else:
+        old_errors = pd.DataFrame(columns=ERROR_COLUMNS)
+
+    if STATUS_FILE.exists():
+        old_status = pd.read_csv(STATUS_FILE, dtype=str).fillna("")
+    else:
+        old_status = pd.DataFrame(columns=STATUS_COLUMNS)
+
+    rows = existing.to_dict("records")
+    errors = old_errors.to_dict("records")
+    statuses = old_status.to_dict("records")
+
+    completed = {
+        item["company_id"]
+        for item in statuses
+        if item["status"] in ["success", "skipped"]
+    }
+
+    # Preserve successful results from the original collection.
+    completed.update(existing["company_id"].tolist())
+
+    # Record the known parent-domain attribution limitation.
+    for _, company in companies.iterrows():
+        relationship = company.get("domain_relationship", "")
+
+        if "Parent-company domain" in relationship:
+            company_id = company["company_id"]
+
+            if company_id not in completed:
+                statuses.append({
+                    "company_id": company_id,
+                    "root_domain": company["official_domain"],
+                    "status": "skipped",
+                    "observed_at_utc": timestamp(),
+                    "details": "Parent-company domain; not attributed to the selected company",
+                })
+                completed.add(company_id)
+
+    save_data(rows, errors, statuses)
+
     session = requests.Session()
     session.headers.update({
         "User-Agent": "Passive-OSINT-Academic-Research/1.0"
     })
 
-    all_rows = []
-    errors = []
+    pending = companies[
+        ~companies["company_id"].isin(completed)
+    ]
 
-    for index, company in companies.iterrows():
+    print("Previously completed:", len(completed))
+    print("Companies remaining:", len(pending))
+
+    for index, (_, company) in enumerate(pending.iterrows(), start=1):
+        company_id = company["company_id"]
         domain = company["official_domain"]
 
-        print(f"[{index + 1}/{len(companies)}] Collecting: {domain}")
+        print(f"[{index}/{len(pending)}] Collecting: {domain}")
 
         try:
-            rows, record_count = collect_domain(session, company)
-            all_rows.extend(rows)
+            new_rows, record_count = collect_domain(session, company)
+
+            rows.extend(new_rows)
+
+            errors = [
+                item for item in errors
+                if item["company_id"] != company_id
+            ]
+
+            statuses.append({
+                "company_id": company_id,
+                "root_domain": domain,
+                "status": "success",
+                "observed_at_utc": timestamp(),
+                "details": (
+                    f"Certificate records: {record_count}; "
+                    f"unique DNS names: {len(new_rows)}"
+                ),
+            })
+
+            completed.add(company_id)
 
             print(
                 f"  Certificate records: {record_count} | "
-                f"Unique DNS names: {len(rows)}"
+                f"Unique DNS names: {len(new_rows)}"
             )
 
-        except requests.RequestException as exc:
+        except requests.HTTPError as exc:
+            response = exc.response
+            status_code = response.status_code if response is not None else None
+
+            error_message = str(exc)
+
+            if status_code == 429 and response is not None:
+                retry_after = response.headers.get("Retry-After")
+                error_message += f" | Retry-After: {retry_after or 'not provided'}"
+
+            errors = [
+                item for item in errors
+                if item["company_id"] != company_id
+            ]
+
             errors.append({
-                "company_id": company["company_id"],
+                "company_id": company_id,
                 "root_domain": domain,
-                "error": str(exc),
-                "observed_at_utc": datetime.now(timezone.utc).isoformat(),
+                "error": error_message,
+                "observed_at_utc": timestamp(),
             })
 
-            print(f"  Collection failed: {exc}")
+            print("  Collection failed:", error_message)
 
-        except (ValueError, TypeError) as exc:
+            if status_code == 429:
+                print("Rate limit encountered. Stopping collection.")
+                save_data(rows, errors, statuses)
+                break
+
+        except (requests.RequestException, ValueError, TypeError) as exc:
+            errors = [
+                item for item in errors
+                if item["company_id"] != company_id
+            ]
+
             errors.append({
-                "company_id": company["company_id"],
+                "company_id": company_id,
                 "root_domain": domain,
                 "error": str(exc),
-                "observed_at_utc": datetime.now(timezone.utc).isoformat(),
+                "observed_at_utc": timestamp(),
             })
 
-            print(f"  Data processing failed: {exc}")
+            print("  Collection failed:", exc)
 
-        if index < len(companies) - 1:
+        save_data(rows, errors, statuses)
+
+        if index < len(pending):
             time.sleep(REQUEST_DELAY)
 
-    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    ERROR_FILE.parent.mkdir(parents=True, exist_ok=True)
+    save_data(rows, errors, statuses)
 
-    columns = [
-        "company_id",
-        "company_name",
-        "root_domain",
-        "subdomain",
-        "source",
-        "observed_at_utc",
-        "evidence_type",
-    ]
-
-    pd.DataFrame(all_rows, columns=columns).to_csv(
-        OUTPUT_FILE, index=False
-    )
-
-    error_columns = [
-        "company_id",
-        "root_domain",
-        "error",
-        "observed_at_utc",
-    ]
-
-    pd.DataFrame(errors, columns=error_columns).to_csv(
-        ERROR_FILE, index=False
-    )
-
-    print("\nCollection completed.")
-    print("Companies processed:", len(companies))
-    print("Unique DNS names:", len(all_rows))
-    print("Collection errors:", len(errors))
+    print("\nCollection checkpoint saved.")
+    print("Total DNS observations:", len(rows))
+    print("Successful companies:", sum(
+        item["status"] == "success" for item in statuses
+    ))
+    print("Skipped companies:", sum(
+        item["status"] == "skipped" for item in statuses
+    ))
+    print("Companies with errors:", len(errors))
     print("Results:", OUTPUT_FILE)
     print("Errors:", ERROR_FILE)
+    print("Status:", STATUS_FILE)
 
 
 if __name__ == "__main__":
