@@ -13,7 +13,7 @@ STATUS_FILE = ROOT / "data" / "raw" / "ct_collection_status.csv"
 
 API_URL = "https://api.certspotter.com/v1/issuances"
 SOURCE_NAME = "Cert Spotter"
-REQUEST_DELAY = 10
+REQUEST_DELAY = 360
 TIMEOUT = 30
 
 OUTPUT_COLUMNS = [
