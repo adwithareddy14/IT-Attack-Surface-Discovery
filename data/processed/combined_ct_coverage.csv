@@ -1,0 +1,36 @@
+company_id,current_legal_name,official_domain,size_category,domain_relationship,certspotter_status,ctlogs_status,ctlogs_details,certspotter_records,certspotter_unique_names,ctlogs_records,ctlogs_unique_names,combined_unique_dns_names
+C001,Tata Consultancy Services Limited,tcs.com,Large,,success,not_attempted,not_attempted,78,78,0,0,78
+C002,Infosys Limited,infosys.com,Large,,success,not_attempted,not_attempted,92,92,0,0,92
+C003,Wipro Limited,wipro.com,Large,,success,not_attempted,not_attempted,69,69,0,0,69
+C004,HCL Technologies Limited,hcltech.com,Large,,success,not_attempted,not_attempted,102,102,0,0,102
+C005,Tech Mahindra Limited,techmahindra.com,Large,,success,not_attempted,not_attempted,37,37,0,0,37
+C006,LTM Limited,ltm.com,Large,,success,not_attempted,not_attempted,185,185,0,0,185
+C007,Mphasis Limited,mphasis.com,Large,,success,not_attempted,not_attempted,71,71,0,0,71
+C008,Persistent Systems Limited,persistent.com,Large,,success,not_attempted,not_attempted,35,35,0,0,35
+C009,Coforge Limited,coforge.com,Large,,success,not_attempted,not_attempted,43,43,0,0,43
+C010,Hexaware Technologies Limited,hexaware.com,Large,,success,not_attempted,not_attempted,34,34,0,0,34
+C011,Cyient Limited,cyient.com,Large,,success,not_attempted,not_attempted,21,21,0,0,21
+C012,Zensar Technologies Limited,zensar.com,Large,,success,not_attempted,not_attempted,30,30,0,0,30
+C013,Birlasoft Limited,birlasoft.com,Large,,rate_limited,success,Certificate records: 20; unique DNS names: 8; pages: 1; history window: 90 days; history truncated: True,0,0,8,8,8
+C014,Sonata Software Limited,sonata-software.com,Large,,rate_limited,success,Certificate records: 38; unique DNS names: 6; pages: 1; history window: 90 days; history truncated: True,0,0,6,6,6
+C015,KPIT Technologies Limited,kpit.com,Large,,rate_limited,success,Certificate records: 62; unique DNS names: 64; pages: 1; history window: 90 days; history truncated: True,0,0,64,64,64
+C016,Tata Elxsi Limited,tataelxsi.com,Mid-sized,,rate_limited,success,Certificate records: 45; unique DNS names: 6; pages: 1; history window: 90 days; history truncated: True,0,0,6,6,6
+C017,Happiest Minds Technologies Limited,happiestminds.com,Mid-sized,,rate_limited,success,Certificate records: 543; unique DNS names: 68; pages: 6; history window: 90 days; history truncated: True,0,0,68,68,68
+C018,Mastek Limited,mastek.com,Mid-sized,,rate_limited,success,Certificate records: 103; unique DNS names: 7; pages: 2; history window: 90 days; history truncated: True,0,0,7,7,7
+C019,L&T Technology Services Limited,ltts.com,Large,,rate_limited,success,Certificate records: 30; unique DNS names: 10; pages: 1; history window: 90 days; history truncated: True,0,0,10,10,10
+C020,Oracle Financial Services Software Limited,oracle.com,Large,Parent-company domain; OFSS-specific asset ownership requires separate evidence,skipped,not_attempted,not_attempted,0,0,0,0,0
+C021,Genpact Limited,genpact.com,Large,,rate_limited,success,Certificate records: 698; unique DNS names: 683; pages: 7; history window: 90 days; history truncated: True,0,0,683,683,683
+C023,"ExlService Holdings, Inc.",exlservice.com,Large,,rate_limited,page_limit_reached,Certificate records: 1000; unique DNS names: 553; pages: 10; history window: 90 days; history truncated: True,0,0,553,553,553
+C024,Firstsource Solutions Limited,firstsource.com,Large,,rate_limited,success,Certificate records: 124; unique DNS names: 25; pages: 2; history window: 90 days; history truncated: True,0,0,25,25,25
+C025,Hinduja Global Solutions Limited,hgs.com,Mid-sized,,rate_limited,success,Certificate records: 388; unique DNS names: 33; pages: 4; history window: 90 days; history truncated: True,0,0,33,33,33
+C026,Datamatics Global Services Limited,datamatics.com,Mid-sized,,rate_limited,success,Certificate records: 153; unique DNS names: 45; pages: 2; history window: 90 days; history truncated: True,0,0,45,45,45
+C027,Tanla Platforms Limited,tanla.com,Mid-sized,,rate_limited,success,Certificate records: 68; unique DNS names: 25; pages: 1; history window: 90 days; history truncated: True,0,0,25,25,25
+C028,Intellect Design Arena Limited,intellectdesign.com,Mid-sized,,rate_limited,success,Certificate records: 72; unique DNS names: 7; pages: 1; history window: 90 days; history truncated: True,0,0,7,7,7
+C029,Newgen Software Technologies Limited,newgensoft.com,Mid-sized,,rate_limited,success,Certificate records: 27; unique DNS names: 10; pages: 1; history window: 90 days; history truncated: True,0,0,10,10,10
+C030,RateGain Travel Technologies Limited,rategain.com,Mid-sized,,rate_limited,success,Certificate records: 201; unique DNS names: 64; pages: 3; history window: 90 days; history truncated: True,0,0,64,64,64
+A031,R Systems International Limited,rsystems.com,Mid-sized,,rate_limited,success,Certificate records: 159; unique DNS names: 91; pages: 2; history window: 90 days; history truncated: True,0,0,91,91,91
+A032,eClerx Services Limited,eclerx.com,Mid-sized,,not_attempted,success,Certificate records: 298; unique DNS names: 126; pages: 3; history window: 90 days; history truncated: True,0,0,126,126,126
+A033,Aurionpro Solutions Limited,aurionpro.com,Mid-sized,,not_attempted,success,Certificate records: 45; unique DNS names: 4; pages: 1; history window: 90 days; history truncated: True,0,0,4,4,4
+A034,3i Infotech Limited,3i-infotech.com,Mid-sized,,not_attempted,success,Certificate records: 4; unique DNS names: 2; pages: 1; history window: 90 days; history truncated: True,0,0,2,2,2
+A035,Saksoft Limited,saksoft.com,Mid-sized,,not_attempted,success,Certificate records: 110; unique DNS names: 20; pages: 2; history window: 90 days; history truncated: True,0,0,20,20,20
+A036,Sasken Technologies Limited,sasken.com,Mid-sized,,not_attempted,success,Certificate records: 54; unique DNS names: 8; pages: 1; history window: 90 days; history truncated: True,0,0,8,8,8

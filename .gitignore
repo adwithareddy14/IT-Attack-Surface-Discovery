@@ -22,3 +22,27 @@ logs/*
 
 # Generated dashboard cache
 .streamlit/secrets.toml
+
+# Local backups and accidental files
+/backups/
+/import pandas pd.txt
+
+# Additional secret and key-file protection
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Obsolete local backup snapshots
+/docs/ethical_guidelines_backup.md
+/data/processed/ip_cve_correlation_before_negation_fix.csv
+/data/processed/ip_cve_correlation_preliminary_backup.csv
+
+# Original uncompressed dashboard recording
+/demo/dashboard-demo.mp4
+/git_check.txt
+scripts/reports/*_before_*.py
+src/correlation/*backup*.py
+src/correlation/*.bak

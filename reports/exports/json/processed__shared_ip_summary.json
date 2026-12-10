@@ -1,0 +1,26 @@
+[
+  {
+    "metric": "Unique IP addresses in ASN dataset",
+    "value": 1938
+  },
+  {
+    "metric": "IPs associated with one selected company",
+    "value": 1864
+  },
+  {
+    "metric": "IPs associated with multiple selected companies",
+    "value": 74
+  },
+  {
+    "metric": "Company-IP associations",
+    "value": 2107
+  },
+  {
+    "metric": "Shared IP company associations",
+    "value": 243
+  },
+  {
+    "metric": "Maximum companies associated with one IP",
+    "value": 8
+  }
+]

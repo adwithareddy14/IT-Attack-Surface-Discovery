@@ -1,0 +1,805 @@
+{
+  "resultsPerPage": 5,
+  "startIndex": 0,
+  "totalResults": 5,
+  "format": "NVD_CVE",
+  "version": "2.0",
+  "timestamp": "2026-12-06T10:03:04.992",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2026-68968",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-08-12T16:17:19.607",
+        "lastModified": "2026-11-03T07:20:57.150",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Airflow's Backfill API authorized a request against a Dag id supplied by the caller whenever the `backfill_id` path segment failed to parse. The authorization dependency parsed it with `int()` while the route handler parsed it as pydantic's `NonNegativeInt`, which accepts values `int()` rejects (`1.0` coerces to `1`); FastAPI resolves dependencies before endpoint validation, so the two acted on different Dags. An authenticated user holding edit permission on any single Dag could therefore read, pause and cancel backfills belonging to any other Dag, including moving another Dag's queued runs to `failed`. No non-default configuration is required and backfill ids are sequential, so finding a target is trivial. Users are advised to upgrade to apache-airflow 3.3.1 or later, which parses the backfill id with the same type the routes declare."
+          },
+          {
+            "lang": "es",
+            "value": "La API de Backfill de Apache Airflow autoriz\u00f3 una solicitud contra un ID de Dag proporcionado por el llamante siempre que el segmento de ruta \u2019backfill_id\u2019 no se pudiera analizar. La dependencia de autorizaci\u00f3n lo analiz\u00f3 con \u2019int()\u2019 mientras que el gestor de ruta lo analiz\u00f3 como \u2019NonNegativeInt\u2019 de pydantic, que acepta valores que \u2019int()\u2019 rechaza (\u20191.0\u2019 se convierte en \u20191\u2019); FastAPI resuelve las dependencias antes de la validaci\u00f3n del endpoint, por lo que los dos actuaron sobre Dags diferentes. Un usuario autenticado con permiso de edici\u00f3n en cualquier Dag individual podr\u00eda, por lo tanto, leer, pausar y cancelar backfills pertenecientes a cualquier otro Dag, incluyendo mover las ejecuciones en cola de otro Dag a \u2019failed\u2019. No se requiere ninguna configuraci\u00f3n no predeterminada y los IDs de backfill son secuenciales, por lo que encontrar un objetivo es trivial. Se aconseja a los usuarios actualizar a apache-airflow 3.3.1 o posterior, que analiza el ID de backfill con el mismo tipo que declaran las rutas."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow",
+                "packageURL": "pkg:pypi/apache-airflow",
+                "versions": [
+                  {
+                    "version": "0",
+                    "lessThan": "3.0.0",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow-core",
+                "packageURL": "pkg:pypi/apache-airflow-core",
+                "versions": [
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.3.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-08-13T12:12:32.883523Z",
+                "id": "CVE-2026-68968",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-436"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "3.3.1",
+                    "matchCriteriaId": "FDF5E090-3549-452E-BB3A-741DCE15078E"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/apache/airflow/pull/70889",
+            "source": "security@apache.org",
+            "tags": [
+              "Issue Tracking",
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://lists.apache.org/thread/f9zmw6xs5b4syhwzbl6fsxm4kf2632ol",
+            "source": "security@apache.org",
+            "tags": [
+              "Mailing List"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/08/12/12",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-68969",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-08-12T16:17:19.730",
+        "lastModified": "2026-11-03T07:20:57.350",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Airflow wrote Variable values and Connection `extra` contents to the audit log in cleartext when they were submitted through the bulk endpoints (`PATCH /api/v2/variables` and `PATCH /api/v2/connections`). The audit-log masking recognised only top-level request fields, and a bulk request nests its entities two levels below, so no masking was applied to them. Any authenticated user with audit-log read access -- who need not hold Variables or Connections read at all -- could recover those secrets verbatim, and the Connection `extra` copy is stored unencrypted in the log while the connection table encrypts it. The Airflow UI's *Import Variables* action posts to this endpoint, so an ordinary operator import wrote every secret in the file to the log. This is a different code path from CVE-2026-50204: that fix shipped in 3.3.0 and covers the single-entity endpoints only, so deployments that upgraded in response to that advisory remain affected and must upgrade again. Users are advised to upgrade to apache-airflow 3.3.1 or later."
+          },
+          {
+            "lang": "es",
+            "value": "Apache Airflow escribi\u00f3 los valores de las Variables y el contenido \u2019extra\u2019 de las Conexiones al registro de auditor\u00eda en texto claro cuyo se enviaron a trav\u00e9s de los puntos finales masivos (\u2019PATCH /api/v2/variables\u2019 y \u2019PATCH /api/v2/connections\u2019). El enmascaramiento del registro de auditor\u00eda solo reconoc\u00eda los campos de solicitud de nivel superior, y una solicitud masiva anida sus entidades dos niveles por debajo, por lo que no se les aplic\u00f3 ning\u00fan enmascaramiento. Cualquier usuario autenticado con acceso de lectura al registro de auditor\u00eda -- que no necesita tener acceso de lectura a Variables o Conexiones en absoluto -- podr\u00eda recuperar esos secretos textualmente, y la copia \u2019extra\u2019 de la Conexi\u00f3n se almacena sin cifrar en el registro mientras que la tabla de conexiones la cifra. La acci\u00f3n Importar Variables de la interfaz de usuario de Airflow publica en este punto final, por lo que una importaci\u00f3n de operador ordinaria escribi\u00f3 cada secreto del archivo en el registro. Esta es una ruta de c\u00f3digo diferente a la de CVE-2026-50204: esa correcci\u00f3n se envi\u00f3 en la versi\u00f3n 3.3.0 y cubre solo los puntos finales de entidad \u00fanica, por lo que las implementaciones que se actualizaron en respuesta a ese aviso siguen afectadas y deben actualizarse de nuevo. Se aconseja a los usuarios que actualicen a apache-airflow 3.3.1 o posterior."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow",
+                "packageURL": "pkg:pypi/apache-airflow",
+                "versions": [
+                  {
+                    "version": "0",
+                    "lessThan": "3.0.0",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow-core",
+                "packageURL": "pkg:pypi/apache-airflow-core",
+                "versions": [
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.3.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 6.5,
+                "baseSeverity": "MEDIUM",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 2.8,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-08-13T12:11:21.550820Z",
+                "id": "CVE-2026-68969",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-532"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "3.3.1",
+                    "matchCriteriaId": "FDF5E090-3549-452E-BB3A-741DCE15078E"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/apache/airflow/pull/70890",
+            "source": "security@apache.org",
+            "tags": [
+              "Issue Tracking",
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://lists.apache.org/thread/p3jr90jgp2brto4vwcrx680f3x11y70c",
+            "source": "security@apache.org",
+            "tags": [
+              "Mailing List"
+            ]
+          },
+          {
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-50204",
+            "source": "security@apache.org",
+            "tags": [
+              "Not Applicable"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-68970",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-08-12T16:17:19.853",
+        "lastModified": "2026-11-03T07:20:57.550",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Airflow's Task SDK did not mask the contents of a Variable whose JSON value is a list, so secrets stored in that shape appeared in cleartext in task logs and in the Rendered Templates UI. Masking was applied only when the deserialized value was a string or a dict; a list at the top level matched neither and was returned unmasked. Any authenticated user able to read the logs or rendered templates of a task that references such a Variable could recover the values, with no special configuration required. This is the list-shaped counterpart of CVE-2026-59244, whose fix covered the dict case only, so deployments that upgraded in response to that advisory remain affected and must upgrade again. Users are advised to upgrade to apache-airflow 3.3.1 or later."
+          },
+          {
+            "lang": "es",
+            "value": "El SDK de Tareas de Apache Airflow no enmascaraba el contenido de una Variable cuyo valor JSON es una lista, por lo que los secretos almacenados con esa forma aparec\u00edan en texto claro en los registros de tareas y en la interfaz de usuario de Plantillas Renderizadas. El enmascaramiento se aplicaba solo cuando el valor deserializado era una cadena o un diccionario; una lista en el nivel superior no coincid\u00eda con ninguno de ellos y se devolv\u00eda sin enmascarar. Cualquier usuario autenticado capaz de leer los registros o las plantillas renderizadas de una tarea que hace referencia a dicha Variable pod\u00eda recuperar los valores, sin necesidad de configuraci\u00f3n especial. Esta es la contraparte con forma de lista de CVE-2026-59244, cuya correcci\u00f3n cubr\u00eda solo el caso del diccionario, por lo que las implementaciones que se actualizaron en respuesta a ese aviso siguen afectadas y deben actualizarse de nuevo. Se aconseja a los usuarios que actualicen a apache-airflow 3.3.1 o posterior."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow",
+                "packageURL": "pkg:pypi/apache-airflow",
+                "versions": [
+                  {
+                    "version": "0",
+                    "lessThan": "3.0.0",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow-core",
+                "packageURL": "pkg:pypi/apache-airflow-core",
+                "versions": [
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.3.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 6.5,
+                "baseSeverity": "MEDIUM",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 2.8,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-08-12T19:00:36.231697Z",
+                "id": "CVE-2026-68970",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-312"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "3.3.1",
+                    "matchCriteriaId": "FDF5E090-3549-452E-BB3A-741DCE15078E"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/apache/airflow/pull/70891",
+            "source": "security@apache.org",
+            "tags": [
+              "Issue Tracking",
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://lists.apache.org/thread/kkrlnbsk47oght4h38mcd3h2kcb8dt28",
+            "source": "security@apache.org",
+            "tags": [
+              "Mailing List",
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-59244",
+            "source": "security@apache.org",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-68971",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-08-12T16:17:19.970",
+        "lastModified": "2026-11-03T07:20:57.757",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Airflow's asset materialization endpoint (`POST /api/v2/assets/{asset_id}/materialize`) and the XCom result check on `wait_dag_run_until_finished` authorized the target Dag without its team, unlike every other authorization site. A team-aware auth manager distinguishes a team-scoped Dag from a global one by that field -- the Keycloak auth manager, for example, checks the `DAG` resource instead of `DAG:<team>` -- so the team-scoped permission that should gate the request was never consulted. In a deployment running multi-team mode with a team-aware auth manager, an authenticated user in one team could trigger Dag runs belonging to another team, supplying their own `dag_run_id` and `conf`, and could read another team's XCom values. Deployments using the FAB auth manager are unaffected, as it has no multi-team support. Users are advised to upgrade to apache-airflow 3.3.1 or later, which resolves the Dag's team at both sites."
+          },
+          {
+            "lang": "es",
+            "value": "El endpoint de materializaci\u00f3n de activos de Apache Airflow (\u201cPOST /api/v2/assets/{asset_id}/materialize\u201d) y la verificaci\u00f3n de resultados de XCom en \u201cwait_dag_run_until_finished\u201d autoriz\u00f3 el Dag objetivo sin su equipo, a diferencia de cualquier otro sitio de autorizaci\u00f3n. Un gestor de autorizaci\u00f3n consciente del equipo distingue un Dag con \u00e1mbito de equipo de uno global por ese campo -- el gestor de autorizaci\u00f3n de Keycloak, por ejemplo, verifica el recurso \u201cDAG\u201d en lugar de \u201cDAG:[team]\u201d -- por lo que el permiso con \u00e1mbito de equipo que deber\u00eda restringir la solicitud nunca fue consultado. En una implementaci\u00f3n ejecutyo el modo multi-equipo con un gestor de autorizaci\u00f3n consciente del equipo, un usuario autenticado en un equipo podr\u00eda activar ejecuciones de Dag pertenecientes a otro equipo, suministryo su propio \u201cdag_run_id\u201d y \u201cconf\u201d, y podr\u00eda leer los valores XCom de otro equipo. Las implementaciones que utilizan el gestor de autorizaci\u00f3n FAB no se ven afectadas, ya que no tiene soporte multi-equipo. Se aconseja a los usuarios actualizar a apache-airflow 3.3.1 o posterior, lo que resuelve el equipo del Dag en ambos sitios."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow",
+                "packageURL": "pkg:pypi/apache-airflow",
+                "versions": [
+                  {
+                    "version": "0",
+                    "lessThan": "3.0.0",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow-core",
+                "packageURL": "pkg:pypi/apache-airflow-core",
+                "versions": [
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.3.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 6.5,
+                "baseSeverity": "MEDIUM",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 2.8,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-08-13T12:04:55.035132Z",
+                "id": "CVE-2026-68971",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-862"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "3.3.1",
+                    "matchCriteriaId": "FDF5E090-3549-452E-BB3A-741DCE15078E"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/apache/airflow/pull/70893",
+            "source": "security@apache.org",
+            "tags": [
+              "Issue Tracking",
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://lists.apache.org/thread/kfxqqwgojdjdnt6bxg3ord4y41y334fo",
+            "source": "security@apache.org",
+            "tags": [
+              "Mailing List"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/08/12/15",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-75158",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-09-21T15:17:31.360",
+        "lastModified": "2026-11-03T07:20:58.207",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Apache Airflow's `/assets/events` API returned asset events for every Dag in the deployment, with no filter restricting them to the Dags the caller is authorized to read. Any authenticated user holding asset-read access could therefore enumerate asset events \u2014 including the source Dag ID, task ID, run ID and event timestamps \u2014 for Dags they have no permission to see. Because the filter was also absent from the count query, `total_entries` and pagination disclosed the existence of hidden Dags even without inspecting individual rows. Deployments are affected whenever per-Dag access control is used to separate teams or tenants; no special configuration is required. Upgrade to apache-airflow 3.3.2 or later."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow",
+                "packageURL": "pkg:pypi/apache-airflow",
+                "versions": [
+                  {
+                    "version": "0",
+                    "lessThan": "3.0.0",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache Airflow",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://pypi.python.org",
+                "packageName": "apache-airflow-core",
+                "packageURL": "pkg:pypi/apache-airflow-core",
+                "versions": [
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.3.2",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+                "baseScore": 4.3,
+                "baseSeverity": "MEDIUM",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 2.8,
+              "impactScore": 1.4
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-09-21T15:26:44.311869Z",
+                "id": "CVE-2026-75158",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-200"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "3.3.2",
+                    "matchCriteriaId": "A434A827-7E50-4AEF-B2A2-6107304F9F97"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/apache/airflow/pull/71741",
+            "source": "security@apache.org",
+            "tags": [
+              "Issue Tracking",
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "https://lists.apache.org/thread/rx5lg86l0qkjl2s7dtmpqxjq0xplr4fy",
+            "source": "security@apache.org",
+            "tags": [
+              "Mailing List",
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/09/21/3",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

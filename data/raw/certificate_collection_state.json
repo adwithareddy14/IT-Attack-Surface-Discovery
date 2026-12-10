@@ -1,0 +1,172 @@
+{
+  "completed_domains": {
+    "tcs.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "infosys.com": {
+      "next_cursor": "MTc1OTc1MDE2NjAwMDAwMDAwMHwwMDAwMDBkYnw1NDJlZDc3ZjQxMDViM2MzMDc0M2M5MDg1M2YxNzh8MTF8NmVkNzE0NjQzNmRkMDUzMTQ2NzE4ZjU0",
+      "pages_collected": 10,
+      "complete": false
+    },
+    "wipro.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "hcltech.com": {
+      "next_cursor": "",
+      "pages_collected": 4,
+      "complete": true
+    },
+    "techmahindra.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "ltm.com": {
+      "next_cursor": "",
+      "pages_collected": 3,
+      "complete": true
+    },
+    "mphasis.com": {
+      "next_cursor": "",
+      "pages_collected": 3,
+      "complete": true
+    },
+    "persistent.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "coforge.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "hexaware.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "cyient.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "zensar.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "birlasoft.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "sonata-software.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "kpit.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "tataelxsi.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "happiestminds.com": {
+      "next_cursor": "",
+      "pages_collected": 6,
+      "complete": true
+    },
+    "mastek.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "ltts.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "genpact.com": {
+      "next_cursor": "",
+      "pages_collected": 8,
+      "complete": true
+    },
+    "exlservice.com": {
+      "next_cursor": "MTc3OTA2MjQwMDAwMDAwMDAwMHwwMDAwMDAwNXwwOWM3M2U1ZDc2YjlkOTA5MTk2ZmMyMTdiNzViNmE5NXwxMXwxMTYxYjJlODZiMjNjM2ZiNmI2ZWVlMzE",
+      "pages_collected": 10,
+      "complete": false
+    },
+    "firstsource.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "hgs.com": {
+      "next_cursor": "",
+      "pages_collected": 4,
+      "complete": true
+    },
+    "datamatics.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "tanla.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "intellectdesign.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "newgensoft.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "rategain.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "rsystems.com": {
+      "next_cursor": "",
+      "pages_collected": 2,
+      "complete": true
+    },
+    "eclerx.com": {
+      "next_cursor": "",
+      "pages_collected": 4,
+      "complete": true
+    },
+    "aurionpro.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "3i-infotech.com": {
+      "next_cursor": "",
+      "pages_collected": 1,
+      "complete": true
+    },
+    "saksoft.com": {
+      "next_cursor": "MTc3MDIxOTM2ODAwMDAwMDAwMHwwMDAwMDAwM3w4MWU4Y2NjYjNhZGM0OTk1fDJ8Njc4YjJmY2E4ZGE4MzNhMjY1ZTJlZWE0",
+      "pages_collected": 1,
+      "complete": false
+    }
+  },
+  "detail_ids": [],
+  "request_date": "2026-12-09",
+  "requests_used_today": 90
+}

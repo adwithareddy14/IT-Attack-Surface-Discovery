@@ -1,0 +1,338 @@
+[
+  {
+    "dataset": "processed__apache_candidate_nvd_range_audit",
+    "source_path": "data\\processed\\apache_candidate_nvd_range_audit.csv",
+    "rows": 114,
+    "columns": 7,
+    "csv_export": "reports\\exports\\csv\\processed__apache_candidate_nvd_range_audit.csv",
+    "json_export": "reports\\exports\\json\\processed__apache_candidate_nvd_range_audit.json"
+  },
+  {
+    "dataset": "processed__apache_candidate_version_validation",
+    "source_path": "data\\processed\\apache_candidate_version_validation.csv",
+    "rows": 114,
+    "columns": 8,
+    "csv_export": "reports\\exports\\csv\\processed__apache_candidate_version_validation.csv",
+    "json_export": "reports\\exports\\json\\processed__apache_candidate_version_validation.json"
+  },
+  {
+    "dataset": "processed__apache_component_review",
+    "source_path": "data\\processed\\apache_component_review.csv",
+    "rows": 103,
+    "columns": 19,
+    "csv_export": "reports\\exports\\csv\\processed__apache_component_review.csv",
+    "json_export": "reports\\exports\\json\\processed__apache_component_review.json"
+  },
+  {
+    "dataset": "processed__apache_evidence_review",
+    "source_path": "data\\processed\\apache_evidence_review.csv",
+    "rows": 103,
+    "columns": 17,
+    "csv_export": "reports\\exports\\csv\\processed__apache_evidence_review.csv",
+    "json_export": "reports\\exports\\json\\processed__apache_evidence_review.json"
+  },
+  {
+    "dataset": "processed__apache_vendor_advisory_crosscheck",
+    "source_path": "data\\processed\\apache_vendor_advisory_crosscheck.csv",
+    "rows": 103,
+    "columns": 8,
+    "csv_export": "reports\\exports\\csv\\processed__apache_vendor_advisory_crosscheck.csv",
+    "json_export": "reports\\exports\\json\\processed__apache_vendor_advisory_crosscheck.json"
+  },
+  {
+    "dataset": "processed__candidate_version_evidence_audit",
+    "source_path": "data\\processed\\candidate_version_evidence_audit.csv",
+    "rows": 769,
+    "columns": 11,
+    "csv_export": "reports\\exports\\csv\\processed__candidate_version_evidence_audit.csv",
+    "json_export": "reports\\exports\\json\\processed__candidate_version_evidence_audit.json"
+  },
+  {
+    "dataset": "processed__certificate_collection_status",
+    "source_path": "data\\processed\\certificate_collection_status.csv",
+    "rows": 34,
+    "columns": 8,
+    "csv_export": "reports\\exports\\csv\\processed__certificate_collection_status.csv",
+    "json_export": "reports\\exports\\json\\processed__certificate_collection_status.json"
+  },
+  {
+    "dataset": "processed__cisa_kev_enrichment",
+    "source_path": "data\\processed\\cisa_kev_enrichment.csv",
+    "rows": 579,
+    "columns": 17,
+    "csv_export": "reports\\exports\\csv\\processed__cisa_kev_enrichment.csv",
+    "json_export": "reports\\exports\\json\\processed__cisa_kev_enrichment.json"
+  },
+  {
+    "dataset": "processed__cname_target_assessment",
+    "source_path": "data\\processed\\cname_target_assessment.csv",
+    "rows": 1061,
+    "columns": 11,
+    "csv_export": "reports\\exports\\csv\\processed__cname_target_assessment.csv",
+    "json_export": "reports\\exports\\json\\processed__cname_target_assessment.json"
+  },
+  {
+    "dataset": "processed__collection_coverage",
+    "source_path": "data\\processed\\collection_coverage.csv",
+    "rows": 35,
+    "columns": 29,
+    "csv_export": "reports\\exports\\csv\\processed__collection_coverage.csv",
+    "json_export": "reports\\exports\\json\\processed__collection_coverage.json"
+  },
+  {
+    "dataset": "processed__combined_ct_coverage",
+    "source_path": "data\\processed\\combined_ct_coverage.csv",
+    "rows": 35,
+    "columns": 13,
+    "csv_export": "reports\\exports\\csv\\processed__combined_ct_coverage.csv",
+    "json_export": "reports\\exports\\json\\processed__combined_ct_coverage.json"
+  },
+  {
+    "dataset": "processed__company_comparison",
+    "source_path": "data\\processed\\company_comparison.csv",
+    "rows": 35,
+    "columns": 55,
+    "csv_export": "reports\\exports\\csv\\processed__company_comparison.csv",
+    "json_export": "reports\\exports\\json\\processed__company_comparison.json"
+  },
+  {
+    "dataset": "processed__company_findings",
+    "source_path": "data\\processed\\company_findings.csv",
+    "rows": 35,
+    "columns": 20,
+    "csv_export": "reports\\exports\\csv\\processed__company_findings.csv",
+    "json_export": "reports\\exports\\json\\processed__company_findings.json"
+  },
+  {
+    "dataset": "processed__company_risk_prioritization",
+    "source_path": "data\\processed\\company_risk_prioritization.csv",
+    "rows": 35,
+    "columns": 31,
+    "csv_export": "reports\\exports\\csv\\processed__company_risk_prioritization.csv",
+    "json_export": "reports\\exports\\json\\processed__company_risk_prioritization.json"
+  },
+  {
+    "dataset": "processed__company_severity",
+    "source_path": "data\\processed\\company_severity.csv",
+    "rows": 35,
+    "columns": 14,
+    "csv_export": "reports\\exports\\csv\\processed__company_severity.csv",
+    "json_export": "reports\\exports\\json\\processed__company_severity.json"
+  },
+  {
+    "dataset": "processed__company_verification",
+    "source_path": "data\\processed\\company_verification.csv",
+    "rows": 41,
+    "columns": 17,
+    "csv_export": "reports\\exports\\csv\\processed__company_verification.csv",
+    "json_export": "reports\\exports\\json\\processed__company_verification.json"
+  },
+  {
+    "dataset": "processed__comparative_findings",
+    "source_path": "data\\processed\\comparative_findings.csv",
+    "rows": 2,
+    "columns": 16,
+    "csv_export": "reports\\exports\\csv\\processed__comparative_findings.csv",
+    "json_export": "reports\\exports\\json\\processed__comparative_findings.json"
+  },
+  {
+    "dataset": "processed__ct_collection_coverage",
+    "source_path": "data\\processed\\ct_collection_coverage.csv",
+    "rows": 30,
+    "columns": 5,
+    "csv_export": "reports\\exports\\csv\\processed__ct_collection_coverage.csv",
+    "json_export": "reports\\exports\\json\\processed__ct_collection_coverage.json"
+  },
+  {
+    "dataset": "processed__dns_security_company_summary",
+    "source_path": "data\\processed\\dns_security_company_summary.csv",
+    "rows": 35,
+    "columns": 18,
+    "csv_export": "reports\\exports\\csv\\processed__dns_security_company_summary.csv",
+    "json_export": "reports\\exports\\json\\processed__dns_security_company_summary.json"
+  },
+  {
+    "dataset": "processed__domain_inventory",
+    "source_path": "data\\processed\\domain_inventory.csv",
+    "rows": 35,
+    "columns": 6,
+    "csv_export": "reports\\exports\\csv\\processed__domain_inventory.csv",
+    "json_export": "reports\\exports\\json\\processed__domain_inventory.json"
+  },
+  {
+    "dataset": "processed__epss_enrichment",
+    "source_path": "data\\processed\\epss_enrichment.csv",
+    "rows": 579,
+    "columns": 8,
+    "csv_export": "reports\\exports\\csv\\processed__epss_enrichment.csv",
+    "json_export": "reports\\exports\\json\\processed__epss_enrichment.json"
+  },
+  {
+    "dataset": "processed__final_cohort",
+    "source_path": "data\\processed\\final_cohort.csv",
+    "rows": 35,
+    "columns": 17,
+    "csv_export": "reports\\exports\\csv\\processed__final_cohort.csv",
+    "json_export": "reports\\exports\\json\\processed__final_cohort.json"
+  },
+  {
+    "dataset": "processed__framework_mapping",
+    "source_path": "data\\processed\\framework_mapping.csv",
+    "rows": 14,
+    "columns": 8,
+    "csv_export": "reports\\exports\\csv\\processed__framework_mapping.csv",
+    "json_export": "reports\\exports\\json\\processed__framework_mapping.json"
+  },
+  {
+    "dataset": "processed__ip_cve_correlation",
+    "source_path": "data\\processed\\ip_cve_correlation.csv",
+    "rows": 871,
+    "columns": 16,
+    "csv_export": "reports\\exports\\csv\\processed__ip_cve_correlation.csv",
+    "json_export": "reports\\exports\\json\\processed__ip_cve_correlation.json"
+  },
+  {
+    "dataset": "processed__ip_cve_risk_prioritization",
+    "source_path": "data\\processed\\ip_cve_risk_prioritization.csv",
+    "rows": 871,
+    "columns": 42,
+    "csv_export": "reports\\exports\\csv\\processed__ip_cve_risk_prioritization.csv",
+    "json_export": "reports\\exports\\json\\processed__ip_cve_risk_prioritization.json"
+  },
+  {
+    "dataset": "processed__nvd_cve_details",
+    "source_path": "data\\processed\\nvd_cve_details.csv",
+    "rows": 579,
+    "columns": 14,
+    "csv_export": "reports\\exports\\csv\\processed__nvd_cve_details.csv",
+    "json_export": "reports\\exports\\json\\processed__nvd_cve_details.json"
+  },
+  {
+    "dataset": "processed__nvd_lookup_status",
+    "source_path": "data\\processed\\nvd_lookup_status.csv",
+    "rows": 579,
+    "columns": 2,
+    "csv_export": "reports\\exports\\csv\\processed__nvd_lookup_status.csv",
+    "json_export": "reports\\exports\\json\\processed__nvd_lookup_status.json"
+  },
+  {
+    "dataset": "processed__research_summary",
+    "source_path": "data\\processed\\research_summary.csv",
+    "rows": 47,
+    "columns": 5,
+    "csv_export": "reports\\exports\\csv\\processed__research_summary.csv",
+    "json_export": "reports\\exports\\json\\processed__research_summary.json"
+  },
+  {
+    "dataset": "processed__risk_register",
+    "source_path": "data\\processed\\risk_register.csv",
+    "rows": 7,
+    "columns": 7,
+    "csv_export": "reports\\exports\\csv\\processed__risk_register.csv",
+    "json_export": "reports\\exports\\json\\processed__risk_register.json"
+  },
+  {
+    "dataset": "processed__severity_analysis",
+    "source_path": "data\\processed\\severity_analysis.csv",
+    "rows": 24,
+    "columns": 7,
+    "csv_export": "reports\\exports\\csv\\processed__severity_analysis.csv",
+    "json_export": "reports\\exports\\json\\processed__severity_analysis.json"
+  },
+  {
+    "dataset": "processed__shared_ip_inventory",
+    "source_path": "data\\processed\\shared_ip_inventory.csv",
+    "rows": 1938,
+    "columns": 12,
+    "csv_export": "reports\\exports\\csv\\processed__shared_ip_inventory.csv",
+    "json_export": "reports\\exports\\json\\processed__shared_ip_inventory.json"
+  },
+  {
+    "dataset": "processed__shared_ip_summary",
+    "source_path": "data\\processed\\shared_ip_summary.csv",
+    "rows": 6,
+    "columns": 2,
+    "csv_export": "reports\\exports\\csv\\processed__shared_ip_summary.csv",
+    "json_export": "reports\\exports\\json\\processed__shared_ip_summary.json"
+  },
+  {
+    "dataset": "processed__shodan_cve_inventory",
+    "source_path": "data\\processed\\shodan_cve_inventory.csv",
+    "rows": 871,
+    "columns": 10,
+    "csv_export": "reports\\exports\\csv\\processed__shodan_cve_inventory.csv",
+    "json_export": "reports\\exports\\json\\processed__shodan_cve_inventory.json"
+  },
+  {
+    "dataset": "raw__certificate_metadata_observations",
+    "source_path": "data\\raw\\certificate_metadata_observations.csv",
+    "rows": 6948,
+    "columns": 14,
+    "csv_export": "reports\\exports\\csv\\raw__certificate_metadata_observations.csv",
+    "json_export": "reports\\exports\\json\\raw__certificate_metadata_observations.json"
+  },
+  {
+    "dataset": "raw__ct_collection_status",
+    "source_path": "data\\raw\\ct_collection_status.csv",
+    "rows": 3,
+    "columns": 5,
+    "csv_export": "reports\\exports\\csv\\raw__ct_collection_status.csv",
+    "json_export": "reports\\exports\\json\\raw__ct_collection_status.json"
+  },
+  {
+    "dataset": "raw__ct_subdomains",
+    "source_path": "data\\raw\\ct_subdomains.csv",
+    "rows": 797,
+    "columns": 7,
+    "csv_export": "reports\\exports\\csv\\raw__ct_subdomains.csv",
+    "json_export": "reports\\exports\\json\\raw__ct_subdomains.json"
+  },
+  {
+    "dataset": "raw__ctlogs_collection_status",
+    "source_path": "data\\raw\\ctlogs_collection_status.csv",
+    "rows": 23,
+    "columns": 5,
+    "csv_export": "reports\\exports\\csv\\raw__ctlogs_collection_status.csv",
+    "json_export": "reports\\exports\\json\\raw__ctlogs_collection_status.json"
+  },
+  {
+    "dataset": "raw__ctlogs_subdomains",
+    "source_path": "data\\raw\\ctlogs_subdomains.csv",
+    "rows": 1865,
+    "columns": 7,
+    "csv_export": "reports\\exports\\csv\\raw__ctlogs_subdomains.csv",
+    "json_export": "reports\\exports\\json\\raw__ctlogs_subdomains.json"
+  },
+  {
+    "dataset": "raw__dns_ip_observations",
+    "source_path": "data\\raw\\dns_ip_observations.csv",
+    "rows": 9527,
+    "columns": 8,
+    "csv_export": "reports\\exports\\csv\\raw__dns_ip_observations.csv",
+    "json_export": "reports\\exports\\json\\raw__dns_ip_observations.json"
+  },
+  {
+    "dataset": "raw__dns_security_observations",
+    "source_path": "data\\raw\\dns_security_observations.csv",
+    "rows": 1268,
+    "columns": 9,
+    "csv_export": "reports\\exports\\csv\\raw__dns_security_observations.csv",
+    "json_export": "reports\\exports\\json\\raw__dns_security_observations.json"
+  },
+  {
+    "dataset": "raw__ip_asn_observations",
+    "source_path": "data\\raw\\ip_asn_observations.csv",
+    "rows": 1938,
+    "columns": 13,
+    "csv_export": "reports\\exports\\csv\\raw__ip_asn_observations.csv",
+    "json_export": "reports\\exports\\json\\raw__ip_asn_observations.json"
+  },
+  {
+    "dataset": "raw__shodan_internetdb_observations",
+    "source_path": "data\\raw\\shodan_internetdb_observations.csv",
+    "rows": 1938,
+    "columns": 17,
+    "csv_export": "reports\\exports\\csv\\raw__shodan_internetdb_observations.csv",
+    "json_export": "reports\\exports\\json\\raw__shodan_internetdb_observations.json"
+  }
+]

@@ -1,0 +1,3 @@
+﻿size_category,company_count,dns_names,company_global_ip_associations,shodan_successful_ip_associations,shodan_no_data_ip_associations,cve_bearing_ip_associations,ip_cve_observations,unique_company_cve_total,configuration_match_candidates,manual_review_observations,no_match_observations,configuration_not_satisfied,cve_bearing_ip_percent,shodan_no_data_percent,candidate_share_percent
+Large,20,2146,1693,978,715,22,614,584,552,3,48,11,2.2494887525562373,42.23272297696397,89.90228013029315
+Mid-sized,15,516,414,317,97,12,257,223,216,6,31,4,3.7854889589905363,23.42995169082126,84.04669260700389

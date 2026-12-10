@@ -1,0 +1,38 @@
+[
+  {
+    "size_category": "Large",
+    "company_count": 20,
+    "dns_names": 2146,
+    "company_global_ip_associations": 1693,
+    "shodan_successful_ip_associations": 978,
+    "shodan_no_data_ip_associations": 715,
+    "cve_bearing_ip_associations": 22,
+    "ip_cve_observations": 614,
+    "unique_company_cve_total": 584,
+    "configuration_match_candidates": 552,
+    "manual_review_observations": 3,
+    "no_match_observations": 48,
+    "configuration_not_satisfied": 11,
+    "cve_bearing_ip_percent": 2.2494887526,
+    "shodan_no_data_percent": 42.232722977,
+    "candidate_share_percent": 89.9022801303
+  },
+  {
+    "size_category": "Mid-sized",
+    "company_count": 15,
+    "dns_names": 516,
+    "company_global_ip_associations": 414,
+    "shodan_successful_ip_associations": 317,
+    "shodan_no_data_ip_associations": 97,
+    "cve_bearing_ip_associations": 12,
+    "ip_cve_observations": 257,
+    "unique_company_cve_total": 223,
+    "configuration_match_candidates": 216,
+    "manual_review_observations": 6,
+    "no_match_observations": 31,
+    "configuration_not_satisfied": 4,
+    "cve_bearing_ip_percent": 3.785488959,
+    "shodan_no_data_percent": 23.4299516908,
+    "candidate_share_percent": 84.046692607
+  }
+]

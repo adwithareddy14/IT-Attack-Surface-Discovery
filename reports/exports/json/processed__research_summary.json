@@ -1,0 +1,331 @@
+[
+  {
+    "category": "Cohort",
+    "metric": "Selected companies",
+    "value": "35",
+    "unit": "companies",
+    "interpretation": "All selected companies in the research cohort."
+  },
+  {
+    "category": "Cohort",
+    "metric": "Large companies",
+    "value": "20",
+    "unit": "companies",
+    "interpretation": "Companies classified using the project's revenue threshold."
+  },
+  {
+    "category": "Cohort",
+    "metric": "Mid-sized companies",
+    "value": "15",
+    "unit": "companies",
+    "interpretation": "Companies classified using the project's revenue threshold."
+  },
+  {
+    "category": "Cohort",
+    "metric": "Companies with parent-domain attribution limitation",
+    "value": "1",
+    "unit": "companies",
+    "interpretation": "OFSS uses the Oracle parent-company domain."
+  },
+  {
+    "category": "Collection",
+    "metric": "CT company-DNS pairs",
+    "value": "2662",
+    "unit": "observations/associations",
+    "interpretation": "Collected lookup or CT observation count."
+  },
+  {
+    "category": "Collection",
+    "metric": "DNS observations",
+    "value": "9527.0",
+    "unit": "observations/associations",
+    "interpretation": "Collected lookup or CT observation count."
+  },
+  {
+    "category": "Collection",
+    "metric": "Successful DNS lookups",
+    "value": "4534.0",
+    "unit": "observations/associations",
+    "interpretation": "Collected lookup or CT observation count."
+  },
+  {
+    "category": "Collection",
+    "metric": "Unsuccessful DNS lookups",
+    "value": "4993.0",
+    "unit": "observations/associations",
+    "interpretation": "Collected lookup or CT observation count."
+  },
+  {
+    "category": "Collection",
+    "metric": "ASN company-IP associations",
+    "value": "2107.0",
+    "unit": "observations/associations",
+    "interpretation": "Sum across companies; shared IP associations may be counted more than once."
+  },
+  {
+    "category": "Collection",
+    "metric": "Successful ASN associations",
+    "value": "2102.0",
+    "unit": "observations/associations",
+    "interpretation": "Sum across companies; shared IP associations may be counted more than once."
+  },
+  {
+    "category": "Collection",
+    "metric": "Shodan company-IP associations",
+    "value": "2107.0",
+    "unit": "observations/associations",
+    "interpretation": "Sum across companies; shared IP associations may be counted more than once."
+  },
+  {
+    "category": "Collection",
+    "metric": "Shodan successful responses",
+    "value": "1295.0",
+    "unit": "observations/associations",
+    "interpretation": "Sum across companies; shared IP associations may be counted more than once."
+  },
+  {
+    "category": "Collection",
+    "metric": "Shodan no_data responses",
+    "value": "812.0",
+    "unit": "observations/associations",
+    "interpretation": "Sum across companies; shared IP associations may be counted more than once."
+  },
+  {
+    "category": "Collection",
+    "metric": "Companies with CT names",
+    "value": "34",
+    "unit": "companies",
+    "interpretation": "Companies with at least one CT-discovered DNS name."
+  },
+  {
+    "category": "Collection",
+    "metric": "Companies with DNS observations",
+    "value": "34",
+    "unit": "companies",
+    "interpretation": "Companies represented in DNS observations."
+  },
+  {
+    "category": "Collection",
+    "metric": "Companies with Shodan associations",
+    "value": "34",
+    "unit": "companies",
+    "interpretation": "Companies with attributable Shodan IP associations."
+  },
+  {
+    "category": "Infrastructure",
+    "metric": "Unique global IPs in ASN dataset",
+    "value": "1938",
+    "unit": "IP addresses",
+    "interpretation": "Unique IPs in the ASN-enriched global IP dataset."
+  },
+  {
+    "category": "Infrastructure",
+    "metric": "Single-company-associated IPs",
+    "value": "1864",
+    "unit": "IP addresses",
+    "interpretation": "Associated with one selected company in this dataset."
+  },
+  {
+    "category": "Infrastructure",
+    "metric": "Shared IPs",
+    "value": "74",
+    "unit": "IP addresses",
+    "interpretation": "Associated with multiple selected companies."
+  },
+  {
+    "category": "Infrastructure",
+    "metric": "Maximum companies associated with one IP",
+    "value": "8",
+    "unit": "companies",
+    "interpretation": "Maximum observed association count for one IP."
+  },
+  {
+    "category": "CVE",
+    "metric": "IP-CVE observations",
+    "value": "871",
+    "unit": "observations",
+    "interpretation": "Shodan-reported IP-CVE pairs after correlation."
+  },
+  {
+    "category": "CVE",
+    "metric": "Distinct CVEs in Shodan inventory",
+    "value": "579",
+    "unit": "CVE IDs",
+    "interpretation": "Distinct CVE identifiers reported by Shodan."
+  },
+  {
+    "category": "CVE",
+    "metric": "Distinct CVEs enriched from NVD",
+    "value": "579",
+    "unit": "CVE IDs",
+    "interpretation": "Distinct CVEs with NVD detail records."
+  },
+  {
+    "category": "CVE",
+    "metric": "CVE-bearing IPs",
+    "value": "34",
+    "unit": "IP addresses",
+    "interpretation": "Unique IPs with at least one Shodan-reported CVE."
+  },
+  {
+    "category": "CVE evidence",
+    "metric": "Configuration-match candidates",
+    "value": "768",
+    "unit": "IP-CVE observations",
+    "interpretation": "Evidence classification; not confirmation of a vulnerability."
+  },
+  {
+    "category": "CVE evidence",
+    "metric": "Manual-review observations",
+    "value": "9",
+    "unit": "IP-CVE observations",
+    "interpretation": "Evidence classification; not confirmation of a vulnerability."
+  },
+  {
+    "category": "CVE evidence",
+    "metric": "No-match observations",
+    "value": "79",
+    "unit": "IP-CVE observations",
+    "interpretation": "Evidence classification; not confirmation of a vulnerability."
+  },
+  {
+    "category": "CVE evidence",
+    "metric": "Configuration-not-satisfied observations",
+    "value": "15",
+    "unit": "IP-CVE observations",
+    "interpretation": "Evidence classification; not confirmation of a vulnerability."
+  },
+  {
+    "category": "Severity",
+    "metric": "Critical",
+    "value": "140",
+    "unit": "IP-CVE observations",
+    "interpretation": "CVSS severity observations, not confirmed company risk."
+  },
+  {
+    "category": "Severity",
+    "metric": "High",
+    "value": "333",
+    "unit": "IP-CVE observations",
+    "interpretation": "CVSS severity observations, not confirmed company risk."
+  },
+  {
+    "category": "Severity",
+    "metric": "Medium",
+    "value": "351",
+    "unit": "IP-CVE observations",
+    "interpretation": "CVSS severity observations, not confirmed company risk."
+  },
+  {
+    "category": "Severity",
+    "metric": "Low",
+    "value": "47",
+    "unit": "IP-CVE observations",
+    "interpretation": "CVSS severity observations, not confirmed company risk."
+  },
+  {
+    "category": "Severity",
+    "metric": "High and Critical observations",
+    "value": "473",
+    "unit": "IP-CVE observations",
+    "interpretation": "Combined High and Critical CVSS observations."
+  },
+  {
+    "category": "Company analysis",
+    "metric": "Companies with CVE observations",
+    "value": "13",
+    "unit": "companies",
+    "interpretation": "Companies with Shodan-reported CVE observations."
+  },
+  {
+    "category": "Company analysis",
+    "metric": "Companies without CVE observations",
+    "value": "22",
+    "unit": "companies",
+    "interpretation": "No CVE observations returned; not proof of zero vulnerabilities."
+  },
+  {
+    "category": "Research governance",
+    "metric": "Documented research risks",
+    "value": "7",
+    "unit": "risks",
+    "interpretation": "Risks and limitations recorded in the risk register."
+  },
+  {
+    "category": "Framework mapping",
+    "metric": "Framework-control mappings",
+    "value": "14",
+    "unit": "mappings",
+    "interpretation": "Thematic mappings; not evidence of company compliance."
+  },
+  {
+    "category": "Collection period",
+    "metric": "Cert Spotter earliest observation",
+    "value": "2026-12-03T14:30:54.869749+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Earliest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "Cert Spotter latest observation",
+    "value": "2026-12-03T14:47:57.139230+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Latest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "CTLogs.dev earliest observation",
+    "value": "2026-12-06T06:15:59.970292+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Earliest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "CTLogs.dev latest observation",
+    "value": "2026-12-06T12:46:31.084676+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Latest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "DNS earliest observation",
+    "value": "2026-12-03T16:07:37.762246+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Earliest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "DNS latest observation",
+    "value": "2026-12-06T12:50:42.203687+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Latest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "RIPEstat ASN earliest observation",
+    "value": "2026-12-03T16:30:32.365818+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Earliest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "RIPEstat ASN latest observation",
+    "value": "2026-12-06T14:13:05.447073+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Latest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "Shodan InternetDB earliest observation",
+    "value": "2026-12-03T17:41:17.727404+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Earliest recorded collection timestamp."
+  },
+  {
+    "category": "Collection period",
+    "metric": "Shodan InternetDB latest observation",
+    "value": "2026-12-06T14:20:25.853384+00:00",
+    "unit": "UTC timestamp",
+    "interpretation": "Latest recorded collection timestamp."
+  }
+]

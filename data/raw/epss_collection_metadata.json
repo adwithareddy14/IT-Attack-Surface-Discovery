@@ -1,0 +1,19 @@
+{
+  "source": "FIRST EPSS",
+  "source_url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
+  "retrieved_at_utc": "2026-12-09T14:09:51.150091+00:00",
+  "response_headers": {
+    "last_modified": "Wed, 09 Dec 2026 13:30:36 GMT",
+    "date": "Wed, 09 Dec 2026 13:31:20 GMT",
+    "content_type": "binary/octet-stream",
+    "content_length": "2966791",
+    "final_url": "https://epss.empiricalsecurity.com/epss_scores-2026-12-09.csv.gz"
+  },
+  "storage_format": "gzip",
+  "raw_feed_sha256": "3b9b78839c7bbb7500f2677acb73860c4b810d590396ccd8cac6dfaf357ef8b1",
+  "input_unique_cves": 579,
+  "feed_unique_cves": 423977,
+  "scored_cves": 579,
+  "without_epss_record": 0,
+  "output_rows": 579
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "size_category": "Large",
+    "severity": "CRITICAL",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 108,
+    "distinct_cves": 100,
+    "distinct_ips": 5,
+    "companies": 3
+  },
+  {
+    "size_category": "Large",
+    "severity": "CRITICAL",
+    "evidence_status": "CONFIGURATION_NOT_SATISFIED",
+    "ip_cve_observations": 3,
+    "distinct_cves": 2,
+    "distinct_ips": 2,
+    "companies": 2
+  },
+  {
+    "size_category": "Large",
+    "severity": "CRITICAL",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 3,
+    "distinct_cves": 3,
+    "distinct_ips": 1,
+    "companies": 1
+  },
+  {
+    "size_category": "Large",
+    "severity": "HIGH",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 221,
+    "distinct_cves": 189,
+    "distinct_ips": 18,
+    "companies": 4
+  },
+  {
+    "size_category": "Large",
+    "severity": "HIGH",
+    "evidence_status": "CONFIGURATION_NOT_SATISFIED",
+    "ip_cve_observations": 5,
+    "distinct_cves": 5,
+    "distinct_ips": 3,
+    "companies": 3
+  },
+  {
+    "size_category": "Large",
+    "severity": "HIGH",
+    "evidence_status": "NEEDS_MANUAL_REVIEW",
+    "ip_cve_observations": 1,
+    "distinct_cves": 1,
+    "distinct_ips": 1,
+    "companies": 1
+  },
+  {
+    "size_category": "Large",
+    "severity": "HIGH",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 13,
+    "distinct_cves": 9,
+    "distinct_ips": 3,
+    "companies": 2
+  },
+  {
+    "size_category": "Large",
+    "severity": "LOW",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 11,
+    "distinct_cves": 9,
+    "distinct_ips": 3,
+    "companies": 2
+  },
+  {
+    "size_category": "Large",
+    "severity": "LOW",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 5,
+    "distinct_cves": 3,
+    "distinct_ips": 2,
+    "companies": 2
+  },
+  {
+    "size_category": "Large",
+    "severity": "MEDIUM",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 212,
+    "distinct_cves": 177,
+    "distinct_ips": 22,
+    "companies": 7
+  },
+  {
+    "size_category": "Large",
+    "severity": "MEDIUM",
+    "evidence_status": "CONFIGURATION_NOT_SATISFIED",
+    "ip_cve_observations": 3,
+    "distinct_cves": 3,
+    "distinct_ips": 1,
+    "companies": 1
+  },
+  {
+    "size_category": "Large",
+    "severity": "MEDIUM",
+    "evidence_status": "NEEDS_MANUAL_REVIEW",
+    "ip_cve_observations": 2,
+    "distinct_cves": 1,
+    "distinct_ips": 2,
+    "companies": 2
+  },
+  {
+    "size_category": "Large",
+    "severity": "MEDIUM",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 27,
+    "distinct_cves": 17,
+    "distinct_ips": 6,
+    "companies": 4
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "CRITICAL",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 26,
+    "distinct_cves": 19,
+    "distinct_ips": 3,
+    "companies": 3
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "HIGH",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 78,
+    "distinct_cves": 54,
+    "distinct_ips": 5,
+    "companies": 4
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "HIGH",
+    "evidence_status": "CONFIGURATION_NOT_SATISFIED",
+    "ip_cve_observations": 3,
+    "distinct_cves": 3,
+    "distinct_ips": 2,
+    "companies": 2
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "HIGH",
+    "evidence_status": "NEEDS_MANUAL_REVIEW",
+    "ip_cve_observations": 3,
+    "distinct_cves": 2,
+    "distinct_ips": 3,
+    "companies": 2
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "HIGH",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 9,
+    "distinct_cves": 5,
+    "distinct_ips": 4,
+    "companies": 3
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "LOW",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 27,
+    "distinct_cves": 14,
+    "distinct_ips": 4,
+    "companies": 3
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "LOW",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 4,
+    "distinct_cves": 2,
+    "distinct_ips": 2,
+    "companies": 2
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "MEDIUM",
+    "evidence_status": "CONFIGURATION_MATCH_CANDIDATE",
+    "ip_cve_observations": 85,
+    "distinct_cves": 50,
+    "distinct_ips": 11,
+    "companies": 6
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "MEDIUM",
+    "evidence_status": "CONFIGURATION_NOT_SATISFIED",
+    "ip_cve_observations": 1,
+    "distinct_cves": 1,
+    "distinct_ips": 1,
+    "companies": 1
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "MEDIUM",
+    "evidence_status": "NEEDS_MANUAL_REVIEW",
+    "ip_cve_observations": 3,
+    "distinct_cves": 2,
+    "distinct_ips": 3,
+    "companies": 2
+  },
+  {
+    "size_category": "Mid-sized",
+    "severity": "MEDIUM",
+    "evidence_status": "NO_MATCH",
+    "ip_cve_observations": 18,
+    "distinct_cves": 11,
+    "distinct_ips": 5,
+    "companies": 4
+  }
+]

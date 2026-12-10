@@ -1,0 +1,212 @@
+[
+  {
+    "company_id": "C001",
+    "current_legal_name": "Tata Consultancy Services Limited",
+    "official_domain": "tcs.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 78
+  },
+  {
+    "company_id": "C002",
+    "current_legal_name": "Infosys Limited",
+    "official_domain": "infosys.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 92
+  },
+  {
+    "company_id": "C003",
+    "current_legal_name": "Wipro Limited",
+    "official_domain": "wipro.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 69
+  },
+  {
+    "company_id": "C004",
+    "current_legal_name": "HCL Technologies Limited",
+    "official_domain": "hcltech.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 102
+  },
+  {
+    "company_id": "C005",
+    "current_legal_name": "Tech Mahindra Limited",
+    "official_domain": "techmahindra.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 37
+  },
+  {
+    "company_id": "C006",
+    "current_legal_name": "LTM Limited",
+    "official_domain": "ltm.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 185
+  },
+  {
+    "company_id": "C007",
+    "current_legal_name": "Mphasis Limited",
+    "official_domain": "mphasis.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 71
+  },
+  {
+    "company_id": "C008",
+    "current_legal_name": "Persistent Systems Limited",
+    "official_domain": "persistent.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 35
+  },
+  {
+    "company_id": "C009",
+    "current_legal_name": "Coforge Limited",
+    "official_domain": "coforge.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 43
+  },
+  {
+    "company_id": "C010",
+    "current_legal_name": "Hexaware Technologies Limited",
+    "official_domain": "hexaware.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 34
+  },
+  {
+    "company_id": "C011",
+    "current_legal_name": "Cyient Limited",
+    "official_domain": "cyient.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 21
+  },
+  {
+    "company_id": "C012",
+    "current_legal_name": "Zensar Technologies Limited",
+    "official_domain": "zensar.com",
+    "collection_status": "success",
+    "observed_dns_name_count": 30
+  },
+  {
+    "company_id": "C013",
+    "current_legal_name": "Birlasoft Limited",
+    "official_domain": "birlasoft.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C014",
+    "current_legal_name": "Sonata Software Limited",
+    "official_domain": "sonata-software.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C015",
+    "current_legal_name": "KPIT Technologies Limited",
+    "official_domain": "kpit.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C016",
+    "current_legal_name": "Tata Elxsi Limited",
+    "official_domain": "tataelxsi.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C017",
+    "current_legal_name": "Happiest Minds Technologies Limited",
+    "official_domain": "happiestminds.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C018",
+    "current_legal_name": "Mastek Limited",
+    "official_domain": "mastek.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C019",
+    "current_legal_name": "L&T Technology Services Limited",
+    "official_domain": "ltts.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C020",
+    "current_legal_name": "Oracle Financial Services Software Limited",
+    "official_domain": "oracle.com",
+    "collection_status": "skipped",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C021",
+    "current_legal_name": "Genpact Limited",
+    "official_domain": "genpact.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C023",
+    "current_legal_name": "ExlService Holdings, Inc.",
+    "official_domain": "exlservice.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C024",
+    "current_legal_name": "Firstsource Solutions Limited",
+    "official_domain": "firstsource.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C025",
+    "current_legal_name": "Hinduja Global Solutions Limited",
+    "official_domain": "hgs.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C026",
+    "current_legal_name": "Datamatics Global Services Limited",
+    "official_domain": "datamatics.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C027",
+    "current_legal_name": "Tanla Platforms Limited",
+    "official_domain": "tanla.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C028",
+    "current_legal_name": "Intellect Design Arena Limited",
+    "official_domain": "intellectdesign.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C029",
+    "current_legal_name": "Newgen Software Technologies Limited",
+    "official_domain": "newgensoft.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "C030",
+    "current_legal_name": "RateGain Travel Technologies Limited",
+    "official_domain": "rategain.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  },
+  {
+    "company_id": "A031",
+    "current_legal_name": "R Systems International Limited",
+    "official_domain": "rsystems.com",
+    "collection_status": "rate_limited",
+    "observed_dns_name_count": 0
+  }
+]

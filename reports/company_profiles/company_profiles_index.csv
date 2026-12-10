@@ -1,0 +1,36 @@
+﻿company_id,company_name,official_domain,size_category,ip_cve_observations,unique_cves_observed,kev_configuration_match_observations,high_epss_configuration_candidate_observations,certificate_observations,certificate_collection_status,company_review_priority,json_profile,markdown_profile
+C001,Tata Consultancy Services Limited,tcs.com,Large,0,0,0,0,106,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C001.json,reports\company_profiles\markdown\C001.md
+C002,Infosys Limited,infosys.com,Large,8,8,0,2,1000,DAILY_REQUEST_LIMIT_REACHED,P2_HIGH_EPSS_CANDIDATE,reports\company_profiles\json\C002.json,reports\company_profiles\markdown\C002.md
+C003,Wipro Limited,wipro.com,Large,6,6,1,3,166,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C003.json,reports\company_profiles\markdown\C003.md
+C004,HCL Technologies Limited,hcltech.com,Large,2,2,1,1,365,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C004.json,reports\company_profiles\markdown\C004.md
+C005,Tech Mahindra Limited,techmahindra.com,Large,0,0,0,0,122,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C005.json,reports\company_profiles\markdown\C005.md
+C006,LTM Limited,ltm.com,Large,205,205,3,33,253,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C006.json,reports\company_profiles\markdown\C006.md
+C007,Mphasis Limited,mphasis.com,Large,0,0,0,0,201,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C007.json,reports\company_profiles\markdown\C007.md
+C008,Persistent Systems Limited,persistent.com,Large,0,0,0,0,91,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C008.json,reports\company_profiles\markdown\C008.md
+C009,Coforge Limited,coforge.com,Large,12,6,2,6,149,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C009.json,reports\company_profiles\markdown\C009.md
+C010,Hexaware Technologies Limited,hexaware.com,Large,0,0,0,0,49,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C010.json,reports\company_profiles\markdown\C010.md
+C011,Cyient Limited,cyient.com,Large,0,0,0,0,162,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C011.json,reports\company_profiles\markdown\C011.md
+C012,Zensar Technologies Limited,zensar.com,Large,0,0,0,0,62,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C012.json,reports\company_profiles\markdown\C012.md
+C013,Birlasoft Limited,birlasoft.com,Large,0,0,0,0,20,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C013.json,reports\company_profiles\markdown\C013.md
+C014,Sonata Software Limited,sonata-software.com,Large,0,0,0,0,37,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C014.json,reports\company_profiles\markdown\C014.md
+C015,KPIT Technologies Limited,kpit.com,Large,6,6,1,3,63,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C015.json,reports\company_profiles\markdown\C015.md
+C016,Tata Elxsi Limited,tataelxsi.com,Mid-sized,0,0,0,0,46,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C016.json,reports\company_profiles\markdown\C016.md
+C017,Happiest Minds Technologies Limited,happiestminds.com,Mid-sized,0,0,0,0,555,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C017.json,reports\company_profiles\markdown\C017.md
+C018,Mastek Limited,mastek.com,Mid-sized,0,0,0,0,101,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C018.json,reports\company_profiles\markdown\C018.md
+C019,L&T Technology Services Limited,ltts.com,Large,0,0,0,0,33,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C019.json,reports\company_profiles\markdown\C019.md
+C020,Oracle Financial Services Software Limited,oracle.com,Large,0,0,0,0,0,SKIPPED_PARENT_DOMAIN_ATTRIBUTION,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C020.json,reports\company_profiles\markdown\C020.md
+C021,Genpact Limited,genpact.com,Large,375,351,13,24,708,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C021.json,reports\company_profiles\markdown\C021.md
+C023,"ExlService Holdings, Inc.",exlservice.com,Large,0,0,0,0,1000,PAGE_LIMIT_REACHED,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C023.json,reports\company_profiles\markdown\C023.md
+C024,Firstsource Solutions Limited,firstsource.com,Large,0,0,0,0,125,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C024.json,reports\company_profiles\markdown\C024.md
+C025,Hinduja Global Solutions Limited,hgs.com,Mid-sized,0,0,0,0,378,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C025.json,reports\company_profiles\markdown\C025.md
+C026,Datamatics Global Services Limited,datamatics.com,Mid-sized,0,0,0,0,144,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C026.json,reports\company_profiles\markdown\C026.md
+C027,Tanla Platforms Limited,tanla.com,Mid-sized,100,100,2,10,68,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C027.json,reports\company_profiles\markdown\C027.md
+C028,Intellect Design Arena Limited,intellectdesign.com,Mid-sized,7,7,1,3,93,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\C028.json,reports\company_profiles\markdown\C028.md
+C029,Newgen Software Technologies Limited,newgensoft.com,Mid-sized,0,0,0,0,27,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C029.json,reports\company_profiles\markdown\C029.md
+C030,RateGain Travel Technologies Limited,rategain.com,Mid-sized,0,0,0,0,200,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\C030.json,reports\company_profiles\markdown\C030.md
+A031,R Systems International Limited,rsystems.com,Mid-sized,2,2,1,1,157,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\A031.json,reports\company_profiles\markdown\A031.md
+A032,eClerx Services Limited,eclerx.com,Mid-sized,15,10,3,8,318,SUCCESS,P1_KEV_CANDIDATE,reports\company_profiles\json\A032.json,reports\company_profiles\markdown\A032.md
+A033,Aurionpro Solutions Limited,aurionpro.com,Mid-sized,0,0,0,0,45,SUCCESS,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\A033.json,reports\company_profiles\markdown\A033.md
+A034,3i Infotech Limited,3i-infotech.com,Mid-sized,59,59,0,0,4,SUCCESS,P3_CONFIGURATION_CANDIDATE,reports\company_profiles\json\A034.json,reports\company_profiles\markdown\A034.md
+A035,Saksoft Limited,saksoft.com,Mid-sized,74,45,0,3,100,DAILY_REQUEST_LIMIT_REACHED,P2_HIGH_EPSS_CANDIDATE,reports\company_profiles\json\A035.json,reports\company_profiles\markdown\A035.md
+A036,Sasken Technologies Limited,sasken.com,Mid-sized,0,0,0,0,0,NOT_AVAILABLE,NO_INDEXED_CVE_OBSERVATIONS,reports\company_profiles\json\A036.json,reports\company_profiles\markdown\A036.md

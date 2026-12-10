@@ -1,0 +1,31 @@
+﻿company_id,current_legal_name,official_domain,collection_status,observed_dns_name_count
+C001,Tata Consultancy Services Limited,tcs.com,success,78
+C002,Infosys Limited,infosys.com,success,92
+C003,Wipro Limited,wipro.com,success,69
+C004,HCL Technologies Limited,hcltech.com,success,102
+C005,Tech Mahindra Limited,techmahindra.com,success,37
+C006,LTM Limited,ltm.com,success,185
+C007,Mphasis Limited,mphasis.com,success,71
+C008,Persistent Systems Limited,persistent.com,success,35
+C009,Coforge Limited,coforge.com,success,43
+C010,Hexaware Technologies Limited,hexaware.com,success,34
+C011,Cyient Limited,cyient.com,success,21
+C012,Zensar Technologies Limited,zensar.com,success,30
+C013,Birlasoft Limited,birlasoft.com,rate_limited,0
+C014,Sonata Software Limited,sonata-software.com,rate_limited,0
+C015,KPIT Technologies Limited,kpit.com,rate_limited,0
+C016,Tata Elxsi Limited,tataelxsi.com,rate_limited,0
+C017,Happiest Minds Technologies Limited,happiestminds.com,rate_limited,0
+C018,Mastek Limited,mastek.com,rate_limited,0
+C019,L&T Technology Services Limited,ltts.com,rate_limited,0
+C020,Oracle Financial Services Software Limited,oracle.com,skipped,0
+C021,Genpact Limited,genpact.com,rate_limited,0
+C023,"ExlService Holdings, Inc.",exlservice.com,rate_limited,0
+C024,Firstsource Solutions Limited,firstsource.com,rate_limited,0
+C025,Hinduja Global Solutions Limited,hgs.com,rate_limited,0
+C026,Datamatics Global Services Limited,datamatics.com,rate_limited,0
+C027,Tanla Platforms Limited,tanla.com,rate_limited,0
+C028,Intellect Design Arena Limited,intellectdesign.com,rate_limited,0
+C029,Newgen Software Technologies Limited,newgensoft.com,rate_limited,0
+C030,RateGain Travel Technologies Limited,rategain.com,rate_limited,0
+A031,R Systems International Limited,rsystems.com,rate_limited,0

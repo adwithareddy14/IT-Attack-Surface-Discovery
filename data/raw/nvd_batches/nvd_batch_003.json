@@ -1,0 +1,4892 @@
+{
+  "resultsPerPage": 24,
+  "startIndex": 0,
+  "totalResults": 24,
+  "format": "NVD_CVE",
+  "version": "2.0",
+  "timestamp": "2026-12-04T14:01:38.284",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2026-44186",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-06-08T16:16:40.453",
+        "lastModified": "2026-07-23T07:10:00.113",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in the mod_proxy_ftp module in Apache HTTP Server with an attacker controlled backend FTP server.\n\nThis issue affects undefined: from 2.4.0 through 2.4.67.\n\nUsers are recommended to upgrade to version 2.4.68, which fixes the issue."
+          },
+          {
+            "lang": "es",
+            "value": "Bucle con condici\u00f3n de salida inalcanzable ('Bucle infinito') vulnerabilidad en el m\u00f3dulo mod_proxy_ftp en el Servidor HTTP Apache con un servidor FTP de backend controlado por el atacante.\n\nEste problema afecta a indefinido: desde 2.4.0 hasta 2.4.67.\n\nSe recomienda a los usuarios actualizar a la versi\u00f3n 2.4.68, que corrige el problema."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.67",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+                "baseScore": 7.3,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "LOW",
+                "availabilityImpact": "LOW"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.4
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-06-09T12:20:03.384693Z",
+                "id": "CVE-2026-44186",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-835"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.68",
+                    "matchCriteriaId": "03F07E89-F9BF-4913-8250-F79447AA6EBD"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/06/08/13",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-44631",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-06-08T16:16:40.583",
+        "lastModified": "2026-07-23T07:10:00.113",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Buffer Underwrite vulnerability in Apache HTTP Server on crafted regular expressions in the configuration.\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.67.\n\nUsers are recommended to upgrade to version 2.4.68, which fixes the issue."
+          },
+          {
+            "lang": "es",
+            "value": "Vulnerabilidad de escritura insuficiente de b\u00fafer en el Servidor HTTP Apache en expresiones regulares manipuladas en la configuraci\u00f3n.\n\nEste problema afecta al Servidor HTTP Apache: desde 2.4.0 hasta 2.4.67.\n\nSe recomienda a los usuarios actualizar a la versi\u00f3n 2.4.68, la cual corrige el problema."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.67",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-06-08T19:43:09.481041Z",
+                "id": "CVE-2026-44631",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-124"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.68",
+                    "matchCriteriaId": "03F07E89-F9BF-4913-8250-F79447AA6EBD"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/06/08/14",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-45447",
+        "sourceIdentifier": "openssl-security@openssl.org",
+        "published": "2026-06-09T17:17:19.277",
+        "lastModified": "2026-09-18T13:18:26.343",
+        "vulnStatus": "Modified",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Issue summary: A specially crafted PKCS#7 or S/MIME signed message could\ntrigger a use-after-free during PKCS#7 signature verification.\n\nImpact summary: A use-after-free may result in process crashes, heap\ncorruption, or potentially remote code execution.\n\nWhen processing a PKCS#7 or S/MIME signed message, if the SignedData\ndigestAlgorithms field is present as an empty ASN.1 SET, OpenSSL may\nincorrectly free a caller-owned BIO during PKCS7_verify(). A subsequent\nuse of the BIO by the calling application results in a use-after-free\ncondition.\n\nIn the common case this occurs when the application later calls\nBIO_free() on the BIO originally passed to PKCS7_verify(). Depending\non allocator behavior and application-specific BIO usage patterns, this\nmay result in a crash or other memory corruption. In some application\ncontexts this may potentially be exploitable for remote code execution.\n\nApplications that process PKCS#7 or S/MIME signed messages using OpenSSL\nPKCS#7 APIs may be affected. Applications using the CMS APIs for this\nprocessing are not affected.\n\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this\nissue, as the affected code is outside the OpenSSL FIPS module boundary."
+          },
+          {
+            "lang": "es",
+            "value": "Resumen del problema: Un mensaje firmado PKCS#7 o S/MIME especialmente dise\u00f1ado podr\u00eda desencadenar un uso despu\u00e9s de liberaci\u00f3n durante la verificaci\u00f3n de firma PKCS#7.\n\nResumen del impacto: Un uso despu\u00e9s de liberaci\u00f3n puede resultar en ca\u00eddas de proceso, corrupci\u00f3n de heap o potencialmente ejecuci\u00f3n remota de c\u00f3digo.\n\nAl procesar un mensaje firmado PKCS#7 o S/MIME, si el campo digestAlgorithms de SignedData est\u00e1 presente como un SET ASN.1 vac\u00edo, OpenSSL puede liberar incorrectamente un BIO propiedad del llamador durante PKCS7_verify(). Un uso posterior del BIO por la aplicaci\u00f3n llamadora resulta en una condici\u00f3n de uso despu\u00e9s de liberaci\u00f3n.\n\nEn el caso com\u00fan, esto ocurre cuando la aplicaci\u00f3n llama posteriormente a BIO_free() en el BIO pasado originalmente a PKCS7_verify(). Dependiendo del comportamiento del asignador y de los patrones de uso de BIO espec\u00edficos de la aplicaci\u00f3n, esto puede resultar en una ca\u00edda u otra corrupci\u00f3n de memoria. En algunos contextos de aplicaci\u00f3n, esto podr\u00eda ser potencialmente explotable para ejecuci\u00f3n remota de c\u00f3digo.\n\nLas aplicaciones que procesan mensajes firmados PKCS#7 o S/MIME utilizando las APIs PKCS#7 de OpenSSL pueden verse afectadas. Las aplicaciones que utilizan las APIs CMS para este procesamiento no se ven afectadas.\n\nLos m\u00f3dulos FIPS en 4.0, 3.6, 3.5, 3.4 y 3.0 no se ven afectados por este problema, ya que el c\u00f3digo afectado est\u00e1 fuera del l\u00edmite del m\u00f3dulo FIPS de OpenSSL."
+          }
+        ],
+        "affected": [
+          {
+            "source": "openssl-security@openssl.org",
+            "affectedData": [
+              {
+                "vendor": "OpenSSL",
+                "product": "OpenSSL",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "4.0.0",
+                    "lessThan": "4.0.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.6.0",
+                    "lessThan": "3.6.3",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.5.0",
+                    "lessThan": "3.5.7",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.4.0",
+                    "lessThan": "3.4.6",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.0.21",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.1.1",
+                    "lessThan": "1.1.1zh",
+                    "versionType": "custom",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.0.2",
+                    "lessThan": "1.0.2zq",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c",
+            "affectedData": [
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 10",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:10.2"
+                ],
+                "versions": [
+                  {
+                    "version": "1:3.5.5-4.el10_2",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 6 Extended Lifecycle Support  - EXTENSION",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:rhel_els:6"
+                ],
+                "versions": [
+                  {
+                    "version": "0:1.0.1e-61.el6_10.1",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 7 Extended Lifecycle Support",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:rhel_els:7"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.0.2k-26.el7_9.2",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl10",
+                "cpes": [
+                  "cpe:/a:redhat:enterprise_linux:8"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.0.2o-4.el8_10.3",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:8"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-16.el8_6",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:rhel_eus_long_life:8.6"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-16.el8_6",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8.8 Telecommunications Update Service",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl10",
+                "cpes": [
+                  "cpe:/a:redhat:rhel_tus:8.8"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.0.2o-4.el8_8.1",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8.8 Telecommunications Update Service",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:rhel_tus:8.8"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-16.el8_6",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl10",
+                "cpes": [
+                  "cpe:/a:redhat:rhel_e4s:8.8"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.0.2o-4.el8_8.1",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/o:redhat:rhel_e4s:8.8"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-16.el8_6",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/a:redhat:enterprise_linux:9",
+                  "cpe:/o:redhat:enterprise_linux:9"
+                ],
+                "versions": [
+                  {
+                    "version": "1:3.5.5-4.el9_8",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl11",
+                "cpes": [
+                  "cpe:/a:redhat:enterprise_linux:9"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-5.el9_8.4",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl11",
+                "cpes": [
+                  "cpe:/a:redhat:rhel_e4s:9.2"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-4.el9_2.2",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl11",
+                "cpes": [
+                  "cpe:/a:redhat:rhel_e4s:9.4"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-5.el9_4.3",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "compat-openssl11",
+                "cpes": [
+                  "cpe:/a:redhat:rhel_eus:9.6"
+                ],
+                "versions": [
+                  {
+                    "version": "1:1.1.1k-5.el9_6.3",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat OpenShift Container Platform 4.12",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "rhcos",
+                "cpes": [
+                  "cpe:/a:redhat:openshift:4.12::el8"
+                ],
+                "versions": [
+                  {
+                    "version": "412.86.202608241157-0",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Cost Management 4",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "costmanagement/costmanagement-metrics-rhel9-operator",
+                "cpes": [
+                  "cpe:/a:redhat:cost_management:4::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1783539156",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "multicluster engine for Kubernetes 2.8",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "multicluster-engine/console-mce-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:multicluster_engine:2.8::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1785078604",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Advanced Cluster Management for Kubernetes 2.13",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhacm2/console-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:acm:2.13::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1785078581",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Discovery 2",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "discovery/discovery-server-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:discovery:2::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1782159791",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Discovery 2",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "discovery/discovery-ui-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:discovery:2::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1782166952",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Insights proxy 1.5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "insights-proxy/insights-proxy-container-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:insights_proxy:1.5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1782890503",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/cds-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1781525684",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/haproxy-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1781525671",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/installer-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1781525693",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/rhua-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1781525739",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/cds-kubernetes-tp-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1787241211",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/installer-tp-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1787135742",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Update Infrastructure 5",
+                "defaultStatus": "affected",
+                "collectionURL": "https://catalog.redhat.com/software/containers/",
+                "packageName": "rhui5/rhua-tp-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:rhui:5::el9"
+                ],
+                "versions": [
+                  {
+                    "version": "1787241260",
+                    "lessThan": "*",
+                    "versionType": "rpm",
+                    "status": "unaffected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Multicluster Engine for Kubernetes",
+                "defaultStatus": "unknown",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "multicluster-engine/hive-rhel9",
+                "cpes": [
+                  "cpe:/a:redhat:multicluster_engine"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Multicluster Engine for Kubernetes",
+                "defaultStatus": "unknown",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "multicluster-engine/hypershift-rhel9-operator",
+                "cpes": [
+                  "cpe:/a:redhat:multicluster_engine"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 10",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "edk2",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:10"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 10",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:10"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 10",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim-unsigned-aarch64",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:10"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 10",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim-unsigned-x64",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:10"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 7",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "ovmf",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:7"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 7",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim-signed",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:7"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "edk2",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:8"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "mingw-openssl",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:8"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:8"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 8",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim-unsigned-x64",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:8"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "edk2",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:9"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:9"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim-unsigned-aarch64",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:9"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Enterprise Linux 9",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "shim-unsigned-x64",
+                "cpes": [
+                  "cpe:/o:redhat:enterprise_linux:9"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "chunkah",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "netavark",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openshell",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openssl3",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "python-cryptography",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "ruby3.3",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "ruby3.4",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "ruby4.0",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "rust",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "rust-bootupd",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "rust-podman-sequoia",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat Hardened Images",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "unbound",
+                "cpes": [
+                  "cpe:/a:redhat:hummingbird:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat JBoss Core Services",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "jbcs-httpd24-openssl",
+                "cpes": [
+                  "cpe:/a:redhat:jboss_core_services:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat JBoss Core Services",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "jbcs-openssl-win6-x86_64.zip",
+                "cpes": [
+                  "cpe:/a:redhat:jboss_core_services:1"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat JBoss Web Server 6",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "jws-optional-native-components-win6-x86_64.zip",
+                "cpes": [
+                  "cpe:/a:redhat:jboss_enterprise_web_server:6"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat JBoss Web Server 7",
+                "defaultStatus": "unaffected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "jws-optional-native-components-win6-x86_64.zip",
+                "cpes": [
+                  "cpe:/a:redhat:jboss_enterprise_web_server:7"
+                ]
+              },
+              {
+                "vendor": "Red Hat",
+                "product": "Red Hat OpenShift Container Platform 4",
+                "defaultStatus": "affected",
+                "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+                "packageName": "openshift/ose-rhel-coreos-8",
+                "cpes": [
+                  "cpe:/a:redhat:openshift:4"
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 8.8,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 2.8,
+              "impactScore": 5.9
+            },
+            {
+              "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 8.1,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "HIGH",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 2.2,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-06-10T03:59:38.212378Z",
+                "id": "CVE-2026-45447",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "openssl-security@openssl.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-416"
+              }
+            ]
+          },
+          {
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-825"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.0.2",
+                    "versionEndExcluding": "1.0.2zq",
+                    "matchCriteriaId": "F534B804-67B6-49DA-8A86-0FF21E512908"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.1.1",
+                    "versionEndExcluding": "1.1.1zh",
+                    "matchCriteriaId": "43EFE1E3-4049-4EE6-A2AE-BDBA38E6870F"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.0.0",
+                    "versionEndExcluding": "3.0.21",
+                    "matchCriteriaId": "EDB88756-EDFE-4886-A267-3F19342A6042"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.4.0",
+                    "versionEndExcluding": "3.4.6",
+                    "matchCriteriaId": "BF7E21E7-AEC0-4882-B1F1-2D056B506F22"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.5.0",
+                    "versionEndExcluding": "3.5.7",
+                    "matchCriteriaId": "6B6B9930-C549-4D88-9784-AF32CCDDB87A"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.6.0",
+                    "versionEndExcluding": "3.6.3",
+                    "matchCriteriaId": "D41B3C45-EC73-4DC8-989D-B2E2792E102F"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:4.0.0:-:*:*:*:*:*:*",
+                    "matchCriteriaId": "6E881B9A-1A0A-4BC0-8160-20C00561167D"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/openssl/openssl/commit/3aad5eb7af4de4ee0633c30a8541a54d9bbde63c",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/7d4a980c62258c5910cc883936e0c8dbab4d75a8",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/9dfd688ad2290fc5075cacbc9bf0c9a93eefed54",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/a541ae8bfe849a30cc885e8780715c0f488e496c",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/c505d7559da5d5f9f2c3913c6883a5562ce7273e",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://openssl-library.org/news/secadv/20260609.txt",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:25237",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:25239",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:26275",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:26319",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:29197",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:34102",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:35869",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:36215",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:36217",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:39009",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:39012",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:39981",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:44438",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:47735",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:47737",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:58563",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:58981",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:59831",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/errata/RHSA-2026:66524",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://access.redhat.com/security/cve/CVE-2026-45447",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2481898",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          },
+          {
+            "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-45447.json",
+            "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-7383",
+        "sourceIdentifier": "openssl-security@openssl.org",
+        "published": "2026-06-09T17:17:50.337",
+        "lastModified": "2026-07-23T08:10:00.137",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Issue summary: A signed integer overflow when sizing the destination\nbuffer for Unicode output in ASN1_mbstring_ncopy() can lead to a heap\nbuffer overflow.\n\nImpact summary: A heap buffer overflow may lead to a crash or possibly\nattacker controlled code execution or other undefined behaviour.\n\nIn ASN1_mbstring_copy() and ASN1_mbstring_ncopy() the destination\nsize for Unicode output is computed in a signed int: by left shift\nof the input character count for BMPSTRING (UTF-16) and\nUNIVERSALSTRING (UTF-32), and by summing per-character byte counts\nfor UTF8STRING. The calculation overflows when the input reaches\naround 2^30 characters. In the worst case (UNIVERSALSTRING at 2^30\ncharacters) the size wraps to zero, OPENSSL_malloc(1) is called, and\nthe subsequent character copy writes several gigabytes past the\none-byte allocation.\n\nX.509 certificate processing routes through ASN1_STRING_set_by_NID(),\nwhose DIRSTRING_TYPE mask excludes UNIVERSALSTRING and whose per-NID\nsize limits cap the input length; no network protocol or\ncertificate-handling path in OpenSSL exercises the overflow.\nTriggering the bug requires an application that calls\nASN1_mbstring_copy() or ASN1_mbstring_ncopy() directly, or registers\na custom string type via ASN1_STRING_TABLE_add(), with\nattacker-controlled input on the order of half a gigabyte or more.\nFor these reasons this issue was assigned Low severity.\n\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4 and 3.0 are not affected by\nthis issue, as the affected code is outside the OpenSSL FIPS module\nboundary."
+          },
+          {
+            "lang": "es",
+            "value": "Resumen del problema: Un desbordamiento de entero con signo al dimensionar el b\u00fafer de destino para la salida Unicode en ASN1_mbstring_ncopy() puede conducir a un desbordamiento de b\u00fafer de pila.\n\nResumen del impacto: Un desbordamiento de b\u00fafer de pila puede conducir a un fallo o posiblemente a la ejecuci\u00f3n de c\u00f3digo controlado por el atacante u otro comportamiento indefinido.\n\nEn ASN1_mbstring_copy() y ASN1_mbstring_ncopy() el tama\u00f1o de destino para la salida Unicode se calcula en un entero con signo: mediante un desplazamiento a la izquierda del recuento de caracteres de entrada para BMPSTRING (UTF-16) y UNIVERSALSTRING (UTF-32), y sumando los recuentos de bytes por car\u00e1cter para UTF8STRING. El c\u00e1lculo desborda cuando la entrada alcanza alrededor de 2^30 caracteres. En el peor de los casos (UNIVERSALSTRING con 2^30 caracteres) el tama\u00f1o se ajusta a cero, se llama a OPENSSL_malloc(1), y la copia de caracteres subsiguiente escribe varios gigabytes m\u00e1s all\u00e1 de la asignaci\u00f3n de un byte.\n\nEl procesamiento de certificados X.509 se encamina a trav\u00e9s de ASN1_STRING_set_by_NID(), cuya m\u00e1scara DIRSTRING_TYPE excluye UNIVERSALSTRING y cuyos l\u00edmites de tama\u00f1o por NID restringen la longitud de entrada; ning\u00fan protocolo de red o ruta de manejo de certificados en OpenSSL ejerce el desbordamiento. Activar el error requiere una aplicaci\u00f3n que llama a ASN1_mbstring_copy() o ASN1_mbstring_ncopy() directamente, o registra un tipo de cadena personalizado a trav\u00e9s de ASN1_STRING_TABLE_add(), con entrada controlada por el atacante del orden de medio gigabyte o m\u00e1s. Por estas razones, a este problema se le asign\u00f3 una severidad Baja.\n\nLos m\u00f3dulos FIPS en 4.0, 3.6, 3.5, 3.4 y 3.0 no se ven afectados por este problema, ya que el c\u00f3digo afectado est\u00e1 fuera del l\u00edmite del m\u00f3dulo FIPS de OpenSSL."
+          }
+        ],
+        "affected": [
+          {
+            "source": "openssl-security@openssl.org",
+            "affectedData": [
+              {
+                "vendor": "OpenSSL",
+                "product": "OpenSSL",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "4.0.0",
+                    "lessThan": "4.0.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.6.0",
+                    "lessThan": "3.6.3",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.5.0",
+                    "lessThan": "3.5.7",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.4.0",
+                    "lessThan": "3.4.6",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.0.21",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.1.1",
+                    "lessThan": "1.1.1zh",
+                    "versionType": "custom",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.0.2",
+                    "lessThan": "1.0.2zq",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 8.1,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "HIGH",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 2.2,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-06-09T00:00:00+00:00",
+                "id": "CVE-2026-7383",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "openssl-security@openssl.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-787"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.0.2",
+                    "versionEndExcluding": "1.0.2zq",
+                    "matchCriteriaId": "F534B804-67B6-49DA-8A86-0FF21E512908"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.1.1",
+                    "versionEndExcluding": "1.1.1zh",
+                    "matchCriteriaId": "43EFE1E3-4049-4EE6-A2AE-BDBA38E6870F"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.0.0",
+                    "versionEndExcluding": "3.0.21",
+                    "matchCriteriaId": "EDB88756-EDFE-4886-A267-3F19342A6042"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.4.0",
+                    "versionEndExcluding": "3.4.6",
+                    "matchCriteriaId": "BF7E21E7-AEC0-4882-B1F1-2D056B506F22"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.5.0",
+                    "versionEndExcluding": "3.5.7",
+                    "matchCriteriaId": "6B6B9930-C549-4D88-9784-AF32CCDDB87A"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.6.0",
+                    "versionEndExcluding": "3.6.3",
+                    "matchCriteriaId": "D41B3C45-EC73-4DC8-989D-B2E2792E102F"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:4.0.0:-:*:*:*:*:*:*",
+                    "matchCriteriaId": "6E881B9A-1A0A-4BC0-8160-20C00561167D"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/openssl/openssl/commit/4f8d2bddaa2c8e06f9c33390ee1717059a6e4be6",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/80c15faaf78042bbb8654a0e234c50c381732f74",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/bd17511070fb39a67bfa19682affb765e706a974",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/c332adaced43bcbb85f97410597e951c11ec3083",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/d32350ae8ef7426718f5aa9e383d4b51398ee255",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://openssl-library.org/news/secadv/20260609.txt",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-9076",
+        "sourceIdentifier": "openssl-security@openssl.org",
+        "published": "2026-06-09T17:17:50.997",
+        "lastModified": "2026-07-23T08:10:00.137",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Issue summary: When CMS password-based decryption (RFC 3211 / PWRI key unwrap)\nprocesses attacker-supplied CMS data, an attacker-chosen stream-mode KEK\ncipher can trigger a heap out-of-bounds read in kek_unwrap_key().\n\nImpact summary: A heap buffer over-read may trigger a crash which leads to\nDenial of Service for an application if the input buffer ends at a memory\npage boundary and the following page is unmapped. There is no information\ndisclosure as the over-read bytes are not revealed to the attacker.\n\nThe key unwrapping function performs a check-byte test as specified in the\nRFC that reads 7 bytes from a heap allocation that is based on the wrapped\nkey length from the message. There is a minimum length check based on the\nblock length of the wrapping cipher. However the cipher is selected from\nan OID carried in the attacker's PWRI keyEncryptionAlgorithm with no\nrequirement that the cipher be a block cipher. When an attacker selects\na stream-mode cipher the guard will be ineffective and the allocated buffer\ncontaining the unwrapped key can be too small to fit the check-bytes\nspecified in the RFC and a buffer over-read can happen.\n\nApplications calling CMS_decrypt() or CMS_decrypt_set1_password()\n(equivalently openssl cms -decrypt -pwri_password ...) on untrusted CMS\ndata are vulnerable to this issue. No password knowledge is required: the\nover-read happens during the unwrap attempt before any authentication\nsucceeds.\n\nThe over-read is limited to a few bytes and is not written to output, so\nthere is no information disclosure. Triggering a crash requires the\nallocation to border unmapped memory, which is unlikely with the normal\nallocator.\n\nThe FIPS modules are not affected by this issue."
+          },
+          {
+            "lang": "es",
+            "value": "Resumen del problema: Cuando el descifrado basado en contrase\u00f1a de CMS (RFC 3211 / desenvolvimiento de clave PWRI) procesa datos CMS suministrados por el atacante, un cifrado KEK en modo de flujo elegido por el atacante puede desencadenar una lectura fuera de l\u00edmites en el heap en kek_unwrap_key().\n\nResumen del impacto: Una lectura excesiva del b\u00fafer del heap puede desencadenar un fallo que lleva a la denegaci\u00f3n de servicio para una aplicaci\u00f3n si el b\u00fafer de entrada termina en un l\u00edmite de p\u00e1gina de memoria y la p\u00e1gina siguiente no est\u00e1 mapeada. No hay revelaci\u00f3n de informaci\u00f3n ya que los bytes le\u00eddos en exceso no se revelan al atacante.\n\nLa funci\u00f3n de desenvolvimiento de clave realiza una prueba de bytes de verificaci\u00f3n seg\u00fan lo especificado en el RFC que lee 7 bytes de una asignaci\u00f3n en el heap que se basa en la longitud de la clave envuelta del mensaje. Hay una verificaci\u00f3n de longitud m\u00ednima basada en la longitud de bloque del cifrado de envoltura. Sin embargo, el cifrado se selecciona de un OID transportado en el algoritmo de cifrado de clave PWRI del atacante sin el requisito de que el cifrado sea un cifrado de bloque. Cuando un atacante selecciona un cifrado en modo de flujo, la protecci\u00f3n ser\u00e1 ineficaz y el b\u00fafer asignado que contiene la clave desenvuelta puede ser demasiado peque\u00f1o para contener los bytes de verificaci\u00f3n especificados en el RFC y puede ocurrir una lectura excesiva del b\u00fafer.\n\nLas aplicaciones que llaman a 'CMS_decrypt()' o 'CMS_decrypt_set1_password()' (equivalentemente OpenSSL cms -decrypt -pwri_password ...) en datos CMS no confiables son vulnerables a este problema. No se requiere conocimiento de la contrase\u00f1a: la lectura excesiva ocurre durante el intento de desenvolvimiento antes de que cualquier autenticaci\u00f3n tenga \u00e9xito.\n\nLa lectura excesiva est\u00e1 limitada a unos pocos bytes y no se escribe en la salida, por lo que no hay revelaci\u00f3n de informaci\u00f3n. Desencadenar un fallo requiere que la asignaci\u00f3n limite con memoria no mapeada, lo cual es poco probable con el asignador normal.\n\nLos m\u00f3dulos FIPS no se ven afectados por este problema."
+          }
+        ],
+        "affected": [
+          {
+            "source": "openssl-security@openssl.org",
+            "affectedData": [
+              {
+                "vendor": "OpenSSL",
+                "product": "OpenSSL",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "4.0.0",
+                    "lessThan": "4.0.1",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.6.0",
+                    "lessThan": "3.6.3",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.5.0",
+                    "lessThan": "3.5.7",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.4.0",
+                    "lessThan": "3.4.6",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.0.21",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.1.1",
+                    "lessThan": "1.1.1zh",
+                    "versionType": "custom",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.0.2",
+                    "lessThan": "1.0.2zq",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-06-09T19:04:07.840133Z",
+                "id": "CVE-2026-9076",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "openssl-security@openssl.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-125"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.0.2",
+                    "versionEndExcluding": "1.0.2zq",
+                    "matchCriteriaId": "F534B804-67B6-49DA-8A86-0FF21E512908"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.1.1",
+                    "versionEndExcluding": "1.1.1zh",
+                    "matchCriteriaId": "43EFE1E3-4049-4EE6-A2AE-BDBA38E6870F"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.0.0",
+                    "versionEndExcluding": "3.0.21",
+                    "matchCriteriaId": "EDB88756-EDFE-4886-A267-3F19342A6042"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.4.0",
+                    "versionEndExcluding": "3.4.6",
+                    "matchCriteriaId": "BF7E21E7-AEC0-4882-B1F1-2D056B506F22"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.5.0",
+                    "versionEndExcluding": "3.5.7",
+                    "matchCriteriaId": "6B6B9930-C549-4D88-9784-AF32CCDDB87A"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.6.0",
+                    "versionEndExcluding": "3.6.3",
+                    "matchCriteriaId": "D41B3C45-EC73-4DC8-989D-B2E2792E102F"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:4.0.0:-:*:*:*:*:*:*",
+                    "matchCriteriaId": "6E881B9A-1A0A-4BC0-8160-20C00561167D"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/openssl/openssl/commit/05b066366842f930fadd9a6e94df98030af431bb",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/3d8d5bc1056b2f62da9fede23fedbf47e85187b0",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/715349a1d7c6db970e6815dafb90915f07307f98",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/77bf00ab13f6ff5e516535432f0328ed70ec0c26",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/eecbe330977e8d023aae1ca2d9bdbe983ef3fdc6",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://openssl-library.org/news/secadv/20260609.txt",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-54874",
+        "sourceIdentifier": "openssl-security@openssl.org",
+        "published": "2026-08-25T13:19:24.033",
+        "lastModified": "2026-09-11T21:16:28.067",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Issue summary: Receiving a DTLS record for a future epoch while a handshake\nis in progress causes OpenSSL to buffer far more memory than the record\nitself requires.\n\nImpact summary: A peer can use a small amount of network traffic to make an\nOpenSSL DTLS endpoint retain a disproportionately large amount of memory,\nwhich may lead to a Denial of Service.\n\nCWE: CWE-405: Asymmetric Resource Consumption (Amplification)\n\nDescription: While a DTLS handshake is in progress, a peer may legitimately\nhave already moved on to the next epoch (for example, having sent its\nChangeCipherSpec and Finished messages) before the local endpoint has\nprocessed the same transition, typically because of reordering on the\nunderlying UDP transport. OpenSSL buffers such early records so that they\ncan be processed once the local endpoint catches up.\n\nBuffering a record currently retains the entire read buffer it arrived in,\nwhich is sized to hold the largest possible DTLS record (around 16\nkilobytes), rather than just the bytes that make up the record itself. Up\nto 100 such records may be buffered per connection. As a result, a peer\nthat sends a stream of small forged records claiming to belong to the next\nepoch can cause an OpenSSL DTLS endpoint to retain around 1.7 megabytes of\nmemory, despite sending only a small fraction of that amount of data over\nthe network.\n\nAn attacker therefore gains a memory amplification factor of around 1200,\nand can multiply the effect across as many associations as it is able to\nopen, making this a remote memory exhaustion Denial of Service risk for\nDTLS servers. Since the memory retained per connection remains bounded,\nand any limit an application already places on the number of concurrent\nassociations also bounds the total exposure, this issue has been assessed\nas Low severity.\n\nFIPS impact: no\n\nNo FIPS modules are affected by this issue as the affected code is outside\nthe OpenSSL FIPS module boundary.\n\nOpenSSL 4.0, 3.6, 3.5, 3.4, 3.0, 1.1.1 and 1.0.2 are vulnerable to this\nissue.\n\nOpenSSL 4.0 users should upgrade to OpenSSL 4.0.2.\nOpenSSL 3.6 users should upgrade to OpenSSL 3.6.4.\nOpenSSL 3.5 users should upgrade to OpenSSL 3.5.8.\nOpenSSL 3.4 users should upgrade to OpenSSL 3.4.7.\nOpenSSL 3.0 users should upgrade to OpenSSL 3.0.22.\n\nPremium support customers only:\nOpenSSL 1.1.1 users should upgrade to OpenSSL 1.1.1zi\nOpenSSL 1.0.2 users should upgrade to OpenSSL 1.0.2zr\n\nThis issue was reported on 18 May 2026 by Amazon Web Services.\nThe fix has been developed by Matt Caswell.\n\n-- cut (non-publishing metadata for internal use) --\nReported by: Amazon Web Services\nFixed by: Matt Caswell"
+          }
+        ],
+        "affected": [
+          {
+            "source": "openssl-security@openssl.org",
+            "affectedData": [
+              {
+                "vendor": "OpenSSL",
+                "product": "OpenSSL",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "4.0.0",
+                    "lessThan": "4.0.2",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.6.0",
+                    "lessThan": "3.6.4",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.5.0",
+                    "lessThan": "3.5.8",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.4.0",
+                    "lessThan": "3.4.7",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.0.22",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.1.1",
+                    "lessThan": "1.1.1zi",
+                    "versionType": "custom",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.0.2",
+                    "lessThan": "1.0.2zr",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-08-25T14:28:32.620361Z",
+                "id": "CVE-2026-54874",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "openssl-security@openssl.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-405"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.0.2",
+                    "versionEndExcluding": "1.0.2zr",
+                    "matchCriteriaId": "8A8F4866-CC7C-45E3-B948-36BD27AF27F4"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.1.1",
+                    "versionEndExcluding": "1.1.1zi",
+                    "matchCriteriaId": "9AA53F3B-CD64-44C4-B97F-47F8E7638904"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.0.0",
+                    "versionEndExcluding": "3.0.22",
+                    "matchCriteriaId": "5DAAFBD8-3DEE-4F6B-8D83-02966005168A"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.4.0",
+                    "versionEndExcluding": "3.4.7",
+                    "matchCriteriaId": "216D6529-561A-4684-A886-50954FBEBFB2"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.5.0",
+                    "versionEndExcluding": "3.5.8",
+                    "matchCriteriaId": "C5BB9E95-09B6-4163-B51C-D62B528A04DA"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.6.0",
+                    "versionEndExcluding": "3.6.4",
+                    "matchCriteriaId": "B1416826-F2F1-4EA8-9FB2-A56B0DA923C1"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "4.0.0",
+                    "versionEndExcluding": "4.0.2",
+                    "matchCriteriaId": "63B8F45B-E44F-481C-815D-AF9CA89C48F6"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/openssl/openssl/commit/4808b5d64176451f3d93d87d0ac9c81a9b13fb23",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/7110cb2f75806d0bf809eb2f90790d477900be40",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/a0c8ec557d9cac078f032d76cdf684fe743eb382",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/cc0c6710917cd5eec001b297355d2ba723505107",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/f52ffc11b90737ac89083909618dc2e1f42c561c",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://openssl-library.org/news/secadv/20260825.txt",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-54872",
+        "sourceIdentifier": "openssl-security@openssl.org",
+        "published": "2026-09-29T16:17:08.623",
+        "lastModified": "2026-11-10T13:19:26.240",
+        "vulnStatus": "Modified",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Issue summary: The generic elliptic-curve scalar multiplication used for\nECDSA and SM2 signature operations with curves that do not have a dedicated\nimplementation leaks information about the secret nonce through timing.\n\nImpact summary: An attacker able to measure signing times may learn\ninformation about the per-signature secret nonce, which over many signatures\ncan, via a lattice / Hidden Number Problem attack, lead to recovery of the\nprivate key.\n\nCWE: CWE-208: Observable Timing Discrepancy\n\nDescription: The generic elliptic-curve scalar multiplication used for\ncurves that do not have a dedicated constant-time implementation pads the\nsecret scalar with non-constant-time BIGNUM operations, so the time taken\ndepends on the value of the secret scalar derived from the ECDSA and SM2 nonce.\n\nThe leak is very small; observing it requires a large number of\nmeasurements. The effect is largest for curves whose group order lies\non a machine-word boundary, such as brainpoolP384r1.\n\nApplications using ECDSA signing over the Brainpool and other generic prime\ncurves, and SM2 signing on platforms that use the generic implementation,\nare vulnerable to this issue.\n\nThe NIST curves P-256, P-384 and P-521 use dedicated constant-time\nimplementations and are not affected.\n\nFIPS Impact: no\nThe FIPS modules are not affected: the approved NIST curves used in the FIPS\nprovider have dedicated constant-time implementations and do not use the\naffected code path."
+          }
+        ],
+        "affected": [
+          {
+            "source": "openssl-security@openssl.org",
+            "affectedData": [
+              {
+                "vendor": "OpenSSL",
+                "product": "OpenSSL",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "4.0.0",
+                    "lessThan": "4.0.3",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.6.0",
+                    "lessThan": "3.6.5",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.5.0",
+                    "lessThan": "3.5.9",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.4.0",
+                    "lessThan": "3.4.8",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.0.23",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.1.1",
+                    "lessThan": "1.1.1zj",
+                    "versionType": "custom",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.0.2",
+                    "lessThan": "1.0.2zs",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e",
+            "affectedData": [
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                "baseScore": 3.7,
+                "baseSeverity": "LOW",
+                "attackVector": "NETWORK",
+                "attackComplexity": "HIGH",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 2.2,
+              "impactScore": 1.4
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-09-29T17:27:46.959054Z",
+                "id": "CVE-2026-54872",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "openssl-security@openssl.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-208"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.0.2",
+                    "versionEndExcluding": "1.0.2zs",
+                    "matchCriteriaId": "B6D38C82-B694-4F0F-B042-AC83B014968B"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.1.1",
+                    "versionEndExcluding": "1.1.1zj",
+                    "matchCriteriaId": "AB24C69B-F66B-4BC6-99E8-4D3088607B00"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.0.0",
+                    "versionEndExcluding": "3.0.23",
+                    "matchCriteriaId": "C9AFA409-BE77-40FB-8191-3405AC8F52C0"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.4.0",
+                    "versionEndExcluding": "3.4.8",
+                    "matchCriteriaId": "707E1EC7-0538-4F9F-96CB-C89FECC1F3ED"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.5.0",
+                    "versionEndExcluding": "3.5.9",
+                    "matchCriteriaId": "B822E02B-8728-4C34-98BC-52D0A0A735B3"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.6.0",
+                    "versionEndExcluding": "3.6.5",
+                    "matchCriteriaId": "96C892B6-618B-4CB9-85B6-76C641D17532"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "4.0.0",
+                    "versionEndExcluding": "4.0.3",
+                    "matchCriteriaId": "BC4A99CC-483D-4C81-A95F-6AEB2BF1B500"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/openssl/openssl/commit/1a5bee8dc57430a2be69cd1ffe7fec6a62f4f179",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/3f7e1363dccec6f7732bb9e9fa471bb6e4aa68cb",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/7d83bc7764999dfd91b83b4f0815b45390422afd",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/8166827a78aad164a07aa86dea2b425403ced471",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://openssl-library.org/news/secadv/20260929.txt",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-84782",
+        "sourceIdentifier": "openssl-security@openssl.org",
+        "published": "2026-09-29T16:17:12.500",
+        "lastModified": "2026-11-10T13:19:41.003",
+        "vulnStatus": "Modified",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Issue summary: The DTLS retransmission logic does not correctly handle\na handshake message write that is suspended part-way through.\nThe retransmitted message can be read past the message buffer and\nthe retransmission overwrites the internal state the suspended write\nneeds to resume correctly.\n\nImpact summary: The retransmitted message can disclose a heap memory\nto the peer as plaintext handshake data or cause a crash and a Denial\nof Service when the read reaches an unmapped memory region.\n\nCWE: CWE-125: Out-of-bounds Read\n\nDescription: DTLS handshake messages can be written out in multiple\nfragments, and a write can suspend mid-message (returning WANT_WRITE)\nif the underlying transport temporarily cannot accept more data. While\nsuch a write is suspended, the DTLS retransmission timer may\nindependently fire and ask the retransmission logic to resend an\nearlier, already-acknowledged-as-sent message from its retransmit\nqueue.\n\nThe retransmission logic reused the same internal buffer and position\ntracking as the message that was still being written, without\nresetting the position back to the start of the message being\nretransmitted. As a result the retransmission was read starting from\nwherever the suspended write had left off, producing a mislabelled\nmessage whose body was leftover bytes from the other, larger message\nstill in flight - content that was never meant to be sent at that\npoint, and which could run past the end of the allocated buffer.\n\nSeparately, even when the retransmission is positioned correctly,\nallowing it to run to completion while another write is suspended\noverwrites the same shared bookkeeping that the suspended write\ndepends on to resume. When the application later resumes the\nsuspended write (via a subsequent SSL_read(), SSL_write(),\nSSL_accept(), or SSL_connect() call), it finds that bookkeeping in a\nstate inconsistent with the message and aborts the process in\na debugging build.\n\nThe fix resets the retransmission's read position to the start of the\nmessage before resending, and skips retransmission entirely whenever a\nhandshake write is still suspended, deferring to the next call that\nresumes it instead.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary."
+          }
+        ],
+        "affected": [
+          {
+            "source": "openssl-security@openssl.org",
+            "affectedData": [
+              {
+                "vendor": "OpenSSL",
+                "product": "OpenSSL",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "4.0.0",
+                    "lessThan": "4.0.3",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.6.0",
+                    "lessThan": "3.6.5",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.5.0",
+                    "lessThan": "3.5.9",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.4.0",
+                    "lessThan": "3.4.8",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "3.0.0",
+                    "lessThan": "3.0.23",
+                    "versionType": "semver",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.1.1",
+                    "lessThan": "1.1.1zj",
+                    "versionType": "custom",
+                    "status": "affected"
+                  },
+                  {
+                    "version": "1.0.2",
+                    "lessThan": "1.0.2zs",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e",
+            "affectedData": [
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              },
+              {
+                "vendor": "Siemens",
+                "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)",
+                "defaultStatus": "unknown",
+                "versions": [
+                  {
+                    "version": "V3.1.7",
+                    "lessThan": "*",
+                    "versionType": "custom",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+                "baseScore": 8.2,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 4.2
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-09-29T16:45:35.833483Z",
+                "id": "CVE-2026-84782",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "openssl-security@openssl.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-125"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.0.2",
+                    "versionEndExcluding": "1.0.2zs",
+                    "matchCriteriaId": "B6D38C82-B694-4F0F-B042-AC83B014968B"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "1.1.1",
+                    "versionEndExcluding": "1.1.1zj",
+                    "matchCriteriaId": "AB24C69B-F66B-4BC6-99E8-4D3088607B00"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.0.0",
+                    "versionEndExcluding": "3.0.23",
+                    "matchCriteriaId": "C9AFA409-BE77-40FB-8191-3405AC8F52C0"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.4.0",
+                    "versionEndExcluding": "3.4.8",
+                    "matchCriteriaId": "707E1EC7-0538-4F9F-96CB-C89FECC1F3ED"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.5.0",
+                    "versionEndExcluding": "3.5.9",
+                    "matchCriteriaId": "B822E02B-8728-4C34-98BC-52D0A0A735B3"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "3.6.0",
+                    "versionEndExcluding": "3.6.5",
+                    "matchCriteriaId": "96C892B6-618B-4CB9-85B6-76C641D17532"
+                  },
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "4.0.0",
+                    "versionEndExcluding": "4.0.3",
+                    "matchCriteriaId": "BC4A99CC-483D-4C81-A95F-6AEB2BF1B500"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/openssl/openssl/commit/906cf0ef1c85ca40ce69163e9086d6d3fe292943",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/9f6b34422af7eb5dac61322e33dac1ae989fa628",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/a383dafdd754eb5b22bf45e37e1bff9d07277a58",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://github.com/openssl/openssl/commit/d951e02ede8f6a6ff8150546db44b34f0518192c",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Patch"
+            ]
+          },
+          {
+            "url": "https://openssl-library.org/news/secadv/20260929.txt",
+            "source": "openssl-security@openssl.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "source": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-46729",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T16:17:44.293",
+        "lastModified": "2026-10-08T00:47:12.233",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "NULL Pointer Dereference vulnerability in Apache HTTP Servers mod_heartmonitor over unicast listener.\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T16:18:18.820261Z",
+                "id": "CVE-2026-46729",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-476"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/13",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-48005",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:25.480",
+        "lastModified": "2026-10-06T14:07:10.460",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Missing authentication checks in mod_auth_digest in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an unauthenticated remote client to cause a denial of service (forced re-authentication) via forged Authorization headers when Digest authentication is enabled with AuthDigestNcCheck .\n\nUsers are recommended to upgrade to version 2.4.69, which fixes this issue."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:03:22.441368Z",
+                "id": "CVE-2026-48005",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-306"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/15",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-56153",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:26.487",
+        "lastModified": "2026-10-02T20:53:53.630",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Out-of-bounds Write vulnerability in Apache HTTP Server's mod_charset_lite.\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T18:32:17.410566Z",
+                "id": "CVE-2026-56153",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-787"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/16",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-56154",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:26.610",
+        "lastModified": "2026-10-05T13:33:38.377",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Use After Free vulnerability in Apache HTTP Server's mod_rewrite when using lookahead (%{LA-U:HTTP:...})\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:05:26.006334Z",
+                "id": "CVE-2026-56154",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-416"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/17",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-56449",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:26.733",
+        "lastModified": "2026-10-21T08:16:44.203",
+        "vulnStatus": "Modified",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Out-of-bounds Write vulnerability in Apache HTTP Server's mod_proxy_html with crafted HTTP response bodies.\n\n\n\nThis issue affects Apache HTTP Server version 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T18:33:29.294468Z",
+                "id": "CVE-2026-56449",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-787"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/18",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-57941",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:27.457",
+        "lastModified": "2026-10-05T13:29:16.297",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Use After Free vulnerability in Apache HTTP Server's mod_http2\u00a0via shared session->bbtmp re-entrancy\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:06:52.698741Z",
+                "id": "CVE-2026-57941",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-416"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/19",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-58415",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:29.260",
+        "lastModified": "2026-10-05T13:22:10.647",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Internal state files accessible to external parties in mod_dav_fs in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows a remote client to read WebDAV dead properties of resources it cannot author via a GET request for the .DAV state directory\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                "baseScore": 5.3,
+                "baseSeverity": "MEDIUM",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 1.4
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:08:26.844128Z",
+                "id": "CVE-2026-58415",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-552"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/20",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-59685",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:29.380",
+        "lastModified": "2026-10-05T13:21:03.353",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Out-of-bounds Write vulnerability in Apache HTTP Server on Windows while processing paths with 8.3 names that may grow when expanded.\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T18:34:57.216704Z",
+                "id": "CVE-2026-59685",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-787"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/21",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-59797",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:29.527",
+        "lastModified": "2026-10-05T13:16:52.940",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Improper Privilege Management vulnerability in Apache HTTP Server's mod_ssl via SSLRequire and file-related expressions.\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 9.8,
+                "baseSeverity": "CRITICAL",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:09:41.785973Z",
+                "id": "CVE-2026-59797",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-269"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/22",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-63045",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:29.680",
+        "lastModified": "2026-10-05T13:15:35.283",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Improper validation of FTP PASV reply address in mod_proxy_ftp in Apache Software Foundation Apache HTTP Server through 2.4.68 on all platforms allows, in forward proxy configurations, an untrusted FTP server to cause the proxy to open a data connection to an arbitrary third-party host via a crafted PASV response.\n\nUsers are recommended to upgrade to version 2.4.69, which fixes this issue."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T18:30:13.273627Z",
+                "id": "CVE-2026-63045",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-284"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/23",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-63292",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:29.803",
+        "lastModified": "2026-10-05T17:47:01.560",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Stack-based buffer overflow in mod_vhost_alias in Apache Software Foundation Apache HTTP Server through 2.4.68 on all platforms allows a remote client to cause a denial of service or potentially execute arbitrary code via an HTTP request with a Host header exceeding 8192 bytes when VirtualDocumentRoot uses a hostname format specifier and LimitRequestFieldSize is raised above the default.\n\nUsers are recommended to upgrade to version 2.4.69, which fixes this issue."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T18:19:50.244775Z",
+                "id": "CVE-2026-63292",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-121"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/24",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-63686",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:29.923",
+        "lastModified": "2026-10-05T17:46:24.750",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "A NULL pointer dereference in mod_xml2enc in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an untrusted backend server to cause a denial of service via a proxied response with a charset whose conversion partially succeeds then fails.\n\nUsers are recommended to upgrade to version 2.4.69, which fixes this issue."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "NONE",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:34:34.341515Z",
+                "id": "CVE-2026-63686",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-476"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/25",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-73636",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:30.873",
+        "lastModified": "2026-10-05T17:45:24.813",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Authentication bypass by capture-replay in mod_auth_digest in Apache Software Foundation Apache HTTP Server 2.4.x on all platforms allows a man-in-the-middle (MITM) attacker to replay captured digest authentication credentials via crafted requests that trigger garbage collection of the client's shared memory entry when AuthDigestNonceLifetime is set to 0.\n\nUsers are recommended to upgrade to version 2.4.69, which fixes this issue."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 8.1,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "HIGH",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 2.2,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:43:35.472082Z",
+                "id": "CVE-2026-73636",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-294"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/27",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-73637",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:31.000",
+        "lastModified": "2026-10-05T17:39:38.120",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Use after free in mod_auth_digest in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an unauthenticated remote client to cause authentication state corruption via concurrent Digest authentication requests when AuthDigestNcCheck is enabled or AuthDigestNonceLifetime is set to 0.\n\nUsers are recommended to upgrade to version 2.4.69, which fixes this issue."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+                "baseScore": 7.3,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "LOW",
+                "availabilityImpact": "LOW"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.4
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:42:16.346387Z",
+                "id": "CVE-2026-73637",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-416"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/28",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-79768",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:31.910",
+        "lastModified": "2026-10-05T17:35:50.293",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Path equivalence: '/./' (single dot directory) vulnerability in Apache HTTP Server's mod_userdir module when configured with\u00a0absolute non-wildcard UserDir directive (the 2nd form in\u00a0https://httpd.apache.org/docs/2.4/mod/mod_userdir.html#userdir)\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.68."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "2.4.0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                "baseScore": 5.3,
+                "baseSeverity": "MEDIUM",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "NONE",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "LOW",
+                "integrityImpact": "NONE",
+                "availabilityImpact": "NONE"
+              },
+              "exploitabilityScore": 3.9,
+              "impactScore": 1.4
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:41:17.533835Z",
+                "id": "CVE-2026-79768",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "yes"
+                  },
+                  {
+                    "technicalImpact": "partial"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-55"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "2.4.0",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "2571DF83-8980-4BEF-9EBE-AB2D9E6C03C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/29",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-93546",
+        "sourceIdentifier": "security@apache.org",
+        "published": "2026-10-01T17:17:33.313",
+        "lastModified": "2026-10-05T16:05:53.007",
+        "vulnStatus": "Analyzed",
+        "cveTags": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Integer overflow in mod_dav_fs in Apache HTTP Server through 2.4.68 allows an authenticated WebDAV client with write access to crash worker processes and persistently corrupt a directory's property database via PROPPATCH requests declaring many XML namespaces."
+          }
+        ],
+        "affected": [
+          {
+            "source": "security@apache.org",
+            "affectedData": [
+              {
+                "vendor": "Apache Software Foundation",
+                "product": "Apache HTTP Server",
+                "defaultStatus": "unaffected",
+                "versions": [
+                  {
+                    "version": "0",
+                    "lessThanOrEqual": "2.4.68",
+                    "versionType": "semver",
+                    "status": "affected"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "cvssData": {
+                "version": "3.1",
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                "baseScore": 8.8,
+                "baseSeverity": "HIGH",
+                "attackVector": "NETWORK",
+                "attackComplexity": "LOW",
+                "privilegesRequired": "LOW",
+                "userInteraction": "NONE",
+                "scope": "UNCHANGED",
+                "confidentialityImpact": "HIGH",
+                "integrityImpact": "HIGH",
+                "availabilityImpact": "HIGH"
+              },
+              "exploitabilityScore": 2.8,
+              "impactScore": 5.9
+            }
+          ],
+          "ssvcV203": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "ssvcData": {
+                "timestamp": "2026-10-01T19:38:29.562581Z",
+                "id": "CVE-2026-93546",
+                "options": [
+                  {
+                    "exploitation": "none"
+                  },
+                  {
+                    "automatable": "no"
+                  },
+                  {
+                    "technicalImpact": "total"
+                  }
+                ],
+                "role": "CISA Coordinator",
+                "version": "2.0.3"
+              }
+            }
+          ]
+        },
+        "weaknesses": [
+          {
+            "source": "security@apache.org",
+            "type": "Secondary",
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-190"
+              }
+            ]
+          }
+        ],
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "2.4.69",
+                    "matchCriteriaId": "3CE7621B-8BBB-455B-8332-8AB510E3B6B4"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
+            "source": "security@apache.org",
+            "tags": [
+              "Vendor Advisory"
+            ]
+          },
+          {
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/01/30",
+            "source": "af854a3a-2127-422b-91ae-364da2661108",
+            "tags": [
+              "Mailing List",
+              "Third Party Advisory"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿company_id,current_legal_name,size_category,combined_unique_dns_names,asn_unique_ips,shodan_success_ips,shodan_no_data_ips,shodan_cve_bearing_ips,company_ip_cve_observations,company_unique_cves,configuration_match_candidates,manual_review_observations,no_match_observations,configuration_not_satisfied,cve_bearing_ip_percent,shodan_no_data_percent,cve_observations_per_100_successful_ips,candidate_share_percent,cve_observation_status,shodan_coverage_status
+C001,Tata Consultancy Services Limited,Large,78,61,39,22,0,0,0,0,0,0,0,0.0,36.0655737704918,0.0,,No CVE observations returned,Partial or complete indexed response
+C002,Infosys Limited,Large,92,8,6,2,1,8,8,7,0,0,1,16.666666666666664,25.0,133.33333333333331,87.5,CVE observations present,Partial or complete indexed response
+C003,Wipro Limited,Large,69,43,26,17,1,6,6,6,0,0,0,3.8461538461538463,39.53488372093023,23.076923076923077,100.0,CVE observations present,Partial or complete indexed response
+C004,HCL Technologies Limited,Large,102,109,68,41,1,2,2,2,0,0,0,1.4705882352941175,37.61467889908257,2.941176470588235,100.0,CVE observations present,Partial or complete indexed response
+C005,Tech Mahindra Limited,Large,37,48,27,21,0,0,0,0,0,0,0,0.0,43.75,0.0,,No CVE observations returned,Partial or complete indexed response
+C006,LTM Limited,Large,185,36,32,4,1,205,205,175,1,23,6,3.125,11.11111111111111,640.625,85.36585365853658,CVE observations present,Partial or complete indexed response
+C007,Mphasis Limited,Large,71,130,73,57,0,0,0,0,0,0,0,0.0,43.84615384615385,0.0,,No CVE observations returned,Partial or complete indexed response
+C008,Persistent Systems Limited,Large,35,59,55,4,0,0,0,0,0,0,0,0.0,6.779661016949152,0.0,,No CVE observations returned,Partial or complete indexed response
+C009,Coforge Limited,Large,43,36,28,8,2,12,6,10,0,2,0,7.142857142857142,22.22222222222222,42.857142857142854,83.33333333333334,CVE observations present,Partial or complete indexed response
+C010,Hexaware Technologies Limited,Large,34,70,38,32,0,0,0,0,0,0,0,0.0,45.714285714285715,0.0,,No CVE observations returned,Partial or complete indexed response
+C011,Cyient Limited,Large,21,13,8,5,0,0,0,0,0,0,0,0.0,38.46153846153847,0.0,,No CVE observations returned,Partial or complete indexed response
+C012,Zensar Technologies Limited,Large,30,18,12,6,0,0,0,0,0,0,0,0.0,33.33333333333333,0.0,,No CVE observations returned,Partial or complete indexed response
+C013,Birlasoft Limited,Large,8,4,4,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response
+C014,Sonata Software Limited,Large,6,5,5,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response
+C015,KPIT Technologies Limited,Large,64,18,13,5,1,6,6,5,0,1,0,7.6923076923076925,27.77777777777778,46.15384615384615,83.33333333333334,CVE observations present,Partial or complete indexed response
+C016,Tata Elxsi Limited,Mid-sized,6,6,6,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response
+C017,Happiest Minds Technologies Limited,Mid-sized,68,19,13,6,0,0,0,0,0,0,0,0.0,31.57894736842105,0.0,,No CVE observations returned,Partial or complete indexed response
+C018,Mastek Limited,Mid-sized,7,11,11,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response
+C019,L&T Technology Services Limited,Large,10,29,20,9,0,0,0,0,0,0,0,0.0,31.03448275862069,0.0,,No CVE observations returned,Partial or complete indexed response
+C020,Oracle Financial Services Software Limited,Large,0,0,0,0,0,0,0,0,0,0,0,,,,,No CVE observations returned,No successful Shodan results
+C021,Genpact Limited,Large,683,907,454,453,15,375,351,347,2,22,4,3.303964757709251,49.94487320837927,82.59911894273128,92.53333333333333,CVE observations present,Partial or complete indexed response
+C023,"ExlService Holdings, Inc.",Large,553,59,39,20,0,0,0,0,0,0,0,0.0,33.89830508474576,0.0,,No CVE observations returned,Partial or complete indexed response
+C024,Firstsource Solutions Limited,Large,25,40,31,9,0,0,0,0,0,0,0,0.0,22.5,0.0,,No CVE observations returned,Partial or complete indexed response
+C025,Hinduja Global Solutions Limited,Mid-sized,33,18,15,3,0,0,0,0,0,0,0,0.0,16.666666666666664,0.0,,No CVE observations returned,Partial or complete indexed response
+C026,Datamatics Global Services Limited,Mid-sized,45,35,27,8,0,0,0,0,0,0,0,0.0,22.857142857142858,0.0,,No CVE observations returned,Partial or complete indexed response
+C027,Tanla Platforms Limited,Mid-sized,25,25,19,6,2,100,100,84,1,12,3,10.526315789473683,24.0,526.3157894736843,84.0,CVE observations present,Partial or complete indexed response
+C028,Intellect Design Arena Limited,Mid-sized,7,17,15,2,2,7,7,5,0,2,0,13.333333333333334,11.76470588235294,46.666666666666664,71.42857142857143,CVE observations present,Partial or complete indexed response
+C029,Newgen Software Technologies Limited,Mid-sized,10,10,10,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response
+C030,RateGain Travel Technologies Limited,Mid-sized,64,73,56,17,0,0,0,0,0,0,0,0.0,23.28767123287671,0.0,,No CVE observations returned,Partial or complete indexed response
+A031,R Systems International Limited,Mid-sized,91,57,40,17,1,2,2,2,0,0,0,2.5,29.82456140350877,5.0,100.0,CVE observations present,Partial or complete indexed response
+A032,eClerx Services Limited,Mid-sized,126,82,61,21,4,15,10,15,0,0,0,6.557377049180328,25.609756097560975,24.59016393442623,100.0,CVE observations present,Partial or complete indexed response
+A033,Aurionpro Solutions Limited,Mid-sized,4,3,3,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response
+A034,3i Infotech Limited,Mid-sized,2,2,2,0,1,59,59,45,1,13,0,50.0,0.0,2950.0,76.27118644067797,CVE observations present,Partial or complete indexed response
+A035,Saksoft Limited,Mid-sized,20,50,33,17,2,74,45,65,4,4,1,6.0606060606060606,34.0,224.24242424242422,87.83783783783784,CVE observations present,Partial or complete indexed response
+A036,Sasken Technologies Limited,Mid-sized,8,6,6,0,0,0,0,0,0,0,0,0.0,0.0,0.0,,No CVE observations returned,Partial or complete indexed response

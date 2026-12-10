@@ -1,0 +1,142 @@
+[
+  {
+    "framework": "ISO/IEC 27001",
+    "framework_version": "2022",
+    "control_id": "5.7",
+    "control_name": "Threat intelligence",
+    "related_project_observation": "CT records and Shodan/NVD CVE intelligence",
+    "mapping_relevance": "Direct thematic relevance",
+    "interpretation_limit": "External intelligence collection does not prove the company implements this control",
+    "reference_url": "https://www.iso.org/standard/27001"
+  },
+  {
+    "framework": "ISO/IEC 27001",
+    "framework_version": "2022",
+    "control_id": "5.9",
+    "control_name": "Inventory of information and other associated assets",
+    "related_project_observation": "Passive discovery of domains subdomains and IP associations",
+    "mapping_relevance": "Direct thematic relevance",
+    "interpretation_limit": "Discovered assets are not a complete or verified internal asset inventory",
+    "reference_url": "https://www.iso.org/standard/27001"
+  },
+  {
+    "framework": "ISO/IEC 27001",
+    "framework_version": "2022",
+    "control_id": "8.8",
+    "control_name": "Management of technical vulnerabilities",
+    "related_project_observation": "Shodan CVE observations and NVD configuration correlation",
+    "mapping_relevance": "Direct thematic relevance",
+    "interpretation_limit": "Potential CVE matches are not confirmed vulnerabilities or evidence of remediation practices",
+    "reference_url": "https://www.iso.org/standard/27001"
+  },
+  {
+    "framework": "NIST CSF",
+    "framework_version": "2.0",
+    "control_id": "ID.AM-02",
+    "control_name": "Inventories of software services and systems managed by the organization are maintained",
+    "related_project_observation": "Discovered domains subdomains IPs and observed CPEs",
+    "mapping_relevance": "Partial alignment",
+    "interpretation_limit": "Public observations cannot establish the organization's complete managed asset inventory",
+    "reference_url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20"
+  },
+  {
+    "framework": "NIST CSF",
+    "framework_version": "2.0",
+    "control_id": "ID.RA-01",
+    "control_name": "Vulnerabilities in assets are identified validated and recorded",
+    "related_project_observation": "Shodan CVE extraction NVD enrichment and configuration correlation",
+    "mapping_relevance": "Direct thematic relevance",
+    "interpretation_limit": "Validation is limited by external evidence and does not confirm exploitability",
+    "reference_url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20"
+  },
+  {
+    "framework": "NIST CSF",
+    "framework_version": "2.0",
+    "control_id": "ID.RA-02",
+    "control_name": "Cyber threat intelligence is received from information sharing forums and sources",
+    "related_project_observation": "Certificate transparency Shodan and NVD intelligence",
+    "mapping_relevance": "Direct thematic relevance",
+    "interpretation_limit": "The project collects public intelligence but cannot verify internal threat-intelligence processes",
+    "reference_url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20"
+  },
+  {
+    "framework": "CIS Controls",
+    "framework_version": "8.1",
+    "control_id": "1",
+    "control_name": "Inventory and Control of Enterprise Assets",
+    "related_project_observation": "Passive discovery of company-associated domains subdomains and IPs",
+    "mapping_relevance": "Partial alignment",
+    "interpretation_limit": "The project does not verify asset ownership or maintain an enterprise-authorized inventory",
+    "reference_url": "https://www.cisecurity.org/controls/v8-1"
+  },
+  {
+    "framework": "CIS Controls",
+    "framework_version": "8.1",
+    "control_id": "2",
+    "control_name": "Inventory and Control of Software Assets",
+    "related_project_observation": "Shodan CPE observations and NVD product configuration analysis",
+    "mapping_relevance": "Partial alignment",
+    "interpretation_limit": "CPE observations do not prove installed or authorized software",
+    "reference_url": "https://www.cisecurity.org/controls/v8-1"
+  },
+  {
+    "framework": "CIS Controls",
+    "framework_version": "8.1",
+    "control_id": "7",
+    "control_name": "Continuous Vulnerability Management",
+    "related_project_observation": "Shodan CVE extraction and NVD-based evidence classification",
+    "mapping_relevance": "Partial alignment",
+    "interpretation_limit": "The research is a point-in-time passive assessment and not continuous vulnerability management",
+    "reference_url": "https://www.cisecurity.org/controls/v8-1"
+  },
+  {
+    "framework": "CIS Controls",
+    "framework_version": "8.1",
+    "control_id": "13",
+    "control_name": "Network Monitoring and Defense",
+    "related_project_observation": "Public IP and ASN enrichment with Shodan InternetDB observations",
+    "mapping_relevance": "Partial alignment",
+    "interpretation_limit": "The project does not monitor internal network traffic or operate a defensive monitoring system",
+    "reference_url": "https://www.cisecurity.org/controls/v8-1"
+  },
+  {
+    "framework": "SOC 2",
+    "framework_version": "2017 TSC with 2022 revised points of focus",
+    "control_id": "CC3.2",
+    "control_name": "Identifies and analyzes risks to the achievement of objectives",
+    "related_project_observation": "Company-level attack-surface risk register and CVE evidence analysis",
+    "mapping_relevance": "Partial alignment",
+    "interpretation_limit": "External research cannot establish an organization's internal risk assessment process",
+    "reference_url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+  },
+  {
+    "framework": "SOC 2",
+    "framework_version": "2017 TSC with 2022 revised points of focus",
+    "control_id": "CC7.1",
+    "control_name": "Detection and monitoring procedures identify configuration changes and newly discovered vulnerabilities",
+    "related_project_observation": "Shodan and NVD observations provide external vulnerability context",
+    "mapping_relevance": "Indirect relevance",
+    "interpretation_limit": "The project does not assess internal monitoring procedures or operating effectiveness",
+    "reference_url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+  },
+  {
+    "framework": "OWASP Top 10",
+    "framework_version": "2025",
+    "control_id": "A02:2025",
+    "control_name": "Security Misconfiguration",
+    "related_project_observation": "Publicly indexed service and product observations may inform further configuration review",
+    "mapping_relevance": "Indirect relevance",
+    "interpretation_limit": "No application configuration testing was performed and no misconfiguration is confirmed",
+    "reference_url": "https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/"
+  },
+  {
+    "framework": "OWASP Top 10",
+    "framework_version": "2025",
+    "control_id": "A03:2025",
+    "control_name": "Software Supply Chain Failures",
+    "related_project_observation": "Observed software products and related CVE intelligence may inform component-risk review",
+    "mapping_relevance": "Indirect relevance",
+    "interpretation_limit": "The project does not inspect source code dependencies build systems or software supply-chain integrity",
+    "reference_url": "https://top10.owasp.org/2025/"
+  }
+]

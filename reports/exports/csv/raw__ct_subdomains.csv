@@ -1,0 +1,798 @@
+﻿company_id,company_name,root_domain,subdomain,source,observed_at_utc,evidence_type
+C001,Tata Consultancy Services Limited,tcs.com,alumniportal.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,apg-asia2.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,apg-eastus2.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,apg-europe2.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,apgaisa-ar.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,apgasia-preprod2.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,ar.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,assets.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,autodiscover.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,bancssupport.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,bodapp.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,brazilbfsi.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,careers.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,cdc.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,chncho.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,chnexo.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,chnmgm.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,chnsir.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,delgg5.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,emailgw.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,exchonline.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,hungaryvpn.emea.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,hungaryvpn.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inblrg01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inblrg02.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inblrg03.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inblrg04.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inblrg05.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchnfrag01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchng01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchng02.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchng03.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchng04.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchng05.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchngs01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inchngs02.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,indsez.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,info.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumg01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumg02.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumg03.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumg04.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumg05.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumgs01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmumgs02.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,inmummig02.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,investors.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,kolinf.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,kolsal.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,mail.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,mailsync.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,mumexo.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,myapp.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,ngpmih2.workspace.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,on.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,pilot-qa2.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,secureaccess.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,securepas.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,securityportal.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,smetrics.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcsapcgtlsbc01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcsemeagtlsbc01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcsextuagpr.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcsmumtclwebex1.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcsmumtclwebex2.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,tcsnoamgtlsbc01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,uklong01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,usnjyg01.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,vcse.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,vcseindia.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,vcseus.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,www.alumniportal.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,www.ar.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,www.careers.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,www.investors.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,www.mail.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C001,Tata Consultancy Services Limited,tcs.com,www.tcs.com,Cert Spotter,2026-12-03T14:30:54.869749+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,abm.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,acmtest.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,adsriseuat.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,analytics.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,aseapps.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,asetapps.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,blogs.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,blrhciisgapp01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,blrhciisgapp02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,bwd.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,bws.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,cloudinsights-prod03.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,de-living-labs.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,ecd.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,ecs.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,eviamkeyrotation.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,evjfrog-idp.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,evjfrog-xrayscan.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,gd1.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,gwd.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indblrb06xdrbvm01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indblrb06xdrbvm02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indblrb06xdrbvm03.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indblrb11xdrbvm01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indblrb11xdrbvm02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indblrb11xdrbvm03.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indchnb01xdrbvm01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indchnb01xdrbvm02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indchnb05xdrbvm01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indpunb04xdrbvm01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indpunb04xdrbvm02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,indpunb10xdrbvm01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,infyfest.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,infyileadtst.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,iotgmobiapps.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,iremote.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,is-s3data-hub.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isb11-s3infra-hub.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isb6-s3infra-hub.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbpayp.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbprd01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbprd02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbprd03.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbprd04.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbprd07.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbrpayp.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbrprd01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbrprd02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbrprd03.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbrprd04.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdbrprd07.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsdwdbp.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsgendbprd.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsintdbprd.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclspdpdb.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isclsstgdbprd.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isgatewaytst.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isk8cloudmgr.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,ismbkpchdr1.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,issapbw4tst.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isvicl1dbprd01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isvsapgwsb01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isvsappodev.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isvsapsaapr2.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,isvsapsagtst1.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,living-labs.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,poprdrisehs.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,ppc-aws-prod-01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,ppc-az-prod-01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,ppc-gcp-prod-01.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,punhciisgapp02.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,testssl.ad.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyacqota01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyacsota01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinybd1sbo01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinybwdci.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinybwdcs.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyecdai01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyecdci.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyecdcs.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinygd1ci.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinygd1cs.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinygwdci.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinygwdcs.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyicqoti01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyictoti01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyowdotw01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyowqotw01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyowqotw02.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinyowtotw01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C002,Infosys Limited,infosys.com,vhinywd1wd01.sap.infosys.com,Cert Spotter,2026-12-03T14:30:58.535338+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,1force.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,alfresco-np.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,alfresco-pr.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,chn-dlc-sq.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,citi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,citisrc.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,cloudcar.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,digitalregisterqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,digitalregisterqaapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,digivault.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,esap.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,events.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,explore.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,findersecuirty.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,findersecuirtyqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,findersecurity.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,findersecurityapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,findersecurityqa-api.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,findersecurityqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,fioriprd.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,fioriuat.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,go.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,info.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,innovate.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,iom.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,iverify.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,lb6uat.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,msoptifitqafnapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,mum-air-sq.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,mymac.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,nexusqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,o2cprod.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,o2cqaapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,phi-cbloc-sq.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,prism.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,prismapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,prismchat.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,rizlcol8.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,rizm3azu.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,rizsl.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,sap.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,scrap2cashapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,scrap2cashapiqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,scrap2cashqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,shine-qa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,synergy.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,tdcsgrp.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,thedot-cms.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,thedot.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,thedotqa-cms.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,thedotqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,topgearqa.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,topgearqaapi.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,unify.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,visionedge-support.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wega.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,welithelpdesk.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,winexus.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wingsciss-anz.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wingsciss-eu.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wingsciss-us.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wiproanywhere.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,wiproanywherecloud.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,www.alfresco-np.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,www.phi-cbloc-sq.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,www.rizlcol8.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,www.rizm3azu.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C003,Wipro Limited,wipro.com,www.rizsl.wipro.com,Cert Spotter,2026-12-03T14:31:02.248580+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,advecomhysd2c.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,aex.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,aexai.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ai-force-code-v4.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ai-force-code.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,aiforce-preprod.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,aiforce-test.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,aiforce.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,aistore.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,americas-grant.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,analyticsworkbench-test.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,app.preventelprd.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,app.preventelstg.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,app360-cs-v4.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,app360-cs.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,app360-v4.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,app360.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,brand.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,bservcitrix.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,cec-cms-stage.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,cec-cms.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,cec.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,cnlab-ucs.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,code.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,contact.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,credifydev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ctg-mft.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,dbsportal.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,dev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,dfs.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,dws.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ehd-rueckruf-dev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ehd-rueckruf.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ers-spider.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ersaistore.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ersgenaipgbeta.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ersgenaiplayground.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,escalapass-dev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,exacto.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,explore.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,flexiclientdev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,freshers.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,git.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,hclgrant.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,hpaiforce.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,idiraconedgepam.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,idp.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,internalmail.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,irame-uat.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,irame.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,lifesciencescare.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,lonvpn.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,m360-cs-test.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,m360-cs-v4.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,m360-cs.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,mbapops.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,measure360-test.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,measure360-v4.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,measure360.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,microsite.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,microsoft-business-applications.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,mtciqms.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,my.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,networkpracticelab.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,nexus.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,npeproute.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,ocm.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,oneconnect.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,orange.preventelprd.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,orange.preventelstg.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,peopletransitions.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,pmsmart.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,powercare.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,powercaredev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,prizm.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,qa-oneconnect.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,rendezvous-mdlz-api.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,rendezvous-mdlz.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,response.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,sankalpsemi.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,sdge.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,sdmt.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,sspr.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,support.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,sustainchaindev.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telecomcoe1.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telecomcoe2.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telecomcoe3.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telecomcoe4.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telecomcoe5.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telekom.preventelprd.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,telekom.preventelstg.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,tracking.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,uat.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,upsi-outlookwebaddin.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,verimedai.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,vfro.preventelprd.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,vfro.preventelstg.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,voicemail-infraff.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,www.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C004,HCL Technologies Limited,hcltech.com,xdmt.hcltech.com,Cert Spotter,2026-12-03T14:31:05.953366+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,autodiscover.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,bps.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,chdahnosbc1.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,chdahnosbc2.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,chdahnrt00001.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,go.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,helpnxt.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,hydexchmbxcas01.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,hydexchmbxcas02.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,hydexchmbxcas03.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,hydexchmbxcas04.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,hydowa.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,inmuchrt00065.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,inpugsrt00026.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,kpmedia.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,landing.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,maslacrt00019.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,mds.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,myemail.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,mytube.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,ovnucleus.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,phceebsw00072.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,punexchmbxcas01.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,punexchmbxcas02.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,punexchmbxcas03.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,punexchmbxcas04.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,punowa.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,rapid.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,sap.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,satvensynergy.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,socio.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,tech.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,techmsn.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,ukmkcsrt00068.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,vc4.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C005,Tech Mahindra Limited,techmahindra.com,www.techmsn.techmahindra.com,Cert Spotter,2026-12-03T14:31:09.003888+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,aiquiz.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,aisearch.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ams.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,amsdigitalestimator.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,appmails.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,approvalinbox.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,asb.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,asset.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,attorney.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,bgenie.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,blueverse-foundry.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,blueverse-tech.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,bookmyseat.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,cam360.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,campbuzz.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,campbuzzadmin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,cis-apim.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,clientexperienceimprovement.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,cma.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,compwiz.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,concurapi.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,cve.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,deliveryhealthassessment.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,digital.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,digitalprofile.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,dms.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,earlycareerhiring-interviewportal.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,earlycareerhiring.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ethrapps.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,etsfapps.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,finsight.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,gcpf.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,gigspace.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,harmonizedcontract.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,healthcare-blueverse.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,hrengage.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,iaccommodation.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,iattendance.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ibcm.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ibcm2.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,iboard.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,iclaim.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,icore.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ideal.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ifulfill.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ifulfillapi.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ileadcertificate.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,impressions.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,improve.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ims.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,insight360.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,interactive.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,investorsarchive.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ioohprocessing.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ipersona.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,isecblr03ct.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,itime.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,itinsights.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,itrack.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,itravel.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,iverify.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,iwin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,jenkins.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,lca-notices.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,learning-od-dashboard.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,lighthouse.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,lighthouseadmin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,lighthouseservices.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,mars.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,nexus-repo.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,payplanning.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,profit.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,profitdps.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,pwpa.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,qbp.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,quickaudit.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,quickmanage.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,rpsportal.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,sail.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,saleshiring.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,saleshiringmobile.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,shoshin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,shoshinapi.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,sm-coe.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,smartspaces.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,spm.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,spms.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,telemetry.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,traineeassessment.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,ultimaworks.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,visa.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,visaadmin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.aiquiz.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.aisearch.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ams.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.amsdigitalestimator.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.appmails.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.approvalinbox.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.asb.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.asset.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.attorney.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.bgenie.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.blueverse-foundry.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.blueverse-tech.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.bookmyseat.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.cam360.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.campbuzz.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.campbuzzadmin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.cis-apim.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.clientexperienceimprovement.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.cma.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.compwiz.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.concurapi.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.cve.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.deliveryhealthassessment.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.digital.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.digitalprofile.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.dms.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.earlycareerhiring-interviewportal.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.earlycareerhiring.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ethrapps.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.etsfapps.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.finsight.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.gcpf.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.gigspace.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.harmonizedcontract.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.healthcare-blueverse.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.hrengage.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.iaccommodation.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.iattendance.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ibcm.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ibcm2.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.iboard.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.iclaim.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.icore.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ideal.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ifulfill.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ifulfillapi.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ileadcertificate.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.impressions.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.improve.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ims.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.insight360.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.interactive.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.investorsarchive.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ioohprocessing.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ipersona.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.isecblr03ct.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.itime.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.itinsights.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.itrack.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.itravel.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.iverify.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.iwin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.jenkins.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.lca-notices.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.learning-od-dashboard.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.lighthouse.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.lighthouseadmin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.lighthouseservices.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.mars.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.nexus-repo.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.payplanning.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.profit.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.profitdps.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.pwpa.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.qbp.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.quickaudit.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.quickmanage.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.rpsportal.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.sail.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.saleshiring.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.saleshiringmobile.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.shoshin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.shoshinapi.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.sm-coe.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.smartspaces.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.spm.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.spms.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.traineeassessment.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.ultimaworks.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.visa.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C006,LTM Limited,ltm.com,www.visaadmin.ltm.com,Cert Spotter,2026-12-03T14:31:12.379339+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,appstore.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,autodiscover.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,bfsupport.dev.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,bfsupport.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,bfsupport.uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,careers.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,digitalrisk.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,dlportal.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,dms.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,drvpncc4.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,ebas.corp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,edp-uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,eldovpn.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,employeepay.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,enterprise-apps.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,enterprise-eapps.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,enterpriseapps.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,enterpriseims.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,epayroll.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,epayrollmphasisadmin.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,esscom.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,etms.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,finutilities.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,flex-uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,flex-videos.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,flex.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,ftps.corp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,gidpr.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,hcm.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,hrsystem.corp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,hrutilities.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,hrutilitiesdev.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,hrutilitiesdevapi.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,intelindex.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,ipg.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,javelina.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,laaskiosk.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,locust-unifyapps-prod.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,marketingable.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,mhub.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,mike.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,mphasis-assistant.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,mployee.corp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,mvisitor.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,myvisit.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,ordserp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,ordsfu.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,saminventory.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,sandlegal.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,sbceu.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,sdp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,stageorama.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,travelgrid.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,uncannyapi.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,uncannywfh.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,unifiedaccess-api-prod.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,unifiedaccess.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,unifyapps-uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,upnxt-uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,upnxt.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,upnxthr-prod.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,upnxthr-uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,visitorsauth.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,visitorsportal.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,vms-uat.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,webftp.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,webmail.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,www.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,www2.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C007,Mphasis Limited,mphasis.com,xpandtodms.mphasis.com,Cert Spotter,2026-12-03T14:31:15.863680+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,2a57j781vd52ngbsaddd49hf69wkm6o.agentstudio.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,53qjucqi6uwckdh3kmnpil0j472l8o6.playground.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,agentstudio.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,api.feedback.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,apicloud.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,aspire.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,auth.feedback.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,autodiscover.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,bo.feedback.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,careers.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,contenthub.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,cx.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,dev-apicloud.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,discover.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,docintel.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,feedback.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,genai-studio.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,genaihub.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,geoapp-dev.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,go.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,interview-report.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,interview.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,lnjf1i82e7tl5l4gv6bobce35pzycmi.docintel.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,m66j3gcldmjgjo7okell4jdm19svowf.rageval.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,nexplayground.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,p6595rysn0xlt2qs1ctpigfhuz99r5c.genaihub.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,pardot.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,playground.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,preprod-apicloud.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,qe-apicloud.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,rageval.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,resources.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,smart.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C008,Persistent Systems Limited,persistent.com,uat-apicloud.persistent.com,Cert Spotter,2026-12-03T14:31:18.938771+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,blog.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,bps.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,bpscareers.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,bpsmail.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,bpstitleapps.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,careers.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,collab.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,connect.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,esg.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,finops.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,galaxy.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,gitlab-dbfv.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,gitlab.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,hiringlens.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,hubspot.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,iengage.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,iengagedev.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,iengageqa.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,investors.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,loginquasarmarket.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,loginquasarmarketdev.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,loginquasarmarketuat.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,news.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,obondashboard.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,quasar.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,quasarmarket.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,quasarmarketdev.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,quasarmarketuat.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,resources.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,sap.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,smartprop.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,smartpropapi.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,smartpropuatapi.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,talenthunt.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.bpsmail.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.finops.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.hiringlens.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.obondashboard.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.quasar.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.smartprop.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C009,Coforge Limited,coforge.com,www.talenthunt.coforge.com,Cert Spotter,2026-12-03T14:31:22.313396+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,ar360.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,askgenie.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,autodiscover.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,boardgovern.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,cdn.microsites.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,chn.mail.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,cxoapp.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,fintrace.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,firststeps.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,gateway05.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,gbmcss.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,hexaassist.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,klara-sdv.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,kpimanager.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,legaldataintel.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,macroiq.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,mail.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,marketing.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,maverick-training.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,mnccrm.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,mncpracticehub.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,mum.mail.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,ok.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,realm.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,resource.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,safespace.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,salescentral.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,station-h.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,www.fintrace.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,www.legaldataintel.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,www.marketing.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,zeroship.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C010,Hexaware Technologies Limited,hexaware.com,zerovity-gonogo.hexaware.com,Cert Spotter,2026-12-03T14:31:25.183612+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,careers.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,cdot.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,certauth.iadfs.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,corp.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,cyinhydsapwdp.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,cyinsapcpp.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,eapp.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,fleotan.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,go.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,iadfs.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,lh-dashboard.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,mta-sts.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,myfiori-nonprod.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,myfiori-prod.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,mysap-nonprod.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,mysap-prod.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,plmanalyser.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,review.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,sap.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C011,Cyient Limited,cyient.com,share.cyient.com,Cert Spotter,2026-12-03T14:44:43.522478+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,adfs.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,autodiscover.uk.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,autodiscover.usa.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,autodiscover.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,content.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,eas.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,ecp.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,eetracker.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,epoah.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,ews.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,extranetadfs.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,globalmobilityportal.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,ibcminpu.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,info.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,islogin.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,mail.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,mapi.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,owa.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,servicedesk.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,smtp.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,talent.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,timesheet.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,www.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,ze42-s-sccm01.ind.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,ze42-s-sccm02.ind.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,ze42-v-eposrv.ind.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,zendeavor.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,zenfederation.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name
+C012,Zensar Technologies Limited,zensar.com,zentalentapp.zensar.com,Cert Spotter,2026-12-03T14:47:57.139230+00:00,Certificate Transparency DNS name

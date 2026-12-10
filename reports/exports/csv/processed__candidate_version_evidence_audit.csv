@@ -1,0 +1,770 @@
+﻿company_names,ip_address,cve_id,correlation_configuration_state,criterion,nvd_entry_count,applicable_vulnerable_entry_count,observed_product_cpes,version_matched_cpes,version_evidence_type,audit_status
+Genpact Limited,100.24.92.13,CVE-2026-75158,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-38743,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-40690,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-45784,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-39877,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-50943,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-48828,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-25142,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-48726,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-59244,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-68970,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-25219,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-50783,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-68969,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-30898,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-46764,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-26280,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-49298,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2025-27555,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-49296,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-48892,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-48891,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-42360,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2025-68675,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-59242,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-50378,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-50944,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-42781,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-30912,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-41937,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-47265,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-45034,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-27906,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-45360,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-54183,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-31869,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-33264,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-49267,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-45192,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-56373,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-49487,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-48291,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-68968,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-68971,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-25917,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-47037,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-68076,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-40611,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-42358,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-41016,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2023-49920,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2026-40861,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2024-39863,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.24.92.13,CVE-2025-54550,True,cpe:2.3:a:apache:airflow:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:airflow:2.7.2,cpe:/a:apache:airflow:2.7.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.51.241.93,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,100.51.241.93,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+HCL Technologies Limited,100.56.212.90,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.22.0,cpe:/a:f5:nginx:1.22.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+HCL Technologies Limited,100.56.212.90,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.22.0,cpe:/a:f5:nginx:1.22.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2018-16845,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2019-20372,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2021-3618,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2016-4450,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2021-23017,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2017-7529,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Infosys Limited,103.199.211.141,CVE-2017-20005,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.8.1,cpe:/a:f5:nginx:1.8.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.232,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.2.1,cpe:/a:jquery:jquery:3.2.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.232,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.2.1,cpe:/a:jquery:jquery:3.2.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.232,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.2.1,cpe:/a:jquery:jquery:3.2.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.235,CVE-2018-14042,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,2,2,cpe:/a:getbootstrap:bootstrap:3.3.6,cpe:/a:getbootstrap:bootstrap:3.3.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.235,CVE-2016-10735,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,1,1,cpe:/a:getbootstrap:bootstrap:3.3.6,cpe:/a:getbootstrap:bootstrap:3.3.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.235,CVE-2018-20676,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,1,1,cpe:/a:getbootstrap:bootstrap:3.3.6,cpe:/a:getbootstrap:bootstrap:3.3.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.235,CVE-2019-8331,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,2,2,cpe:/a:getbootstrap:bootstrap:3.3.6,cpe:/a:getbootstrap:bootstrap:3.3.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.235,CVE-2018-20677,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,1,1,cpe:/a:getbootstrap:bootstrap:3.3.6,cpe:/a:getbootstrap:bootstrap:3.3.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.228.235,CVE-2018-14040,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,2,2,cpe:/a:getbootstrap:bootstrap:3.3.6,cpe:/a:getbootstrap:bootstrap:3.3.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.230.101,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.4.1,cpe:/a:jquery:jquery:3.4.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,103.251.230.101,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.4.1,cpe:/a:jquery:jquery:3.4.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-35388,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-59996,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2021-36368,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106584,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2019-6110,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106553,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-60002,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2019-6111,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2019-16905,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,2,2,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-60001,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106586,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106582,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2019-6109,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106587,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2018-15919,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2023-51385,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-35414,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-73282,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-73283,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106552,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2020-14145,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2018-20685,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-59999,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2023-48795,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2023-38408,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2021-41617,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-59995,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-35387,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2025-32728,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106585,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106583,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-73281,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2025-26465,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2020-15778,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-59997,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2016-20012,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-60000,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-59998,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-35385,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,115.114.109.51,CVE-2026-106555,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:7.8,cpe:/a:openbsd:openssh:7.8,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-48005,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-44186,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-29170,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-42536,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-29167,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-63292,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-57941,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-46729,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-63045,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-28780,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-93546,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-47360,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-29168,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-49975,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-44185,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-33857,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-42356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-44119,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-44631,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-56154,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-33523,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-56153,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-58415,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-119618,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-59685,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-42528,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-34356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-29169,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-59797,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-34059,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-43951,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-42535,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-63718,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-56449,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-34355,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-79768,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-48913,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-23918,True,cpe:2.3:a:apache:http_server:2.4.66:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXACT_VERSION,EXACT_VERSION_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-24072,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-73637,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-33006,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-73636,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-63686,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-34032,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+3i Infotech Limited,13.126.175.210,CVE-2026-33007,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.66,cpe:/a:apache:http_server:2.4.66,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-26377,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-31813,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-42766,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-109619,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:7.2.34,cpe:/a:php:php:7.2.34,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-23841,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-0465,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,4,4,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-42528,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-23840,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-68160,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-0727,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,4,4,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-33007,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-4304,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-10092,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2014-0118,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-7383,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-0220,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-9788,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-3737,True,cpe:2.3:a:openssl:openssl:1.0.2k:*:*:*:*:*:*:*,1,1,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2026-79768,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-4900,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:7.2.34,cpe:/a:php:php:7.2.34,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-33857,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-7679,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-22720,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2020-35452,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-28390,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-28389,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-4160,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-28615,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-58098,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-56154,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-63045,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-9232,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-1552,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-0739,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-34798,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-15715,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-38475,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2020-1927,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2020-1968,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,1,1,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2006-20001,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2014-8109,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2023-0466,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,4,4,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-3167,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-8923,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:7.2.34,cpe:/a:php:php:7.2.34,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-22721,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2015-0228,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-3736,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-1292,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-0734,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2016-2161,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2013-5704,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2022-28614,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-42535,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-38474,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-44790,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-59797,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-56449,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-57941,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2013-4352,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2026-45447,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-34355,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-28780,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-40438,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-1312,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2026-54872,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2020-1934,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-63292,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-37454,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:7.2.34,cpe:/a:php:php:7.2.34,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-22796,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2014-3581,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2026-44119,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-31629,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:7.2.34,cpe:/a:php:php:7.2.34,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-3712,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2016-5387,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-9143,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-13176,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-63686,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-42536,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-1547,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2020-1971,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-54874,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-33006,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-38709,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-25690,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2015-3183,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2014-0226,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-3735,True,cpe:2.3:a:openssl:openssl:1.0.2k:*:*:*:*:*:*:*,1,1,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2023-0215,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-29170,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-1563,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2014-0117,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2024-5535,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-31122,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-17199,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-15710,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2025-9230,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-1303,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-69421,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-44631,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-0217,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-1283,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-38472,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-42516,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-34059,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-47252,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-24072,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-28388,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-38476,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-59685,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-5678,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,4,4,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-34180,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-1559,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,1,1,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-33523,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-10098,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-38473,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-2068,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-24795,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-73637,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-26690,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-0737,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-38477,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-9231,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-1551,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-44185,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-39275,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-93546,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-46729,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-65082,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-22719,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-58415,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-1301,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-84782,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-5407,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2019-17567,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-0778,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2016-4975,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2022-31628,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:7.2.34,cpe:/a:php:php:7.2.34,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-44186,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-2650,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,4,4,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-29169,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2025-49812,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-35189,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,7,7,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-29404,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2021-26691,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-3817,True,cpe:2.3:a:openssl:openssl:1.0.2k:*:*:*:*:*:*:*,1,1,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2014-0098,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-48005,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2024-39573,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-9076,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,6,6,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-0464,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,4,4,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-34356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-37436,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-73636,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-29167,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2018-0732,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,2,2,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-23943,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2014-0231,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2013-6438,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-34032,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2015-3185,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2025-59775,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2016-0736,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2024-43204,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-42356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2016-8743,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,2,2,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2026-56153,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2020-11985,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2016-8612,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-9798,True,cpe:2.3:a:apache:http_server:2.4.6:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2026-43951,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2017-3738,True,cpe:2.3:a:openssl:openssl:1.0.2k:*:*:*:*:*:*:*,1,1,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXACT_VERSION,EXACT_VERSION_MATCH
+LTM Limited,13.205.196.74,CVE-2018-1302,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-30556,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2022-36760,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.6,cpe:/a:apache:http_server:2.4.6,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+LTM Limited,13.205.196.74,CVE-2023-0286,True,cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*,3,3,cpe:/a:openssl:openssl:1.0.2k,cpe:/a:openssl:openssl:1.0.2k,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2018-16844,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2021-3618,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2019-20372,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2019-9511,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2018-16843,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2019-9516,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2018-16845,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2021-23017,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,13.205.38.138,CVE-2019-9513,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.14.0,cpe:/a:f5:nginx:1.14.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,172.172.98.31,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,172.172.98.31,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,172.193.27.206,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,172.193.27.206,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+KPIT Technologies Limited,192.124.249.170,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.8.3,cpe:/a:jquery:jquery:1.8.3,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+KPIT Technologies Limited,192.124.249.170,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.8.3,cpe:/a:jquery:jquery:1.8.3,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+KPIT Technologies Limited,192.124.249.170,CVE-2015-9251,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.8.3,cpe:/a:jquery:jquery:1.8.3,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+KPIT Technologies Limited,192.124.249.170,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.8.3,cpe:/a:jquery:jquery:1.8.3,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+KPIT Technologies Limited,192.124.249.170,CVE-2012-6708,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.8.3,cpe:/a:jquery:jquery:1.8.3,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.183,CVE-2012-6708,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.183,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.183,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.183,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.183,CVE-2015-9251,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Intellect Design Arena Limited,199.60.103.30,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Intellect Design Arena Limited,199.60.103.30,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Intellect Design Arena Limited,199.60.103.30,CVE-2015-9251,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Intellect Design Arena Limited,199.60.103.30,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Intellect Design Arena Limited,199.60.103.30,CVE-2012-6708,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.83,CVE-2012-6708,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.83,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.83,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.83,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Coforge Limited,199.60.103.83,CVE-2015-9251,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.7.1,cpe:/a:jquery:jquery:1.7.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Wipro Limited,20.212.64.7,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.2.1,cpe:/a:jquery:jquery:3.2.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Wipro Limited,20.212.64.7,CVE-2018-14042,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,2,2,cpe:/a:getbootstrap:bootstrap:4.1.1,cpe:/a:getbootstrap:bootstrap:4.1.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Wipro Limited,20.212.64.7,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.2.1,cpe:/a:jquery:jquery:3.2.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Wipro Limited,20.212.64.7,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:3.2.1,cpe:/a:jquery:jquery:3.2.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Wipro Limited,20.212.64.7,CVE-2018-14040,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,2,2,cpe:/a:getbootstrap:bootstrap:4.1.1,cpe:/a:getbootstrap:bootstrap:4.1.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Wipro Limited,20.212.64.7,CVE-2018-14041,True,cpe:2.3:a:getbootstrap:bootstrap:*:*:*:*:*:*:*:*,1,1,cpe:/a:getbootstrap:bootstrap:4.1.1,cpe:/a:getbootstrap:bootstrap:4.1.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-59685,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-63045,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-22721,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-23048,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-43204,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-56153,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2023-45802,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-33523,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-44185,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-47252,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-29167,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-28615,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-56449,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-33007,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-44631,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-29168,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-34032,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-58098,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-56154,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-49630,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-33006,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-59797,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-73637,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-63686,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-42535,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-65082,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-36760,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-31813,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-49812,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-22720,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-59775,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-63292,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-43951,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2006-20001,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-38476,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-34355,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-22719,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-39573,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-42516,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-37436,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-44186,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-42356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-29170,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2023-31122,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-53020,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-44119,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-58415,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-57941,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-29404,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2023-27522,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-34356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-63718,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-24795,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-38474,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-73636,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-38472,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-38475,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2023-38709,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-30556,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-34059,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-28780,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-93546,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-38473,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-55753,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-27316,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-42528,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-48005,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-23943,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-28614,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-33857,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-24072,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2022-26377,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-29169,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2025-66200,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2024-38477,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-49975,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2023-25690,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-46729,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-42536,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,202.174.123.37,CVE-2026-79768,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.52,cpe:/a:apache:http_server:2.4.52,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-35388,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-59996,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106584,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106553,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-60002,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-60001,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106586,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106582,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106587,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-35414,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-73282,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-73283,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106552,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-59999,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-59995,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-35387,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2025-32728,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106585,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106583,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-73281,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-59997,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-60000,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-59998,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-35385,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Saksoft Limited,208.109.245.16,CVE-2026-106555,True,cpe:2.3:a:openbsd:openssh:*:*:*:*:*:*:*:*,1,1,cpe:/a:openbsd:openssh:9.9,cpe:/a:openbsd:openssh:9.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,3.111.77.122,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.18.0,cpe:/a:f5:nginx:1.18.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,3.111.77.122,CVE-2021-23017,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.18.0,cpe:/a:f5:nginx:1.18.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,3.111.77.122,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.18.0,cpe:/a:f5:nginx:1.18.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,3.111.77.122,CVE-2021-3618,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.18.0,cpe:/a:f5:nginx:1.18.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,3.7.233.61,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,3.7.233.61,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-48005,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-44186,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-29170,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-42536,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-29167,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-63292,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-57941,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-46729,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-63045,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-93546,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-47360,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-49975,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-44185,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-42356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-44119,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-44631,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-56154,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-56153,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-58415,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-119618,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-59685,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-42528,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-34356,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-59797,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-43951,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-42535,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-63718,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-56449,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-34355,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-79768,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-48913,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-73637,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-73636,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,32.201.31.152,CVE-2026-63686,True,cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*,1,1,cpe:/a:apache:http_server:2.4.67,cpe:/a:apache:http_server:2.4.67,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,38.76.26.79,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:2.2.4,cpe:/a:jquery:jquery:2.2.4,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,38.76.26.79,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:2.2.4,cpe:/a:jquery:jquery:2.2.4,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,38.76.26.79,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:2.2.4,cpe:/a:jquery:jquery:2.2.4,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+eClerx Services Limited,38.76.26.79,CVE-2015-9251,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:2.2.4,cpe:/a:jquery:jquery:2.2.4,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,44.193.135.157,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,44.193.135.157,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,44.220.110.175,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx ; cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,44.220.110.175,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx ; cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,45.114.140.12,CVE-2019-11358,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.10.2,cpe:/a:jquery:jquery:1.10.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,45.114.140.12,CVE-2020-11023,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.10.2,cpe:/a:jquery:jquery:1.10.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,45.114.140.12,CVE-2020-11022,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.10.2,cpe:/a:jquery:jquery:1.10.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Tanla Platforms Limited,45.114.140.12,CVE-2015-9251,True,cpe:2.3:a:jquery:jquery:*:*:*:*:*:*:*:*,1,1,cpe:/a:jquery:jquery:1.10.2,cpe:/a:jquery:jquery:1.10.2,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.208.222.231,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.25.1,cpe:/a:f5:nginx:1.25.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.208.222.231,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.25.1,cpe:/a:f5:nginx:1.25.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8866,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,5,5,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-11147,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3415,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4025,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4342,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3412,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7417,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3414,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-7963,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-5712,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-3142,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2331,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-11145,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3668,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3152,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9024,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-17082,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2022-31628,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-9226,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6292,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4071,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-11628,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8389,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4604,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9641,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9912,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-3074,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6297,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-0231,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8873,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4599,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4537,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-10159,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-10546,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6290,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-4698,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-6835,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5385,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-10161,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8386,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7411,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2022-4900,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7132,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8387,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-15132,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-4049,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7127,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8383,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7416,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3330,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2013-6501,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4070,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-9935,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3479,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-10545,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8879,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-7803,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4602,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-10158,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8390,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3480,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-19395,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-0207,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-10397,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5095,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-1351,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4541,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-9253,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-7804,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4644,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-6834,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5096,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-0185,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-1943,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4643,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-5120,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9637,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7414,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9427,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7126,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3710,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-1903,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4598,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4539,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7478,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2325,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-6832,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8876,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5114,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-4670,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-4670,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9425,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2326,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9021,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3416,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-0232,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5770,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-11142,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6289,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8865,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7124,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3587,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9020,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8874,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-4721,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-9138,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2787,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4540,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-0273,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-6977,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-20783,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5093,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2305,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-9224,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4147,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6294,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2301,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-19396,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4116,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6296,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6288,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-2554,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9652,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3538,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3597,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3478,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3669,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5768,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8877,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-10712,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5772,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-3141,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7125,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4538,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4601,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3670,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4542,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-5459,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-2270,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5769,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2026-109619,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-16642,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9023,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7413,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-6836,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-2497,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6207,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7131,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7130,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3329,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4073,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3307,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5771,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-11144,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2013-7345,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8935,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5399,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9709,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9638,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5773,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-3185,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-14883,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-5590,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8394,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3487,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-1352,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8393,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-5589,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6291,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-6833,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8994,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3981,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-10548,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-9934,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4603,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9653,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-10549,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-6831,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-7890,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7418,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-14851,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4543,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-8923,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9426,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8867,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-7272,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-12933,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4021,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2783,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4605,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-5711,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-5094,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-7584,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-19520,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-6295,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8835,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4600,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8391,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4024,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-3515,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4026,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-0235,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7129,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-0237,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2019-9639,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4022,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2018-10547,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,4,4,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-2348,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7412,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8838,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-0238,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-0236,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4544,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4072,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2017-11143,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2022-31629,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-8878,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,2,2,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-3411,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2015-4148,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9705,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-9137,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-4343,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,3,3,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-9767,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,52.3.145.54,CVE-2016-7128,True,cpe:2.3:a:php:php:*:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,52.3.145.54,CVE-2014-8142,True,cpe:2.3:a:php:php:5.5.9:*:*:*:*:*:*:*,1,1,cpe:/a:php:php:5.5.9,cpe:/a:php:php:5.5.9,EXACT_VERSION,EXACT_VERSION_MATCH
+Genpact Limited,54.220.255.134,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,54.220.255.134,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.22.1,cpe:/a:f5:nginx:1.22.1,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+R Systems International Limited,54.92.244.185,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+R Systems International Limited,54.92.244.185,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,65.1.249.9,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,65.1.249.9,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,98.89.94.6,CVE-2023-44487,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,1,1,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH
+Genpact Limited,98.89.94.6,CVE-2025-23419,True,cpe:2.3:a:f5:nginx:*:*:*:*:*:*:*:*,2,2,cpe:/a:f5:nginx:1.24.0,cpe:/a:f5:nginx:1.24.0,EXPLICIT_VERSION_RANGE,VERSION_RANGE_MATCH

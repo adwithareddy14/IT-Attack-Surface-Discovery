@@ -1,0 +1,282 @@
+[
+  {
+    "company_id": "C001",
+    "current_legal_name": "Tata Consultancy Services Limited",
+    "official_domain": "tcs.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.tcs.com/"
+  },
+  {
+    "company_id": "C002",
+    "current_legal_name": "Infosys Limited",
+    "official_domain": "infosys.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.infosys.com/"
+  },
+  {
+    "company_id": "C003",
+    "current_legal_name": "Wipro Limited",
+    "official_domain": "wipro.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.wipro.com/"
+  },
+  {
+    "company_id": "C004",
+    "current_legal_name": "HCL Technologies Limited",
+    "official_domain": "hcltech.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.hcltech.com/"
+  },
+  {
+    "company_id": "C005",
+    "current_legal_name": "Tech Mahindra Limited",
+    "official_domain": "techmahindra.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.techmahindra.com/"
+  },
+  {
+    "company_id": "C006",
+    "current_legal_name": "LTM Limited",
+    "official_domain": "ltm.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.ltm.com/"
+  },
+  {
+    "company_id": "C007",
+    "current_legal_name": "Mphasis Limited",
+    "official_domain": "mphasis.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.mphasis.com/"
+  },
+  {
+    "company_id": "C008",
+    "current_legal_name": "Persistent Systems Limited",
+    "official_domain": "persistent.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.persistent.com/"
+  },
+  {
+    "company_id": "C009",
+    "current_legal_name": "Coforge Limited",
+    "official_domain": "coforge.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.coforge.com/"
+  },
+  {
+    "company_id": "C010",
+    "current_legal_name": "Hexaware Technologies Limited",
+    "official_domain": "hexaware.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://hexaware.com/"
+  },
+  {
+    "company_id": "C011",
+    "current_legal_name": "Cyient Limited",
+    "official_domain": "cyient.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.cyient.com/"
+  },
+  {
+    "company_id": "C012",
+    "current_legal_name": "Zensar Technologies Limited",
+    "official_domain": "zensar.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.zensar.com/"
+  },
+  {
+    "company_id": "C013",
+    "current_legal_name": "Birlasoft Limited",
+    "official_domain": "birlasoft.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.birlasoft.com/"
+  },
+  {
+    "company_id": "C014",
+    "current_legal_name": "Sonata Software Limited",
+    "official_domain": "sonata-software.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.sonata-software.com/"
+  },
+  {
+    "company_id": "C015",
+    "current_legal_name": "KPIT Technologies Limited",
+    "official_domain": "kpit.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.kpit.com/"
+  },
+  {
+    "company_id": "C016",
+    "current_legal_name": "Tata Elxsi Limited",
+    "official_domain": "tataelxsi.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.tataelxsi.com/"
+  },
+  {
+    "company_id": "C017",
+    "current_legal_name": "Happiest Minds Technologies Limited",
+    "official_domain": "happiestminds.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.happiestminds.com/"
+  },
+  {
+    "company_id": "C018",
+    "current_legal_name": "Mastek Limited",
+    "official_domain": "mastek.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.mastek.com/"
+  },
+  {
+    "company_id": "C019",
+    "current_legal_name": "L&T Technology Services Limited",
+    "official_domain": "ltts.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.ltts.com/"
+  },
+  {
+    "company_id": "C020",
+    "current_legal_name": "Oracle Financial Services Software Limited",
+    "official_domain": "oracle.com",
+    "size_category": "Large",
+    "domain_relationship": "Parent-company domain; OFSS-specific asset ownership requires separate evidence",
+    "domain_evidence_url": "https://www.oracle.com/"
+  },
+  {
+    "company_id": "C021",
+    "current_legal_name": "Genpact Limited",
+    "official_domain": "genpact.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.genpact.com/"
+  },
+  {
+    "company_id": "C023",
+    "current_legal_name": "ExlService Holdings, Inc.",
+    "official_domain": "exlservice.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.exlservice.com/"
+  },
+  {
+    "company_id": "C024",
+    "current_legal_name": "Firstsource Solutions Limited",
+    "official_domain": "firstsource.com",
+    "size_category": "Large",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.firstsource.com/"
+  },
+  {
+    "company_id": "C025",
+    "current_legal_name": "Hinduja Global Solutions Limited",
+    "official_domain": "hgs.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://hgs.com/"
+  },
+  {
+    "company_id": "C026",
+    "current_legal_name": "Datamatics Global Services Limited",
+    "official_domain": "datamatics.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.datamatics.com/"
+  },
+  {
+    "company_id": "C027",
+    "current_legal_name": "Tanla Platforms Limited",
+    "official_domain": "tanla.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://tanla.com/"
+  },
+  {
+    "company_id": "C028",
+    "current_legal_name": "Intellect Design Arena Limited",
+    "official_domain": "intellectdesign.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.intellectdesign.com/"
+  },
+  {
+    "company_id": "C029",
+    "current_legal_name": "Newgen Software Technologies Limited",
+    "official_domain": "newgensoft.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://newgensoft.com/"
+  },
+  {
+    "company_id": "C030",
+    "current_legal_name": "RateGain Travel Technologies Limited",
+    "official_domain": "rategain.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.rategain.com/"
+  },
+  {
+    "company_id": "A031",
+    "current_legal_name": "R Systems International Limited",
+    "official_domain": "rsystems.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.rsystems.com/"
+  },
+  {
+    "company_id": "A032",
+    "current_legal_name": "eClerx Services Limited",
+    "official_domain": "eclerx.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://eclerx.com/"
+  },
+  {
+    "company_id": "A033",
+    "current_legal_name": "Aurionpro Solutions Limited",
+    "official_domain": "aurionpro.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.aurionpro.com/"
+  },
+  {
+    "company_id": "A034",
+    "current_legal_name": "3i Infotech Limited",
+    "official_domain": "3i-infotech.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.3i-infotech.com/"
+  },
+  {
+    "company_id": "A035",
+    "current_legal_name": "Saksoft Limited",
+    "official_domain": "saksoft.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.saksoft.com/"
+  },
+  {
+    "company_id": "A036",
+    "current_legal_name": "Sasken Technologies Limited",
+    "official_domain": "sasken.com",
+    "size_category": "Mid-sized",
+    "domain_relationship": null,
+    "domain_evidence_url": "https://www.sasken.com/"
+  }
+]

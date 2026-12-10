@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-12-09T16:33:36.510506+00:00",
+  "input_ip_cve_observations": 871,
+  "output_ip_cve_observations": 871,
+  "unique_cves": 579,
+  "unique_ips": 34,
+  "companies_in_cohort": 35,
+  "companies_in_output": 35,
+  "kev_configuration_match_observations": 28,
+  "high_epss_configuration_candidate_observations": 97,
+  "configuration_match_candidates": 768,
+  "manual_review_observations": 9,
+  "companies_without_indexed_cve_observations": 22,
+  "duplicate_ip_cve_keys": 0
+}

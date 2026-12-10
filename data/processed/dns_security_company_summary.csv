@@ -1,0 +1,36 @@
+company_id,company_name,domain,collection_status,mx_status,spf_status,spf_record_count,spf_multiple_records,dmarc_status,dmarc_record_count,dmarc_policy,caa_status,ns_status,soa_status,dkim_selectors_checked,dkim_lookup_successes,dkim_selectors_found,observed_at_utc
+C001,Tata Consultancy Services Limited,tcs.com,COLLECTED,timeout,present,1,False,present,1,reject,no_answer,success,success,8,2,2,2026-12-08T18:27:56.392899+00:00
+C002,Infosys Limited,infosys.com,COLLECTED,success,present,1,False,present,1,reject,timeout,success,success,8,1,1,2026-12-08T18:28:00.611030+00:00
+C003,Wipro Limited,wipro.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,2,2,2026-12-08T18:28:05.044923+00:00
+C004,HCL Technologies Limited,hcltech.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,1,1,2026-12-08T18:28:08.870226+00:00
+C005,Tech Mahindra Limited,techmahindra.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,3,3,2026-12-08T18:28:10.165861+00:00
+C006,LTM Limited,ltm.com,COLLECTED,success,present,1,False,present,1,reject,success,success,success,8,1,1,2026-12-08T18:28:14.433948+00:00
+C007,Mphasis Limited,mphasis.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,1,1,2026-12-08T18:28:15.499266+00:00
+C008,Persistent Systems Limited,persistent.com,COLLECTED,success,present,1,False,present,1,reject,timeout,success,success,8,5,5,2026-12-08T18:28:23.707755+00:00
+C009,Coforge Limited,coforge.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,2,2,2026-12-08T18:28:25.296378+00:00
+C010,Hexaware Technologies Limited,hexaware.com,COLLECTED,success,present,1,False,present,1,quarantine,success,success,success,8,2,2,2026-12-08T18:28:27.409109+00:00
+C011,Cyient Limited,cyient.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,2,2,2026-12-08T18:28:28.823419+00:00
+C012,Zensar Technologies Limited,zensar.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,2,2,2026-12-08T18:28:30.322937+00:00
+C013,Birlasoft Limited,birlasoft.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,4,4,2026-12-08T18:28:33.665164+00:00
+C014,Sonata Software Limited,sonata-software.com,COLLECTED,success,present,1,False,present,1,none,no_answer,success,success,8,3,3,2026-12-08T18:28:36.039629+00:00
+C015,KPIT Technologies Limited,kpit.com,COLLECTED,success,present,1,False,present,1,reject,success,success,success,8,1,1,2026-12-08T18:28:41.062931+00:00
+C016,Tata Elxsi Limited,tataelxsi.com,COLLECTED,success,present,1,False,present,1,reject,timeout,success,success,8,2,2,2026-12-08T18:28:45.830541+00:00
+C017,Happiest Minds Technologies Limited,happiestminds.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,2,2,2026-12-08T18:28:46.900959+00:00
+C018,Mastek Limited,mastek.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,3,3,2026-12-08T18:28:48.708276+00:00
+C019,L&T Technology Services Limited,ltts.com,COLLECTED,success,present,1,False,present,1,reject,success,success,success,8,2,2,2026-12-08T18:28:49.941746+00:00
+C020,Oracle Financial Services Software Limited,oracle.com,SKIPPED_PARENT_DOMAIN,skipped,skipped,0,False,skipped,0,,skipped,skipped,skipped,0,0,0,2026-12-08T18:28:49.942097+00:00
+C021,Genpact Limited,genpact.com,COLLECTED,success,present,1,False,present,1,none,no_answer,success,success,8,0,0,2026-12-08T18:28:50.982571+00:00
+C023,"ExlService Holdings, Inc.",exlservice.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,5,5,2026-12-08T18:28:52.946592+00:00
+C024,Firstsource Solutions Limited,firstsource.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,5,5,2026-12-08T18:28:58.473374+00:00
+C025,Hinduja Global Solutions Limited,hgs.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,2,2,2026-12-08T18:29:00.095175+00:00
+C026,Datamatics Global Services Limited,datamatics.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,4,4,2026-12-08T18:29:01.276562+00:00
+C027,Tanla Platforms Limited,tanla.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,1,1,2026-12-08T18:29:12.498923+00:00
+C028,Intellect Design Arena Limited,intellectdesign.com,COLLECTED,success,timeout,0,False,present,1,quarantine,no_answer,success,success,8,1,1,2026-12-08T18:29:18.233534+00:00
+C029,Newgen Software Technologies Limited,newgensoft.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,4,4,2026-12-08T18:29:21.791970+00:00
+C030,RateGain Travel Technologies Limited,rategain.com,COLLECTED,success,present,1,False,present,1,reject,no_answer,success,success,8,3,3,2026-12-08T18:29:26.017438+00:00
+A031,R Systems International Limited,rsystems.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,2,2,2026-12-08T18:29:27.924758+00:00
+A032,eClerx Services Limited,eclerx.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,2,2,2026-12-08T18:29:29.064999+00:00
+A033,Aurionpro Solutions Limited,aurionpro.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,2,2,2026-12-08T18:29:35.433510+00:00
+A034,3i Infotech Limited,3i-infotech.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,3,3,2026-12-08T18:29:37.034502+00:00
+A035,Saksoft Limited,saksoft.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,0,0,2026-12-08T18:29:48.849183+00:00
+A036,Sasken Technologies Limited,sasken.com,COLLECTED,success,present,1,False,present,1,quarantine,no_answer,success,success,8,2,2,2026-12-08T18:29:52.900215+00:00

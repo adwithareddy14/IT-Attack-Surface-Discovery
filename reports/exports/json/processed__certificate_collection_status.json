@@ -1,0 +1,342 @@
+[
+  {
+    "company_id": "C001",
+    "company_name": "Tata Consultancy Services Limited",
+    "root_domain": "tcs.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 106,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C003",
+    "company_name": "Wipro Limited",
+    "root_domain": "wipro.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 166,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C004",
+    "company_name": "HCL Technologies Limited",
+    "root_domain": "hcltech.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 4,
+    "certificates_collected": 365,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C005",
+    "company_name": "Tech Mahindra Limited",
+    "root_domain": "techmahindra.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 122,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C006",
+    "company_name": "LTM Limited",
+    "root_domain": "ltm.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 3,
+    "certificates_collected": 253,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C007",
+    "company_name": "Mphasis Limited",
+    "root_domain": "mphasis.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 3,
+    "certificates_collected": 201,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C008",
+    "company_name": "Persistent Systems Limited",
+    "root_domain": "persistent.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 91,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C009",
+    "company_name": "Coforge Limited",
+    "root_domain": "coforge.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 149,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C010",
+    "company_name": "Hexaware Technologies Limited",
+    "root_domain": "hexaware.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 49,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C011",
+    "company_name": "Cyient Limited",
+    "root_domain": "cyient.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 162,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C012",
+    "company_name": "Zensar Technologies Limited",
+    "root_domain": "zensar.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 62,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C013",
+    "company_name": "Birlasoft Limited",
+    "root_domain": "birlasoft.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 20,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C014",
+    "company_name": "Sonata Software Limited",
+    "root_domain": "sonata-software.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 37,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C015",
+    "company_name": "KPIT Technologies Limited",
+    "root_domain": "kpit.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 63,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C016",
+    "company_name": "Tata Elxsi Limited",
+    "root_domain": "tataelxsi.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 46,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C017",
+    "company_name": "Happiest Minds Technologies Limited",
+    "root_domain": "happiestminds.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 6,
+    "certificates_collected": 555,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C018",
+    "company_name": "Mastek Limited",
+    "root_domain": "mastek.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 101,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C019",
+    "company_name": "L&T Technology Services Limited",
+    "root_domain": "ltts.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 33,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C020",
+    "company_name": "Oracle Financial Services Software Limited",
+    "root_domain": "oracle.com",
+    "collection_status": "SKIPPED_PARENT_DOMAIN_ATTRIBUTION",
+    "pages_collected": 0,
+    "certificates_collected": 0,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C021",
+    "company_name": "Genpact Limited",
+    "root_domain": "genpact.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 8,
+    "certificates_collected": 708,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C023",
+    "company_name": "ExlService Holdings, Inc.",
+    "root_domain": "exlservice.com",
+    "collection_status": "PAGE_LIMIT_REACHED",
+    "pages_collected": 10,
+    "certificates_collected": 1000,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C024",
+    "company_name": "Firstsource Solutions Limited",
+    "root_domain": "firstsource.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 125,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C025",
+    "company_name": "Hinduja Global Solutions Limited",
+    "root_domain": "hgs.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 4,
+    "certificates_collected": 378,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C026",
+    "company_name": "Datamatics Global Services Limited",
+    "root_domain": "datamatics.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 144,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C027",
+    "company_name": "Tanla Platforms Limited",
+    "root_domain": "tanla.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 68,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C028",
+    "company_name": "Intellect Design Arena Limited",
+    "root_domain": "intellectdesign.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 93,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C029",
+    "company_name": "Newgen Software Technologies Limited",
+    "root_domain": "newgensoft.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 27,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "C030",
+    "company_name": "RateGain Travel Technologies Limited",
+    "root_domain": "rategain.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 200,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "A031",
+    "company_name": "R Systems International Limited",
+    "root_domain": "rsystems.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 2,
+    "certificates_collected": 157,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "A032",
+    "company_name": "eClerx Services Limited",
+    "root_domain": "eclerx.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 4,
+    "certificates_collected": 318,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "A033",
+    "company_name": "Aurionpro Solutions Limited",
+    "root_domain": "aurionpro.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 45,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "A034",
+    "company_name": "3i Infotech Limited",
+    "root_domain": "3i-infotech.com",
+    "collection_status": "SUCCESS",
+    "pages_collected": 1,
+    "certificates_collected": 4,
+    "details_collected": 0,
+    "error": null
+  },
+  {
+    "company_id": "A035",
+    "company_name": "Saksoft Limited",
+    "root_domain": "saksoft.com",
+    "collection_status": "DAILY_REQUEST_LIMIT_REACHED",
+    "pages_collected": 1,
+    "certificates_collected": 100,
+    "details_collected": 0,
+    "error": "DAILY_REQUEST_LIMIT_REACHED"
+  },
+  {
+    "company_id": "C002",
+    "company_name": "Infosys Limited",
+    "root_domain": "infosys.com",
+    "collection_status": "DAILY_REQUEST_LIMIT_REACHED",
+    "pages_collected": 10,
+    "certificates_collected": 1000,
+    "details_collected": 0,
+    "error": "DAILY_REQUEST_LIMIT_REACHED"
+  }
+]

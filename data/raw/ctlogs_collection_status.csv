@@ -1,0 +1,24 @@
+company_id,root_domain,status,observed_at_utc,details
+C013,birlasoft.com,success,2026-12-06T06:15:59.970356+00:00,Certificate records: 20; unique DNS names: 8; pages: 1; history window: 90 days; history truncated: True
+C014,sonata-software.com,success,2026-12-06T06:16:02.342797+00:00,Certificate records: 38; unique DNS names: 6; pages: 1; history window: 90 days; history truncated: True
+C015,kpit.com,success,2026-12-06T06:16:04.771730+00:00,Certificate records: 62; unique DNS names: 64; pages: 1; history window: 90 days; history truncated: True
+C016,tataelxsi.com,success,2026-12-06T06:16:07.236498+00:00,Certificate records: 45; unique DNS names: 6; pages: 1; history window: 90 days; history truncated: True
+C017,happiestminds.com,success,2026-12-06T06:16:21.360968+00:00,Certificate records: 543; unique DNS names: 68; pages: 6; history window: 90 days; history truncated: True
+C018,mastek.com,success,2026-12-06T06:16:26.076878+00:00,Certificate records: 103; unique DNS names: 7; pages: 2; history window: 90 days; history truncated: True
+C019,ltts.com,success,2026-12-06T06:16:28.425426+00:00,Certificate records: 30; unique DNS names: 10; pages: 1; history window: 90 days; history truncated: True
+C021,genpact.com,success,2026-12-06T06:16:44.967205+00:00,Certificate records: 698; unique DNS names: 683; pages: 7; history window: 90 days; history truncated: True
+C023,exlservice.com,page_limit_reached,2026-12-06T06:17:11.641926+00:00,Stopped at 10 pages; further records may exist
+C024,firstsource.com,success,2026-12-06T06:17:16.453382+00:00,Certificate records: 124; unique DNS names: 25; pages: 2; history window: 90 days; history truncated: True
+C025,hgs.com,success,2026-12-06T06:17:25.779093+00:00,Certificate records: 388; unique DNS names: 33; pages: 4; history window: 90 days; history truncated: True
+C026,datamatics.com,success,2026-12-06T06:17:30.485301+00:00,Certificate records: 153; unique DNS names: 45; pages: 2; history window: 90 days; history truncated: True
+C027,tanla.com,success,2026-12-06T06:17:32.940235+00:00,Certificate records: 68; unique DNS names: 25; pages: 1; history window: 90 days; history truncated: True
+C028,intellectdesign.com,success,2026-12-06T06:17:35.293550+00:00,Certificate records: 72; unique DNS names: 7; pages: 1; history window: 90 days; history truncated: True
+C029,newgensoft.com,success,2026-12-06T06:17:37.652683+00:00,Certificate records: 27; unique DNS names: 10; pages: 1; history window: 90 days; history truncated: True
+C030,rategain.com,success,2026-12-06T06:17:44.840201+00:00,Certificate records: 201; unique DNS names: 64; pages: 3; history window: 90 days; history truncated: True
+A031,rsystems.com,success,2026-12-06T06:17:49.636279+00:00,Certificate records: 159; unique DNS names: 91; pages: 2; history window: 90 days; history truncated: True
+C023,exlservice.com,page_limit_reached,2026-12-06T07:10:15.597507+00:00,Certificate records: 1000; unique DNS names: 553; pages: 10; history window: 90 days; history truncated: True
+A032,eclerx.com,success,2026-12-06T12:44:43.422351+00:00,Certificate records: 298; unique DNS names: 126; pages: 3; history window: 90 days; history truncated: True
+A033,aurionpro.com,success,2026-12-06T12:45:17.352195+00:00,Certificate records: 45; unique DNS names: 4; pages: 1; history window: 90 days; history truncated: True
+A034,3i-infotech.com,success,2026-12-06T12:45:40.664368+00:00,Certificate records: 4; unique DNS names: 2; pages: 1; history window: 90 days; history truncated: True
+A035,saksoft.com,success,2026-12-06T12:46:05.856205+00:00,Certificate records: 110; unique DNS names: 20; pages: 2; history window: 90 days; history truncated: True
+A036,sasken.com,success,2026-12-06T12:46:31.084786+00:00,Certificate records: 54; unique DNS names: 8; pages: 1; history window: 90 days; history truncated: True

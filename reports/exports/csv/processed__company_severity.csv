@@ -1,0 +1,36 @@
+﻿company_id,current_legal_name,size_category,CRITICAL,HIGH,LOW,MEDIUM,CONFIGURATION_MATCH_CANDIDATE,CONFIGURATION_NOT_SATISFIED,NEEDS_MANUAL_REVIEW,NO_MATCH,total_ip_cve_observations,high_critical_observations,cve_observation_status
+C001,Tata Consultancy Services Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C002,Infosys Limited,Large,1,5,0,2,7,1,0,0,8,6,CVE observations present
+C003,Wipro Limited,Large,0,0,0,6,6,0,0,0,6,0,CVE observations present
+C004,HCL Technologies Limited,Large,0,1,0,1,2,0,0,0,2,1,CVE observations present
+C005,Tech Mahindra Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C006,LTM Limited,Large,31,75,9,90,175,6,1,23,205,106,CVE observations present
+C007,Mphasis Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C008,Persistent Systems Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C009,Coforge Limited,Large,0,0,0,12,10,0,0,2,12,0,CVE observations present
+C010,Hexaware Technologies Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C011,Cyient Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C012,Zensar Technologies Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C013,Birlasoft Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C014,Sonata Software Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C015,KPIT Technologies Limited,Large,0,0,0,6,5,0,0,1,6,0,CVE observations present
+C016,Tata Elxsi Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C017,Happiest Minds Technologies Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C018,Mastek Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C019,L&T Technology Services Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C020,Oracle Financial Services Software Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C021,Genpact Limited,Large,82,159,7,127,347,4,2,22,375,241,CVE observations present
+C023,"ExlService Holdings, Inc.",Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C024,Firstsource Solutions Limited,Large,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C025,Hinduja Global Solutions Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C026,Datamatics Global Services Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C027,Tanla Platforms Limited,Mid-sized,18,50,3,29,84,3,1,12,100,68,CVE observations present
+C028,Intellect Design Arena Limited,Mid-sized,0,0,0,7,5,0,0,2,7,0,CVE observations present
+C029,Newgen Software Technologies Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+C030,RateGain Travel Technologies Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+A031,R Systems International Limited,Mid-sized,0,1,0,1,2,0,0,0,2,1,CVE observations present
+A032,eClerx Services Limited,Mid-sized,0,0,0,15,15,0,0,0,15,0,CVE observations present
+A033,Aurionpro Solutions Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned
+A034,3i Infotech Limited,Mid-sized,7,30,3,19,45,0,1,13,59,37,CVE observations present
+A035,Saksoft Limited,Mid-sized,1,12,25,36,65,1,4,4,74,13,CVE observations present
+A036,Sasken Technologies Limited,Mid-sized,0,0,0,0,0,0,0,0,0,0,No CVE observations returned

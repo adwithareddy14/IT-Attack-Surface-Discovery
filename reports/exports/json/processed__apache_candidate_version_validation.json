@@ -1,0 +1,1142 @@
+[
+  {
+    "cve_id": "CVE-2022-26377",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.54",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-31813",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.54",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-42528",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-33007",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2019-10092",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.39",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0118",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.29",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0118",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.10",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2019-0220",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.38",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-9788",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.2.33",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-9788",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.26",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-79768",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-33857",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-7679",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.33",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-7679",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.26",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-22720",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.52",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2020-35452",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.46",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-28615",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.54",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2025-58098",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.66",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-56154",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-63045",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2021-34798",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.48",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-15715",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.29",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-38475",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2020-1927",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.41",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2006-20001",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.55",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-3167",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.33",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2017-3167",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.26",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-22721",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.52",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2015-0228",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.12",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-28614",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.53",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-42535",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-38474",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2021-44790",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.52",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-59797",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-56449",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-57941",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-34355",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-28780",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2021-40438",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.48",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2020-1934",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.41",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-63292",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-44119",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2016-5387",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.2.31",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2016-5387",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.23",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-63686",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-42536",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-33006",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2023-38709",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.59",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2023-25690",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.55",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2015-3183",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.31",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2015-3183",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.16",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0226",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.29",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0226",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.10",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-29170",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2023-31122",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.58",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2018-17199",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.37",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2018-1303",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.29",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-44631",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2019-0217",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.38",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2018-1283",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.29",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-38472",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-42516",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.64",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-34059",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-47252",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.64",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-24072",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-38476",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-59685",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-33523",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2019-10098",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.39",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-38473",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-24795",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.59",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-73637",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2021-26690",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.46",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-38477",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-44185",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2021-39275",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.49",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-93546",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-46729",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2025-65082",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.66",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-22719",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.52",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-58415",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2018-1301",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.29",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2019-17567",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.6",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.46",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-44186",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-29169",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2025-49812",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.64",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-29404",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.53",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2021-26691",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.46",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0098",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.27",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0098",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.9",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-48005",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-39573",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.60",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-34356",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-37436",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.55",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-73636",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-29167",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.68",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-23943",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.53",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0231",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.29",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2014-0231",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.10",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2013-6438",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.2.27",
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2013-6438",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.9",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-34032",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.67",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2025-59775",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.66",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2024-43204",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.64",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-42356",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2016-8743",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.2.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.2.31",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "NO_MATCH"
+  },
+  {
+    "cve_id": "CVE-2016-8743",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.23",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-56153",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.69",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2020-11985",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.1",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.23",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2016-8612",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.23",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2026-43951",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": "2.4.67",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2018-1302",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": "2.4.29",
+    "version_end_excluding": null,
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-30556",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": null,
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.54",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  },
+  {
+    "cve_id": "CVE-2022-36760",
+    "criterion": "cpe:2.3:a:apache:http_server:*:*:*:*:*:*:*:*",
+    "version_start_including": "2.4.0",
+    "version_start_excluding": null,
+    "version_end_including": null,
+    "version_end_excluding": "2.4.55",
+    "observed_version": "2.4.6",
+    "version_result": "MATCH"
+  }
+]

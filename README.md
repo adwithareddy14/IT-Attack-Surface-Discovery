@@ -1,91 +1,281 @@
-
-# Passive OSINT-Based Attack Surface Discovery and Comparative Analysis of 30 Indian IT Companies
+# Passive OSINT-Based Attack Surface Discovery and Comparative Security Analysis of 35 Indian IT Companies
 
 ## Overview
 
-This project aims to develop a Python-based framework for discovering, collecting, organising and analysing publicly observable digital assets associated with 30 selected Indian IT companies using passive Open Source Intelligence (OSINT) techniques.
+This project implements a Python-based framework for passive Open Source Intelligence (OSINT) collection and comparative security analysis of 35 selected Indian IT companies.
 
-The research focuses on understanding publicly visible attack surface information and comparing observations across the selected companies.
+It examines publicly observable digital assets, DNS and network infrastructure, indexed service and technology information, and vulnerability-related evidence. The research compares Large and Mid-sized companies to identify differences in observable attack-surface characteristics, infrastructure exposure indicators, and collection coverage.
+
+**Research cohort:** 35 companies — 20 Large and 15 Mid-sized.
 
 ## Research Objectives
 
 - Identify and verify official company domains.
-- Discover publicly recorded subdomains.
-- Collect publicly available DNS information.
-- Examine public IP associations.
-- Analyse SSL/TLS certificate metadata.
-- Gather publicly indexed service and technology information where available.
-- Explore potential CVE correlations.
-- Perform comparative statistical analysis.
-- Develop an interactive research dashboard.
+- Discover publicly recorded subdomains using Certificate Transparency sources.
+- Collect public DNS records and associated IP addresses.
+- Examine IP network, ASN and routing information.
+- Retrieve publicly indexed service and technology metadata.
+- Extract Shodan-reported CVEs and enrich them using NVD.
+- Evaluate potential CVE applicability using product, version and configuration evidence.
+- Enrich vulnerability information using CISA KEV and EPSS data.
+- Compare observations across companies and company-size categories.
+- Analyse collection coverage, shared infrastructure and research limitations.
+- Present findings through an interactive dashboard and academic reports.
 
 ## Technology Stack
 
 - Python
-- Pandas
+- Pandas and NumPy
 - Requests
 - dnspython
-- tldextract
-- Plotly
 - Streamlit
+- Plotly
+- Pytest
 - Git and GitHub
 
 ## Data Sources
 
-Potential sources include:
+| Source | Purpose |
+|---|---|
+| Cert Spotter | Certificate Transparency observations |
+| CTLogs.dev | Additional certificate and subdomain observations |
+| Public DNS resolver | A, AAAA and CNAME resolution |
+| RIPEstat | IP network, ASN and routing information |
+| Shodan InternetDB | Indexed ports, CPEs, hostnames, tags and CVEs |
+| National Vulnerability Database (NVD) | CVE descriptions, severity and configuration information |
+| CISA Known Exploited Vulnerabilities (KEV) | Known exploited vulnerability enrichment |
+| FIRST EPSS | Exploit prediction probability scores |
 
-- Certificate Transparency databases
-- Public DNS records
-- RDAP
-- Censys
-- Shodan
-- National Vulnerability Database (NVD)
+## Research Architecture
 
-Source availability and usage restrictions will be considered during implementation.
+```text
+35 Selected Indian IT Companies
+              |
+              v
+    Company and Domain Verification
+              |
+              v
+   Certificate Transparency Sources
+              |
+              v
+       DNS Resolution
+              |
+              v
+      IP Address Inventory
+              |
+              v
+       RIPEstat ASN Data
+              |
+              v
+    Shodan InternetDB Metadata
+              |
+              v
+       Shodan CVE Extraction
+              |
+              v
+       NVD Enrichment
+              |
+       +------+------+
+       |             |
+       v             v
+   CISA KEV        EPSS
+       |             |
+       +------+------+
+              |
+              v
+    CVE Evidence Correlation
+              |
+              v
+   Risk and Comparative Analysis
+              |
+       +------+------+
+       |             |
+       v             v
+   Streamlit      PDF Reports
+    Dashboard     and CSV Exports
+```
 
-## Project Structure
+## Research Methodology
+
+1. Company identification, verification and cohort selection.
+2. Official domain inventory creation.
+3. Certificate Transparency collection.
+4. DNS resolution and IP extraction.
+5. ASN and routing enrichment.
+6. Shodan InternetDB metadata collection.
+7. CVE extraction and NVD enrichment.
+8. CVE configuration and version-evidence correlation.
+9. CISA KEV and EPSS enrichment.
+10. Company-level and company-size-level comparative analysis.
+11. Collection coverage, shared-IP and risk assessment.
+12. Dashboard and academic report generation.
+
+## Research Dataset and Key Findings
+
+The following figures are taken from the generated academic deliverables metrics and final CVE correlation dataset.
+
+| Metric | Result |
+|---|---:|
+| Selected companies | 35 |
+| Large companies | 20 |
+| Mid-sized companies | 15 |
+| DNS observations | 9,527 |
+| Inventoried global IP addresses | 1,938 |
+| Shared IP addresses | 74 |
+| IP-CVE observations | 871 |
+| Distinct CVEs in correlation | 579 |
+| CVE-linked IP addresses | 34 |
+| Certificate observations | 6,948 |
+| Companies represented in certificate observations | 33 |
+| Companies with successful certificate collections | 30 |
+| CISA KEV matches | 6 |
+| EPSS records | 579 |
+
+### CVE Evidence Classification
+
+The 871 IP-CVE observations are classified as follows:
+
+| Evidence classification | Observations |
+|---|---:|
+| CONFIGURATION_MATCH_CANDIDATE | 768 |
+| NO_MATCH | 79 |
+| CONFIGURATION_NOT_SATISFIED | 15 |
+| NEEDS_MANUAL_REVIEW | 9 |
+| **Total** | **871** |
+
+A configuration-match candidate indicates that available product, version or configuration evidence warrants further assessment. It does not establish that a company is vulnerable.
+
+## Interactive Dashboard
+
+The project includes a Streamlit dashboard with research visualisations and analytical sections.
+
+Launch it locally using:
+
+```bash
+streamlit run dashboard/app.py
+```
+
+### Dashboard Demo Video
+
+Watch the 3-minute demonstration of the interactive Streamlit dashboard:
+
+[▶ Watch Dashboard Demo](demo/dashboard-demo-compressed.mp4)
+
+
+## Installation and Execution
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/adwithareddy14/IT-Attack-Surface-Discovery.git
+cd IT-Attack-Surface-Discovery
+```
+
+### 2. Create and activate a virtual environment
+
+Windows:
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install dependencies
+
+```cmd
+pip install -r requirements.txt
+```
+
+### 4. Launch the dashboard
+
+```cmd
+streamlit run dashboard/app.py
+```
+
+The dashboard uses the project datasets available in the repository. Data collection scripts are provided for research reproducibility; external source availability and collection limits may affect future collection results.
+
+## Repository Structure
 
 ```text
 IT-Attack-Surface-Discovery/
-├── dashboard/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── sample/
-├── docs/
-├── logs/
-├── reports/
-├── src/
-│   ├── analysis/
-│   ├── cleaning/
-│   ├── collection/
-│   ├── correlation/
-│   └── utils/
-├── tests/
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
+|
+|-- data/
+|   |-- raw/
+|   |-- processed/
+|
+|-- dashboard/
+|   |-- app.py
+|   |-- advanced_pages.py
+|
+|-- docs/
+|   |-- ethical_guidelines.md
+|   |-- project_scope.md
+|   |-- risk_prioritization_methodology.md
+|
+|-- reports/
+|   |-- exports/
+|   |-- company_profiles/
+|   |-- Passive_OSINT_Final_Academic_Report.pdf
+|   |-- Passive_OSINT_Attack_Surface_Assessment_Report.pdf
+|
+|-- scripts/
+|-- src/
+|   |-- analysis/
+|   |-- collection/
+|   |-- correlation/
+|
+|-- tests/
+|-- requirements.txt
+|-- .env.example
+|-- .gitignore
+|-- README.md
 ```
 
-## Ethical Considerations
+## Reports and Documentation
 
-This project is restricted to publicly accessible information and permitted passive OSINT techniques.
-
-It does not involve unauthorised scanning, exploitation, brute force, authentication bypass or disruption of third-party systems.
-
-CVE correlations will not be presented as confirmed vulnerabilities without sufficient evidence.
-
-See [Ethical Guidelines](docs/ethical_guidelines.md).
-
-## Research Scope
-
-See [Project Scope](docs/project_scope.md).
+- [Final Academic Project Report](reports/Passive_OSINT_Final_Academic_Report.pdf)
+- [Attack Surface Assessment Report](reports/Passive_OSINT_Attack_Surface_Assessment_Report.pdf)
+- [Research Data Exports](reports/exports/)
+- [Project Scope](docs/project_scope.md)
+- [Ethical Guidelines](docs/ethical_guidelines.md)
+- [Risk Prioritization Methodology](docs/risk_prioritization_methodology.md)
 
 ## Project Status
 
-Currently in the initial environment setup and project foundation phase.
+The project includes:
+
+- 35-company cohort verification and domain inventory.
+- Certificate Transparency collection and coverage analysis.
+- DNS, ASN and Shodan enrichment.
+- CVE extraction, NVD enrichment and evidence correlation.
+- CISA KEV and EPSS enrichment.
+- Company-level and company-size-level comparative analysis.
+- Shared-IP analysis and risk prioritisation.
+- Security-framework mapping and research documentation.
+- Interactive Streamlit dashboard.
+- Automated validation tests.
+- Academic and security assessment PDF reports.
+- CSV and JSON research exports.
+
+## Ethical Considerations
+
+This project is restricted to passive research using publicly accessible information and permitted lookup methods.
+
+It does not perform active scanning, network probing, vulnerability scanning, exploitation, authentication attempts or intrusive verification against company infrastructure.
+
+Missing observations are not interpreted as zero exposure. IP associations do not independently establish ownership, and CVE correlations are not presented as confirmed vulnerabilities.
+
+See [Ethical Guidelines](docs/ethical_guidelines.md) and [Project Scope](docs/project_scope.md).
+
+## Limitations
+
+- Public data sources may have rate limits, incomplete historical coverage or unavailable records.
+- Certificate Transparency observations do not establish current asset ownership or operational status.
+- DNS and IP associations may include shared hosting, cloud infrastructure or third-party services.
+- Shodan results represent indexed observations and may not reflect current service configurations.
+- CVE applicability requires validation of product versions, configurations and deployment context.
+- The findings represent observations collected during the research period and are not a comprehensive security assessment.
 
 ## Disclaimer
 
-This project is intended for academic research and educational purposes.
+This project is intended for academic research and educational purposes. The findings represent publicly observable information collected during the research period and should not be interpreted as a comprehensive assessment of any organisation's security posture.

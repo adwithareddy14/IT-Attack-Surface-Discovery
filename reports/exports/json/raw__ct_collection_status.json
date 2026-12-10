@@ -1,0 +1,23 @@
+[
+  {
+    "company_id": "C020",
+    "root_domain": "oracle.com",
+    "status": "skipped",
+    "observed_at_utc": "2026-12-03T14:44:41.255351+00:00",
+    "details": "Parent-company domain; not attributed to the selected company"
+  },
+  {
+    "company_id": "C011",
+    "root_domain": "cyient.com",
+    "status": "success",
+    "observed_at_utc": "2026-12-03T14:44:43.523240+00:00",
+    "details": "Certificate records: 36; unique DNS names: 21"
+  },
+  {
+    "company_id": "C012",
+    "root_domain": "zensar.com",
+    "status": "success",
+    "observed_at_utc": "2026-12-03T14:47:57.140255+00:00",
+    "details": "Certificate records: 45; unique DNS names: 30"
+  }
+]

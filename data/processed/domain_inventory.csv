@@ -1,4 +1,4 @@
-company_id,current_legal_name,official_domain,size_category,domain_relationship,domain_evidence_url
+﻿company_id,current_legal_name,official_domain,size_category,domain_relationship,domain_evidence_url
 C001,Tata Consultancy Services Limited,tcs.com,Large,,https://www.tcs.com/
 C002,Infosys Limited,infosys.com,Large,,https://www.infosys.com/
 C003,Wipro Limited,wipro.com,Large,,https://www.wipro.com/
@@ -29,3 +29,8 @@ C028,Intellect Design Arena Limited,intellectdesign.com,Mid-sized,,https://www.i
 C029,Newgen Software Technologies Limited,newgensoft.com,Mid-sized,,https://newgensoft.com/
 C030,RateGain Travel Technologies Limited,rategain.com,Mid-sized,,https://www.rategain.com/
 A031,R Systems International Limited,rsystems.com,Mid-sized,,https://www.rsystems.com/
+A032,eClerx Services Limited,eclerx.com,Mid-sized,,https://eclerx.com/
+A033,Aurionpro Solutions Limited,aurionpro.com,Mid-sized,,https://www.aurionpro.com/
+A034,3i Infotech Limited,3i-infotech.com,Mid-sized,,https://www.3i-infotech.com/
+A035,Saksoft Limited,saksoft.com,Mid-sized,,https://www.saksoft.com/
+A036,Sasken Technologies Limited,sasken.com,Mid-sized,,https://www.sasken.com/

@@ -1,0 +1,36 @@
+﻿company_id,current_legal_name,official_domain,size_category,domain_relationship,domain_evidence_url
+C001,Tata Consultancy Services Limited,tcs.com,Large,,https://www.tcs.com/
+C002,Infosys Limited,infosys.com,Large,,https://www.infosys.com/
+C003,Wipro Limited,wipro.com,Large,,https://www.wipro.com/
+C004,HCL Technologies Limited,hcltech.com,Large,,https://www.hcltech.com/
+C005,Tech Mahindra Limited,techmahindra.com,Large,,https://www.techmahindra.com/
+C006,LTM Limited,ltm.com,Large,,https://www.ltm.com/
+C007,Mphasis Limited,mphasis.com,Large,,https://www.mphasis.com/
+C008,Persistent Systems Limited,persistent.com,Large,,https://www.persistent.com/
+C009,Coforge Limited,coforge.com,Large,,https://www.coforge.com/
+C010,Hexaware Technologies Limited,hexaware.com,Large,,https://hexaware.com/
+C011,Cyient Limited,cyient.com,Large,,https://www.cyient.com/
+C012,Zensar Technologies Limited,zensar.com,Large,,https://www.zensar.com/
+C013,Birlasoft Limited,birlasoft.com,Large,,https://www.birlasoft.com/
+C014,Sonata Software Limited,sonata-software.com,Large,,https://www.sonata-software.com/
+C015,KPIT Technologies Limited,kpit.com,Large,,https://www.kpit.com/
+C016,Tata Elxsi Limited,tataelxsi.com,Mid-sized,,https://www.tataelxsi.com/
+C017,Happiest Minds Technologies Limited,happiestminds.com,Mid-sized,,https://www.happiestminds.com/
+C018,Mastek Limited,mastek.com,Mid-sized,,https://www.mastek.com/
+C019,L&T Technology Services Limited,ltts.com,Large,,https://www.ltts.com/
+C020,Oracle Financial Services Software Limited,oracle.com,Large,Parent-company domain; OFSS-specific asset ownership requires separate evidence,https://www.oracle.com/
+C021,Genpact Limited,genpact.com,Large,,https://www.genpact.com/
+C023,"ExlService Holdings, Inc.",exlservice.com,Large,,https://www.exlservice.com/
+C024,Firstsource Solutions Limited,firstsource.com,Large,,https://www.firstsource.com/
+C025,Hinduja Global Solutions Limited,hgs.com,Mid-sized,,https://hgs.com/
+C026,Datamatics Global Services Limited,datamatics.com,Mid-sized,,https://www.datamatics.com/
+C027,Tanla Platforms Limited,tanla.com,Mid-sized,,https://tanla.com/
+C028,Intellect Design Arena Limited,intellectdesign.com,Mid-sized,,https://www.intellectdesign.com/
+C029,Newgen Software Technologies Limited,newgensoft.com,Mid-sized,,https://newgensoft.com/
+C030,RateGain Travel Technologies Limited,rategain.com,Mid-sized,,https://www.rategain.com/
+A031,R Systems International Limited,rsystems.com,Mid-sized,,https://www.rsystems.com/
+A032,eClerx Services Limited,eclerx.com,Mid-sized,,https://eclerx.com/
+A033,Aurionpro Solutions Limited,aurionpro.com,Mid-sized,,https://www.aurionpro.com/
+A034,3i Infotech Limited,3i-infotech.com,Mid-sized,,https://www.3i-infotech.com/
+A035,Saksoft Limited,saksoft.com,Mid-sized,,https://www.saksoft.com/
+A036,Sasken Technologies Limited,sasken.com,Mid-sized,,https://www.sasken.com/

@@ -1,0 +1,65 @@
+[
+  {
+    "risk_id": "R01",
+    "risk_category": "CVE applicability",
+    "risk_description": "Shodan-reported CVEs may not represent confirmed vulnerabilities",
+    "evidence_or_observation": "871 IP-CVE observations; 768 configuration-match candidates; 9 manual reviews; 15 configurations not satisfied",
+    "impact_on_research": "Overstatement of vulnerability exposure",
+    "mitigation_or_handling": "Retain evidence classifications and require additional product version and configuration verification",
+    "priority": "High"
+  },
+  {
+    "risk_id": "R02",
+    "risk_category": "IP attribution",
+    "risk_description": "Shared hosting cloud and CDN infrastructure can complicate company attribution",
+    "evidence_or_observation": "1938 global IPs; 74 IPs associated with multiple companies",
+    "impact_on_research": "Incorrect attribution of infrastructure or CVEs",
+    "mitigation_or_handling": "Preserve company-IP associations and disclose shared infrastructure limitations",
+    "priority": "High"
+  },
+  {
+    "risk_id": "R03",
+    "risk_category": "CT collection coverage",
+    "risk_description": "Certificate transparency sources do not provide complete historical coverage",
+    "evidence_or_observation": "CTLogs history limited to 90 days; 17 Cert Spotter rate-limited companies; one CTLogs page-limit case",
+    "impact_on_research": "Subdomain inventory may be incomplete",
+    "mitigation_or_handling": "Combine available CT sources and report source-specific collection status",
+    "priority": "High"
+  },
+  {
+    "risk_id": "R04",
+    "risk_category": "Shodan coverage",
+    "risk_description": "InternetDB may not return indexed observations for every queried IP",
+    "evidence_or_observation": "791 of 1938 IP lookups returned no_data",
+    "impact_on_research": "Absence of indexed data may be mistaken for absence of exposure",
+    "mitigation_or_handling": "Report no_data separately and never interpret it as zero exposure",
+    "priority": "High"
+  },
+  {
+    "risk_id": "R05",
+    "risk_category": "Domain attribution",
+    "risk_description": "Selected parent-company domains may not isolate subsidiary assets",
+    "evidence_or_observation": "C020 OFSS uses oracle.com; no attributable technical observations collected",
+    "impact_on_research": "Subsidiary assets cannot be reliably distinguished from parent-company assets",
+    "mitigation_or_handling": "Exclude parent-domain observations from subsidiary attribution unless separate evidence exists",
+    "priority": "High"
+  },
+  {
+    "risk_id": "R06",
+    "risk_category": "DNS resolution",
+    "risk_description": "Historical CT names may fail current DNS resolution",
+    "evidence_or_observation": "4534 successful records and 4993 unsuccessful lookup records",
+    "impact_on_research": "Observed names may be inactive or temporarily unresolvable",
+    "mitigation_or_handling": "Retain DNS outcomes and distinguish historical discovery from current resolution",
+    "priority": "Medium"
+  },
+  {
+    "risk_id": "R07",
+    "risk_category": "CPE and product identification",
+    "risk_description": "Indexed CPEs do not establish software ownership or component applicability",
+    "evidence_or_observation": "Cloud and shared infrastructure CPEs occur in Shodan observations; component applicability remains unverified in some CVE cases",
+    "impact_on_research": "Incorrect software and vulnerability attribution",
+    "mitigation_or_handling": "Use NVD configuration evidence and manual review; avoid claims based on product names alone",
+    "priority": "High"
+  }
+]

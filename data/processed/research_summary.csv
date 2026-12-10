@@ -1,0 +1,48 @@
+category,metric,value,unit,interpretation
+Cohort,Selected companies,35,companies,All selected companies in the research cohort.
+Cohort,Large companies,20,companies,Companies classified using the project's revenue threshold.
+Cohort,Mid-sized companies,15,companies,Companies classified using the project's revenue threshold.
+Cohort,Companies with parent-domain attribution limitation,1,companies,OFSS uses the Oracle parent-company domain.
+Collection,CT company-DNS pairs,2662,observations/associations,Collected lookup or CT observation count.
+Collection,DNS observations,9527.0,observations/associations,Collected lookup or CT observation count.
+Collection,Successful DNS lookups,4534.0,observations/associations,Collected lookup or CT observation count.
+Collection,Unsuccessful DNS lookups,4993.0,observations/associations,Collected lookup or CT observation count.
+Collection,ASN company-IP associations,2107.0,observations/associations,Sum across companies; shared IP associations may be counted more than once.
+Collection,Successful ASN associations,2102.0,observations/associations,Sum across companies; shared IP associations may be counted more than once.
+Collection,Shodan company-IP associations,2107.0,observations/associations,Sum across companies; shared IP associations may be counted more than once.
+Collection,Shodan successful responses,1295.0,observations/associations,Sum across companies; shared IP associations may be counted more than once.
+Collection,Shodan no_data responses,812.0,observations/associations,Sum across companies; shared IP associations may be counted more than once.
+Collection,Companies with CT names,34,companies,Companies with at least one CT-discovered DNS name.
+Collection,Companies with DNS observations,34,companies,Companies represented in DNS observations.
+Collection,Companies with Shodan associations,34,companies,Companies with attributable Shodan IP associations.
+Infrastructure,Unique global IPs in ASN dataset,1938,IP addresses,Unique IPs in the ASN-enriched global IP dataset.
+Infrastructure,Single-company-associated IPs,1864,IP addresses,Associated with one selected company in this dataset.
+Infrastructure,Shared IPs,74,IP addresses,Associated with multiple selected companies.
+Infrastructure,Maximum companies associated with one IP,8,companies,Maximum observed association count for one IP.
+CVE,IP-CVE observations,871,observations,Shodan-reported IP-CVE pairs after correlation.
+CVE,Distinct CVEs in Shodan inventory,579,CVE IDs,Distinct CVE identifiers reported by Shodan.
+CVE,Distinct CVEs enriched from NVD,579,CVE IDs,Distinct CVEs with NVD detail records.
+CVE,CVE-bearing IPs,34,IP addresses,Unique IPs with at least one Shodan-reported CVE.
+CVE evidence,Configuration-match candidates,768,IP-CVE observations,Evidence classification; not confirmation of a vulnerability.
+CVE evidence,Manual-review observations,9,IP-CVE observations,Evidence classification; not confirmation of a vulnerability.
+CVE evidence,No-match observations,79,IP-CVE observations,Evidence classification; not confirmation of a vulnerability.
+CVE evidence,Configuration-not-satisfied observations,15,IP-CVE observations,Evidence classification; not confirmation of a vulnerability.
+Severity,Critical,140,IP-CVE observations,"CVSS severity observations, not confirmed company risk."
+Severity,High,333,IP-CVE observations,"CVSS severity observations, not confirmed company risk."
+Severity,Medium,351,IP-CVE observations,"CVSS severity observations, not confirmed company risk."
+Severity,Low,47,IP-CVE observations,"CVSS severity observations, not confirmed company risk."
+Severity,High and Critical observations,473,IP-CVE observations,Combined High and Critical CVSS observations.
+Company analysis,Companies with CVE observations,13,companies,Companies with Shodan-reported CVE observations.
+Company analysis,Companies without CVE observations,22,companies,No CVE observations returned; not proof of zero vulnerabilities.
+Research governance,Documented research risks,7,risks,Risks and limitations recorded in the risk register.
+Framework mapping,Framework-control mappings,14,mappings,Thematic mappings; not evidence of company compliance.
+Collection period,Cert Spotter earliest observation,2026-12-03T14:30:54.869749+00:00,UTC timestamp,Earliest recorded collection timestamp.
+Collection period,Cert Spotter latest observation,2026-12-03T14:47:57.139230+00:00,UTC timestamp,Latest recorded collection timestamp.
+Collection period,CTLogs.dev earliest observation,2026-12-06T06:15:59.970292+00:00,UTC timestamp,Earliest recorded collection timestamp.
+Collection period,CTLogs.dev latest observation,2026-12-06T12:46:31.084676+00:00,UTC timestamp,Latest recorded collection timestamp.
+Collection period,DNS earliest observation,2026-12-03T16:07:37.762246+00:00,UTC timestamp,Earliest recorded collection timestamp.
+Collection period,DNS latest observation,2026-12-06T12:50:42.203687+00:00,UTC timestamp,Latest recorded collection timestamp.
+Collection period,RIPEstat ASN earliest observation,2026-12-03T16:30:32.365818+00:00,UTC timestamp,Earliest recorded collection timestamp.
+Collection period,RIPEstat ASN latest observation,2026-12-06T14:13:05.447073+00:00,UTC timestamp,Latest recorded collection timestamp.
+Collection period,Shodan InternetDB earliest observation,2026-12-03T17:41:17.727404+00:00,UTC timestamp,Earliest recorded collection timestamp.
+Collection period,Shodan InternetDB latest observation,2026-12-06T14:20:25.853384+00:00,UTC timestamp,Latest recorded collection timestamp.
