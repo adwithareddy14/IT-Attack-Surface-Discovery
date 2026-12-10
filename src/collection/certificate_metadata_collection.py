@@ -281,6 +281,45 @@ def main():
 
         if state["requests_used_today"] >= MAX_REQUESTS_PER_DAY:
             print("Daily request budget reached.")
+
+            remaining_companies = inventory.iloc[
+                inventory.index.get_loc(company.name) + 1:
+            ]
+
+            for _, pending in remaining_companies.iterrows():
+                pending_id = str(pending["company_id"])
+
+                # Preserve all previously recorded company statuses.
+                if pending_id in status["company_id"].astype(str).values:
+                    continue
+
+                pending_relationship = pending.get("domain_relationship", "")
+
+                if (
+                    pd.notna(pending_relationship)
+                    and "parent" in str(pending_relationship).lower()
+                ):
+                    pending_result = "SKIPPED_PARENT_DOMAIN_ATTRIBUTION"
+                    pending_error = ""
+                else:
+                    pending_result = "NOT_ATTEMPTED_DAILY_REQUEST_LIMIT"
+                    pending_error = (
+                        "Daily request budget exhausted before collection attempt"
+                    )
+
+                status = update_status(status, {
+                    "company_id": pending["company_id"],
+                    "company_name": pending["current_legal_name"],
+                    "root_domain": pending["official_domain"],
+                    "collection_status": pending_result,
+                    "pages_collected": 0,
+                    "certificates_collected": 0,
+                    "details_collected": 0,
+                    "error": pending_error
+                })
+
+                save_csv(status, STATUS_FILE)
+
             break
 
     print("\nCertificate list collection finished.")

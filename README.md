@@ -110,6 +110,54 @@ It examines publicly observable digital assets, DNS and network infrastructure, 
 11. Collection coverage, shared-IP and risk assessment.
 12. Dashboard and academic report generation.
 
+## Pipeline Execution and Reproducibility
+
+The research workflow consists of two distinct stages:
+
+### 1. Initial data collection and correlation
+
+The initial datasets are produced through the individual collection and analysis scripts:
+
+1. Certificate Transparency and subdomain discovery.
+2. DNS resolution and IP extraction.
+3. ASN and routing enrichment.
+4. Shodan InternetDB metadata collection.
+5. CVE extraction and NVD enrichment.
+6. CVE configuration and version-evidence correlation.
+
+These initial collection stages are not orchestrated by `run_complete_pipeline.py`. Their generated datasets must be available before downstream processing.
+
+### 2. Post-collection processing and report generation
+
+The master script `run_complete_pipeline.py` processes existing research datasets and performs:
+
+- DNS security and CNAME target analysis.
+- Certificate metadata collection (unless skipped).
+- CISA KEV and FIRST EPSS enrichment.
+- Risk prioritization.
+- Research exports and company profile generation.
+- Automated PDF, DOCX and PowerPoint generation.
+
+Run the downstream pipeline with:
+
+```cmd
+python run_complete_pipeline.py --skip-certificates
+```
+
+This skips certificate collection but does not disable KEV or EPSS enrichment. Those tasks may access external sources.
+
+To allow certificate collection, run:
+
+```cmd
+python run_complete_pipeline.py
+```
+
+Certificate collection uses a daily request budget and may produce incomplete coverage when that budget or source availability limits collection.
+
+Pipeline execution logs and task statuses are saved under `logs/`. A successful pipeline execution does not imply that every external data source returned complete observations.
+
+
+
 ## Research Dataset and Key Findings
 
 The following figures are taken from the generated academic deliverables metrics and final CVE correlation dataset.

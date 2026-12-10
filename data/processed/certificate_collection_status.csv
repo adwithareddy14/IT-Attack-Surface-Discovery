@@ -33,3 +33,4 @@ A033,Aurionpro Solutions Limited,aurionpro.com,SUCCESS,1,45,0,
 A034,3i Infotech Limited,3i-infotech.com,SUCCESS,1,4,0,
 A035,Saksoft Limited,saksoft.com,DAILY_REQUEST_LIMIT_REACHED,1,100,0,DAILY_REQUEST_LIMIT_REACHED
 C002,Infosys Limited,infosys.com,DAILY_REQUEST_LIMIT_REACHED,10,1000,0,DAILY_REQUEST_LIMIT_REACHED
+A036,Sasken Technologies Limited,sasken.com,NOT_ATTEMPTED_DAILY_REQUEST_LIMIT,0,0,0,Daily request budget exhausted before collection attempt
